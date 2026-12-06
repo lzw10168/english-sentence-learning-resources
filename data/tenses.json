@@ -1,0 +1,1111 @@
+{
+  "tenses": [
+    {
+      "id": "present-simple",
+      "time": "present",
+      "aspect": "simple",
+      "tier": "core",
+      "nameZh": "一般现在时",
+      "nameEn": "Simple Present",
+      "formula": "do / does",
+      "usage": "表示经常性习惯、客观事实或当前稳定状态。",
+      "signalWords": "every day, usually, always, often",
+      "pitfall": "第三人称单数（he/she/it）动词后别忘了加 -s / -es。",
+      "timeline": {
+        "mode": "habit",
+        "anchorX": 50
+      },
+      "scenarios": {
+        "write": {
+          "before": "She ",
+          "verbChunk": "writes",
+          "after": " a weekly report every Friday.",
+          "zh": "她每周五都会写一份周报。"
+        },
+        "read": {
+          "before": "I ",
+          "verbChunk": "read",
+          "after": " an English book every evening.",
+          "zh": "我每天晚上读英文书。"
+        },
+        "work": {
+          "before": "They ",
+          "verbChunk": "work",
+          "after": " on the team project every morning.",
+          "zh": "他们每天上午都会做团队项目。"
+        }
+      }
+    },
+    {
+      "id": "present-continuous",
+      "time": "present",
+      "aspect": "continuous",
+      "tier": "core",
+      "nameZh": "现在进行时",
+      "nameEn": "Present Continuous",
+      "formula": "am / is / are + doing",
+      "usage": "表示说话此刻正在进行，或现阶段持续中的动作。",
+      "signalWords": "now, right now, at the moment, Look!",
+      "pitfall": "不能只写 V-ing，前面必须带 be 动词（am / is / are）。",
+      "timeline": {
+        "mode": "span",
+        "startX": 40,
+        "anchorX": 60
+      },
+      "scenarios": {
+        "write": {
+          "before": "She ",
+          "verbChunk": "is writing",
+          "after": " the weekly report right now.",
+          "zh": "她此刻正在写周报。"
+        },
+        "read": {
+          "before": "I ",
+          "verbChunk": "am reading",
+          "after": " an English book right now.",
+          "zh": "我现在正在读一本英文书。"
+        },
+        "work": {
+          "before": "They ",
+          "verbChunk": "are working",
+          "after": " on the team project at the moment.",
+          "zh": "他们眼下正在做团队项目。"
+        }
+      }
+    },
+    {
+      "id": "present-perfect",
+      "time": "present",
+      "aspect": "perfect",
+      "tier": "core",
+      "nameZh": "现在完成时",
+      "nameEn": "Present Perfect",
+      "formula": "have / has + done",
+      "usage": "过去发生的动作对现在仍有结果/影响，或从过去持续到现在。",
+      "signalWords": "already, yet, just, since, for + 时间段",
+      "pitfall": "不能与具体的过去时间点（如 yesterday、in 2020）直接连用。",
+      "timeline": {
+        "mode": "bridge",
+        "startX": 25,
+        "anchorX": 50
+      },
+      "scenarios": {
+        "write": {
+          "before": "She ",
+          "verbChunk": "has written",
+          "after": " the weekly report already.",
+          "zh": "她已经把周报写完了。"
+        },
+        "read": {
+          "before": "I ",
+          "verbChunk": "have read",
+          "after": " three English books this month.",
+          "zh": "这个月我已经读了三本英文书了。"
+        },
+        "work": {
+          "before": "They ",
+          "verbChunk": "have worked",
+          "after": " on this project since Monday.",
+          "zh": "从周一起他们就一直在做这个项目。"
+        }
+      }
+    },
+    {
+      "id": "present-perfect-continuous",
+      "time": "present",
+      "aspect": "perfect-continuous",
+      "tier": "extended",
+      "nameZh": "现在完成进行时",
+      "nameEn": "Present Perfect Continuous",
+      "formula": "have / has + been + doing",
+      "usage": "强调从过去一直持续到现在的动作，且此刻可能还在继续。",
+      "signalWords": "all morning, for two hours, since 8 a.m.",
+      "pitfall": "侧重动作“持续不停的过程”，不同于现在完成时侧重“完成的结果”。",
+      "timeline": {
+        "mode": "bridge-ongoing",
+        "startX": 24,
+        "anchorX": 50
+      },
+      "scenarios": {
+        "write": {
+          "before": "She ",
+          "verbChunk": "has been writing",
+          "after": " that report for two hours.",
+          "zh": "她写那份报告已经连续写了两个小时了。"
+        },
+        "read": {
+          "before": "I ",
+          "verbChunk": "have been reading",
+          "after": " this novel all morning.",
+          "zh": "我整个上午都在读这本小说。"
+        },
+        "work": {
+          "before": "They ",
+          "verbChunk": "have been working",
+          "after": " on the project since nine.",
+          "zh": "他们从九点起就一直在忙这个项目。"
+        }
+      }
+    },
+    {
+      "id": "past-simple",
+      "time": "past",
+      "aspect": "simple",
+      "tier": "core",
+      "nameZh": "一般过去时",
+      "nameEn": "Simple Past",
+      "formula": "did (V-ed / 不规则)",
+      "usage": "表示过去某个确定时间发生并已结束的动作或状态。",
+      "signalWords": "yesterday, last week, two days ago, in 2022",
+      "pitfall": "注意不规则动词的过去式变化（如 write → wrote），否定与疑问用 did。",
+      "timeline": {
+        "mode": "point",
+        "anchorX": 25
+      },
+      "scenarios": {
+        "write": {
+          "before": "She ",
+          "verbChunk": "wrote",
+          "after": " a weekly report yesterday.",
+          "zh": "她昨天写了一份周报。"
+        },
+        "read": {
+          "before": "I ",
+          "verbChunk": "read",
+          "after": " an English book last weekend.",
+          "zh": "上周末我读了一本英文书。"
+        },
+        "work": {
+          "before": "They ",
+          "verbChunk": "worked",
+          "after": " on the project last Tuesday.",
+          "zh": "他们上周二做了这个项目。"
+        }
+      }
+    },
+    {
+      "id": "past-continuous",
+      "time": "past",
+      "aspect": "continuous",
+      "tier": "core",
+      "nameZh": "过去进行时",
+      "nameEn": "Past Continuous",
+      "formula": "was / were + doing",
+      "usage": "表示过去某一时刻或某段时间内正在进行的动作（常作背景）。",
+      "signalWords": "at 8 last night, when + 过去动作, while",
+      "pitfall": "主语复数和 you 用 were，单数第一/三人称用 was。",
+      "timeline": {
+        "mode": "span",
+        "startX": 16,
+        "anchorX": 34
+      },
+      "scenarios": {
+        "write": {
+          "before": "She ",
+          "verbChunk": "was writing",
+          "after": " the report when I called her.",
+          "zh": "我打电话给她时，她正在写报告。"
+        },
+        "read": {
+          "before": "I ",
+          "verbChunk": "was reading",
+          "after": " an English book at nine last night.",
+          "zh": "昨晚九点时我正在读英文书。"
+        },
+        "work": {
+          "before": "They ",
+          "verbChunk": "were working",
+          "after": " on the project all afternoon yesterday.",
+          "zh": "昨天整个下午他们都在忙着做这个项目。"
+        }
+      }
+    },
+    {
+      "id": "past-perfect",
+      "time": "past",
+      "aspect": "perfect",
+      "tier": "core",
+      "nameZh": "过去完成时",
+      "nameEn": "Past Perfect",
+      "formula": "had + done",
+      "usage": "表示“过去的过去”：在过去某个时间点之前就已经完成的动作。",
+      "signalWords": "by + 过去时间, before + 过去动作, already",
+      "pitfall": "必须先有一个过去的参照点，不能无缘无故孤立用 had done。",
+      "timeline": {
+        "mode": "bridge",
+        "startX": 8,
+        "anchorX": 28
+      },
+      "scenarios": {
+        "write": {
+          "before": "She ",
+          "verbChunk": "had written",
+          "after": " the report before the meeting started.",
+          "zh": "会议开始前，她就已经写完报告了。"
+        },
+        "read": {
+          "before": "I ",
+          "verbChunk": "had read",
+          "after": " half the book before I went to sleep.",
+          "zh": "睡觉前我就已经读完半本书了。"
+        },
+        "work": {
+          "before": "They ",
+          "verbChunk": "had worked",
+          "after": " on the plan before the client arrived.",
+          "zh": "客户到来之前，他们就已经推进过这个方案了。"
+        }
+      }
+    },
+    {
+      "id": "past-perfect-continuous",
+      "time": "past",
+      "aspect": "perfect-continuous",
+      "tier": "extended",
+      "nameZh": "过去完成进行时",
+      "nameEn": "Past Perfect Continuous",
+      "formula": "had + been + doing",
+      "usage": "表示在过去某时刻之前一直持续、且到那时刚结束或仍在继续的动作。",
+      "signalWords": "for + 时间段 + before 过去某事",
+      "pitfall": "用于解释过去某个结果产生的原因，强调之前动作持续了多久。",
+      "timeline": {
+        "mode": "bridge-ongoing",
+        "startX": 8,
+        "anchorX": 28
+      },
+      "scenarios": {
+        "write": {
+          "before": "She ",
+          "verbChunk": "had been writing",
+          "after": " for an hour before her eyes got tired.",
+          "zh": "在眼睛累了之前，她已经连续写了一个小时。"
+        },
+        "read": {
+          "before": "I ",
+          "verbChunk": "had been reading",
+          "after": " for forty minutes when the bell rang.",
+          "zh": "铃声响起时，我已经连续读了四十分钟了。"
+        },
+        "work": {
+          "before": "They ",
+          "verbChunk": "had been working",
+          "after": " on it all week before it launched.",
+          "zh": "在项目上线前，他们已经连续忙了一整周。"
+        }
+      }
+    },
+    {
+      "id": "future-simple",
+      "time": "future",
+      "aspect": "simple",
+      "tier": "core",
+      "nameZh": "一般将来时",
+      "nameEn": "Simple Future",
+      "formula": "will + do / be going to do",
+      "usage": "表示将来会发生的动作、意愿或打算。",
+      "signalWords": "tomorrow, next week, soon, in the future",
+      "pitfall": "will 后面一律接动词原形，哪怕主语是 he / she。",
+      "timeline": {
+        "mode": "point",
+        "anchorX": 78
+      },
+      "scenarios": {
+        "write": {
+          "before": "She ",
+          "verbChunk": "will write",
+          "after": " the weekly report tomorrow morning.",
+          "zh": "她明天早上会写这份周报。"
+        },
+        "read": {
+          "before": "I ",
+          "verbChunk": "will read",
+          "after": " the next chapter tomorrow.",
+          "zh": "我明天会读下一章。"
+        },
+        "work": {
+          "before": "They ",
+          "verbChunk": "will work",
+          "after": " on the new project next Monday.",
+          "zh": "他们下周一会开始做这个新项目。"
+        }
+      }
+    },
+    {
+      "id": "future-continuous",
+      "time": "future",
+      "aspect": "continuous",
+      "tier": "extended",
+      "nameZh": "将来进行时",
+      "nameEn": "Future Continuous",
+      "formula": "will be + doing",
+      "usage": "表示将来某一具体时刻正在进行中的动作，或礼貌询问计划。",
+      "signalWords": "at this time tomorrow, at 9 tomorrow morning",
+      "pitfall": "漏掉 be 是最常见错误（不能写成 will doing）。",
+      "timeline": {
+        "mode": "span",
+        "startX": 68,
+        "anchorX": 86
+      },
+      "scenarios": {
+        "write": {
+          "before": "She ",
+          "verbChunk": "will be writing",
+          "after": " her report at nine tomorrow.",
+          "zh": "明天九点时她将会正在写报告。"
+        },
+        "read": {
+          "before": "I ",
+          "verbChunk": "will be reading",
+          "after": " this book on the train tomorrow.",
+          "zh": "明天坐火车时我将会正在读这本书。"
+        },
+        "work": {
+          "before": "They ",
+          "verbChunk": "will be working",
+          "after": " on the demo at this time tomorrow.",
+          "zh": "明天这个时候他们将会正在做演示。"
+        }
+      }
+    },
+    {
+      "id": "future-perfect",
+      "time": "future",
+      "aspect": "perfect",
+      "tier": "extended",
+      "nameZh": "将来完成时",
+      "nameEn": "Future Perfect",
+      "formula": "will have + done",
+      "usage": "站在将来某时间点回头看，动作到那时已经完成了。",
+      "signalWords": "by Friday, by the end of next month, by then",
+      "pitfall": "注意与一般将来时的区别：重点不是“去做”，而是“到那时已完工”。",
+      "timeline": {
+        "mode": "bridge",
+        "startX": 54,
+        "anchorX": 82
+      },
+      "scenarios": {
+        "write": {
+          "before": "She ",
+          "verbChunk": "will have written",
+          "after": " the report by Friday noon.",
+          "zh": "到周五中午时，她应该已经把报告写完了。"
+        },
+        "read": {
+          "before": "I ",
+          "verbChunk": "will have read",
+          "after": " the whole book by Sunday.",
+          "zh": "到周日时，我就能把整本书读完了。"
+        },
+        "work": {
+          "before": "They ",
+          "verbChunk": "will have worked",
+          "after": " together for five years by June.",
+          "zh": "到六月为止，他们搭档共事就满五年了。"
+        }
+      }
+    },
+    {
+      "id": "future-perfect-continuous",
+      "time": "future",
+      "aspect": "perfect-continuous",
+      "tier": "extended",
+      "nameZh": "将来完成进行时",
+      "nameEn": "Future Perfect Continuous",
+      "formula": "will have been + doing",
+      "usage": "到将来某时刻为止，某个动作已经持续进行了多久，且还将继续。",
+      "signalWords": "for + 时长 + by next month",
+      "pitfall": "通常同时带有两个时间标记：延续多久（for...）+ 将来节点（by...）。",
+      "timeline": {
+        "mode": "bridge-ongoing",
+        "startX": 54,
+        "anchorX": 82
+      },
+      "scenarios": {
+        "write": {
+          "before": "By five, she ",
+          "verbChunk": "will have been writing",
+          "after": " for three straight hours.",
+          "zh": "到五点时，她就已经连续写了整整三个小时了。"
+        },
+        "read": {
+          "before": "By June, I ",
+          "verbChunk": "will have been reading",
+          "after": " English daily for one full year.",
+          "zh": "到六月时，我每天读英语就整整坚持满一年了。"
+        },
+        "work": {
+          "before": "By Friday, they ",
+          "verbChunk": "will have been working",
+          "after": " on this feature for two weeks.",
+          "zh": "到周五时，他们做这个功能就连续做了两周了。"
+        }
+      }
+    },
+    {
+      "id": "past-future-simple",
+      "time": "past-future",
+      "aspect": "simple",
+      "tier": "core",
+      "nameZh": "过去将来时",
+      "nameEn": "Simple Future in the Past",
+      "formula": "would + do / was going to do",
+      "usage": "站在过去的某个时间点看当时“接下来将要发生的事”（常见于转述与宾语从句）。",
+      "signalWords": "said he would..., promised she would...",
+      "pitfall": "主句用过去时（said / told / knew）时，从句里的将来不能再用 will，要改用 would。",
+      "timeline": {
+        "mode": "point",
+        "anchorX": 42,
+        "referencePastX": 20
+      },
+      "scenarios": {
+        "write": {
+          "before": "She said she ",
+          "verbChunk": "would write",
+          "after": " the report the next day.",
+          "zh": "她当时说第二天会写那份报告。"
+        },
+        "read": {
+          "before": "I promised I ",
+          "verbChunk": "would read",
+          "after": " that novel during the trip.",
+          "zh": "我当时答应旅行途中会读那本小说。"
+        },
+        "work": {
+          "before": "They told us they ",
+          "verbChunk": "would work",
+          "after": " on the update soon.",
+          "zh": "他们当时告诉我们很快就会开始做更新。"
+        }
+      }
+    },
+    {
+      "id": "past-future-continuous",
+      "time": "past-future",
+      "aspect": "continuous",
+      "tier": "extended",
+      "nameZh": "过去将来进行时",
+      "nameEn": "Future Continuous in the Past",
+      "formula": "would be + doing",
+      "usage": "从过去视角预计随后的某个时间点“将会正在进行”的动作。",
+      "signalWords": "said at 9 they would be doing...",
+      "pitfall": "多见于间接引语和小说叙事中的时间回溯。",
+      "timeline": {
+        "mode": "span",
+        "startX": 34,
+        "anchorX": 46,
+        "referencePastX": 20
+      },
+      "scenarios": {
+        "write": {
+          "before": "She said she ",
+          "verbChunk": "would be writing",
+          "after": " her report at nine the next day.",
+          "zh": "她当时说第二天九点她会正在写报告。"
+        },
+        "read": {
+          "before": "I knew I ",
+          "verbChunk": "would be reading",
+          "after": " on the train that evening.",
+          "zh": "我当时就知道那天傍晚坐火车时会正在看书。"
+        },
+        "work": {
+          "before": "They knew they ",
+          "verbChunk": "would be working",
+          "after": " late on the project all Friday.",
+          "zh": "他们当时就知道周五一整天都要加班做项目。"
+        }
+      }
+    },
+    {
+      "id": "past-future-perfect",
+      "time": "past-future",
+      "aspect": "perfect",
+      "tier": "extended",
+      "nameZh": "过去将来完成时",
+      "nameEn": "Future Perfect in the Past",
+      "formula": "would have + done",
+      "usage": "站在过去预计“到随后的某刻之前就已经完成”，或虚拟语气中表示“当时本已……”。",
+      "signalWords": "said by Friday they would have done...",
+      "pitfall": "常见于转述承诺和与过去事实相反的虚拟条件句（if had done, would have done）。",
+      "timeline": {
+        "mode": "bridge",
+        "startX": 22,
+        "anchorX": 44,
+        "referencePastX": 18
+      },
+      "scenarios": {
+        "write": {
+          "before": "She promised she ",
+          "verbChunk": "would have written",
+          "after": " the report by noon.",
+          "zh": "她当时保证中午前就能把报告写完。"
+        },
+        "read": {
+          "before": "I hoped I ",
+          "verbChunk": "would have read",
+          "after": " the whole book before Monday.",
+          "zh": "我当时本希望周一前就能读完整本书。"
+        },
+        "work": {
+          "before": "They expected they ",
+          "verbChunk": "would have worked",
+          "after": " out a solution by evening.",
+          "zh": "他们原本预计傍晚前就能拿出方案。"
+        }
+      }
+    },
+    {
+      "id": "past-future-perfect-continuous",
+      "time": "past-future",
+      "aspect": "perfect-continuous",
+      "tier": "extended",
+      "nameZh": "过去将来完成进行时",
+      "nameEn": "Future Perfect Continuous in the Past",
+      "formula": "would have been + doing",
+      "usage": "从过去视角预计到随后的某个节点，动作将已经持续进行了多长时间。",
+      "signalWords": "noted by June they would have been doing...",
+      "pitfall": "属较罕见的书面/语法完备时态，掌握结构“would + have + been + doing”即可。",
+      "timeline": {
+        "mode": "bridge-ongoing",
+        "startX": 22,
+        "anchorX": 44,
+        "referencePastX": 18
+      },
+      "scenarios": {
+        "write": {
+          "before": "She noted she ",
+          "verbChunk": "would have been writing",
+          "after": " for hours by midnight.",
+          "zh": "她当时算了算，到半夜她就连续写了好几个小时。"
+        },
+        "read": {
+          "before": "I realized I ",
+          "verbChunk": "would have been reading",
+          "after": " for ten months by summer.",
+          "zh": "我当时意识到，到夏天我就算连续读十个月了。"
+        },
+        "work": {
+          "before": "They knew they ",
+          "verbChunk": "would have been working",
+          "after": " together for a year by May.",
+          "zh": "他们当时知道，到五月他们就算共事满一年了。"
+        }
+      }
+    }
+  ],
+  "contrasts": [
+    {
+      "id": "contrast-present-simple-continuous",
+      "title": "一般现在时 vs 现在进行时",
+      "leftTenseId": "present-simple",
+      "rightTenseId": "present-continuous",
+      "leftExample": "She writes a report every Friday.",
+      "leftZh": "常态习惯：每周五固定会写",
+      "rightExample": "She is writing a report right now.",
+      "rightZh": "此刻动作：此时此刻正在写",
+      "summary": "一般现在看“规律和习惯”，现在进行看“说话这一秒”。"
+    },
+    {
+      "id": "contrast-past-simple-present-perfect",
+      "title": "一般过去时 vs 现在完成时",
+      "leftTenseId": "past-simple",
+      "rightTenseId": "present-perfect",
+      "leftExample": "I read that book last week.",
+      "leftZh": "过去时间点已结束，与现在无关",
+      "rightExample": "I have read that book already.",
+      "rightZh": "强调“现在已经读完了”的结果",
+      "summary": "带 yesterday / last week 等明确过去时间点用一般过去；只关心现在手里有没有结果用现在完成。"
+    },
+    {
+      "id": "contrast-past-simple-past-perfect",
+      "title": "一般过去时 vs 过去完成时",
+      "leftTenseId": "past-simple",
+      "rightTenseId": "past-perfect",
+      "leftExample": "The meeting started at nine.",
+      "leftZh": "单纯陈述过去发生的事件",
+      "rightExample": "She had written it before the meeting started.",
+      "rightZh": "在“会议开始”这个过去时间之前就已经写完",
+      "summary": "过去完成时永远需要一个过去参照点，表达“过去的过去”。"
+    },
+    {
+      "id": "contrast-perfect-vs-continuous",
+      "title": "现在完成时 vs 现在完成进行时",
+      "leftTenseId": "present-perfect",
+      "rightTenseId": "present-perfect-continuous",
+      "leftExample": "I have read three books this month.",
+      "leftZh": "侧重数量与已经完成的成果（3 本）",
+      "rightExample": "I have been reading all morning.",
+      "rightZh": "侧重动作一直持续不停（可能还没读完）",
+      "summary": "想强调“完成了多少”用完成时，想强调“一直连续做了多久”用完成进行时。"
+    },
+    {
+      "id": "contrast-future-simple-perfect",
+      "title": "一般将来时 vs 将来完成时",
+      "leftTenseId": "future-simple",
+      "rightTenseId": "future-perfect",
+      "leftExample": "She will write the report tomorrow.",
+      "leftZh": "单纯表示明天会去做这件事",
+      "rightExample": "She will have written it by Friday noon.",
+      "rightZh": "到周五中午时，这件事就已经完工了",
+      "summary": "by + 将来时间点（到……为止）常搭配将来完成时 will have done。"
+    },
+    {
+      "id": "contrast-future-vs-past-future",
+      "title": "一般将来时 vs 过去将来时",
+      "leftTenseId": "future-simple",
+      "rightTenseId": "past-future-simple",
+      "leftExample": "She says she will come tomorrow.",
+      "leftZh": "站在“现在”看明天",
+      "rightExample": "She said she would come the next day.",
+      "rightZh": "站在“当时过去说话那一刻”看第二天",
+      "summary": "宾语从句里主句是过去时（said/told），后面的 will 顺移成 would。"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "tq-1",
+      "tenseId": "present-simple",
+      "tier": "core",
+      "before": "Our school bus ",
+      "answer": "arrives",
+      "after": " at seven thirty every morning.",
+      "zh": "我们校车每天早上七点半到。",
+      "options": [
+        "arrives",
+        "is arriving",
+        "arrived",
+        "will arrive"
+      ],
+      "explanation": "every morning 表示每天重复的习惯规律，主语是单数校车，用一般现在时 arrives。"
+    },
+    {
+      "id": "tq-2",
+      "tenseId": "present-simple",
+      "tier": "core",
+      "before": "Water ",
+      "answer": "freezes",
+      "after": " below zero degrees Celsius.",
+      "zh": "水在零摄氏度以下会结冰。",
+      "options": [
+        "freezes",
+        "is freezing",
+        "froze",
+        "has frozen"
+      ],
+      "explanation": "客观科学事实一律用一般现在时，不可数名词作主语用 freezes。"
+    },
+    {
+      "id": "tq-3",
+      "tenseId": "present-continuous",
+      "tier": "core",
+      "before": "Keep quiet please; the baby ",
+      "answer": "is sleeping",
+      "after": " in the bedroom.",
+      "zh": "请保持安静，宝宝正在卧室里睡觉。",
+      "options": [
+        "is sleeping",
+        "sleeps",
+        "slept",
+        "has slept"
+      ],
+      "explanation": "Keep quiet 提示动作此时此刻正在发生，用现在进行时 is sleeping。"
+    },
+    {
+      "id": "tq-4",
+      "tenseId": "present-continuous",
+      "tier": "core",
+      "before": "Look! Those dark clouds ",
+      "answer": "are moving",
+      "after": " quickly toward us.",
+      "zh": "看！那些乌云正快速朝我们飘来。",
+      "options": [
+        "are moving",
+        "move",
+        "moved",
+        "have moved"
+      ],
+      "explanation": "Look! 提示眼下正在发生的动作，用现在进行时 are moving。"
+    },
+    {
+      "id": "tq-5",
+      "tenseId": "present-perfect",
+      "tier": "core",
+      "before": "We ",
+      "answer": "have lived",
+      "after": " in this quiet neighborhood since 2019.",
+      "zh": "自 2019 年起我们就一直住在这个安静的街区。",
+      "options": [
+        "have lived",
+        "lived",
+        "live",
+        "will live"
+      ],
+      "explanation": "since + 过去年份表示动作从过去持续到现在，用现在完成时。"
+    },
+    {
+      "id": "tq-6",
+      "tenseId": "present-perfect",
+      "tier": "core",
+      "before": "Sorry, I cannot lend you that book—I ",
+      "answer": "have not finished",
+      "after": " reading it yet.",
+      "zh": "抱歉我还不能借给你那本书——我还没读完呢。",
+      "options": [
+        "have not finished",
+        "did not finish",
+        "am not finishing",
+        "will not finish"
+      ],
+      "explanation": "yet 常与现在完成时否定句连用，说明到现在为止还没读完。"
+    },
+    {
+      "id": "tq-7",
+      "tenseId": "past-simple",
+      "tier": "core",
+      "before": "I ",
+      "answer": "bought",
+      "after": " this pocket dictionary two days ago.",
+      "zh": "两天前我买了这本袖珍词典。",
+      "options": [
+        "bought",
+        "have bought",
+        "buy",
+        "was buying"
+      ],
+      "explanation": "two days ago 是明确的过去时间点，用一般过去时 bought，不能用现在完成时。"
+    },
+    {
+      "id": "tq-8",
+      "tenseId": "past-simple",
+      "tier": "core",
+      "before": "Last night we ",
+      "answer": "watched",
+      "after": " a short English film without subtitles.",
+      "zh": "昨晚我们没开字幕看了一部英文短片。",
+      "options": [
+        "watched",
+        "have watched",
+        "are watching",
+        "had watched"
+      ],
+      "explanation": "Last night 明确发生在过去并已结束，用一般过去时 watched。"
+    },
+    {
+      "id": "tq-9",
+      "tenseId": "past-continuous",
+      "tier": "core",
+      "before": "I ",
+      "answer": "was cooking",
+      "after": " dinner when the phone suddenly rang.",
+      "zh": "电话突然响起来时，我正在做晚饭。",
+      "options": [
+        "was cooking",
+        "cooked",
+        "am cooking",
+        "have cooked"
+      ],
+      "explanation": "过去某一突发动作（rang）发生时，另一个持续进行的背景动作用过去进行时 was cooking。"
+    },
+    {
+      "id": "tq-10",
+      "tenseId": "past-continuous",
+      "tier": "core",
+      "before": "At nine last night, they ",
+      "answer": "were practicing",
+      "after": " dialogues together.",
+      "zh": "昨晚九点整时，他们正在一起练对话。",
+      "options": [
+        "were practicing",
+        "practiced",
+        "have practiced",
+        "are practicing"
+      ],
+      "explanation": "At nine last night 指向过去某个具体时刻，用过去进行时。"
+    },
+    {
+      "id": "tq-11",
+      "tenseId": "past-perfect",
+      "tier": "core",
+      "before": "By the time we arrived at the station, the train ",
+      "answer": "had left",
+      "after": ".",
+      "zh": "我们赶到车站时，火车就已经开走了。",
+      "options": [
+        "had left",
+        "has left",
+        "left",
+        "was leaving"
+      ],
+      "explanation": "arrived 是过去时间，火车开走在“到达之前”，即“过去的过去”，用 had left。"
+    },
+    {
+      "id": "tq-12",
+      "tenseId": "past-perfect",
+      "tier": "core",
+      "before": "She realized she ",
+      "answer": "had forgotten",
+      "after": " her student card at home.",
+      "zh": "她当时意识到自己把学生卡忘在家里了。",
+      "options": [
+        "had forgotten",
+        "forgot",
+        "has forgotten",
+        "forgets"
+      ],
+      "explanation": "忘在家里发生在意识到（realized）之前，用过去完成时。"
+    },
+    {
+      "id": "tq-13",
+      "tenseId": "future-simple",
+      "tier": "core",
+      "before": "Hold on, I ",
+      "answer": "will open",
+      "after": " the window for some fresh air.",
+      "zh": "稍等，我这就去开窗透透气。",
+      "options": [
+        "will open",
+        "opened",
+        "have opened",
+        "had opened"
+      ],
+      "explanation": "说话当下临时决定去做的动作，用一般将来时 will open。"
+    },
+    {
+      "id": "tq-14",
+      "tenseId": "future-simple",
+      "tier": "core",
+      "before": "We ",
+      "answer": "are going to visit",
+      "after": " the history museum next Saturday.",
+      "zh": "我们打算下周六去参观历史博物馆。",
+      "options": [
+        "are going to visit",
+        "visited",
+        "have visited",
+        "were visiting"
+      ],
+      "explanation": "next Saturday 表示将来计划，用一般将来时 are going to visit。"
+    },
+    {
+      "id": "tq-15",
+      "tenseId": "past-future-simple",
+      "tier": "core",
+      "before": "He promised that he ",
+      "answer": "would send",
+      "after": " me the notes the next morning.",
+      "zh": "他当时答应第二天早上把笔记发给我。",
+      "options": [
+        "would send",
+        "will send",
+        "sent",
+        "has sent"
+      ],
+      "explanation": "主句 promised 是过去时，从句表随后的将来用过去将来时 would send。"
+    },
+    {
+      "id": "tq-16",
+      "tenseId": "past-future-simple",
+      "tier": "core",
+      "before": "I knew the rain ",
+      "answer": "would stop",
+      "after": " before the picnic began.",
+      "zh": "我当时就知道野餐开始前雨会停的。",
+      "options": [
+        "would stop",
+        "will stop",
+        "stops",
+        "has stopped"
+      ],
+      "explanation": "knew 为过去时，站在过去看随后的将来动作，用 would stop。"
+    },
+    {
+      "id": "tq-17",
+      "tenseId": "present-perfect-continuous",
+      "tier": "extended",
+      "before": "Your eyes look tired—how long ",
+      "answer": "have you been staring",
+      "after": " at the screen?",
+      "zh": "你的眼睛看起来很累——你盯着屏幕看多久了？",
+      "options": [
+        "have you been staring",
+        "did you stare",
+        "do you stare",
+        "had you stared"
+      ],
+      "explanation": "由眼前的疲劳状态追溯刚才一直在持续的动作，用现在完成进行时。"
+    },
+    {
+      "id": "tq-18",
+      "tenseId": "past-perfect-continuous",
+      "tier": "extended",
+      "before": "The road was wet because it ",
+      "answer": "had been raining",
+      "after": " all night.",
+      "zh": "路面当时是湿的，因为之前整晚都在下雨。",
+      "options": [
+        "had been raining",
+        "has been raining",
+        "rained",
+        "is raining"
+      ],
+      "explanation": "解释过去某状态（路面湿）的原因，强调此前持续一整晚，用过去完成进行时。"
+    },
+    {
+      "id": "tq-19",
+      "tenseId": "future-continuous",
+      "tier": "extended",
+      "before": "Do not call at eight tomorrow—I ",
+      "answer": "will be taking",
+      "after": " my speaking test.",
+      "zh": "明天八点别打电话来——那时我正考口语呢。",
+      "options": [
+        "will be taking",
+        "took",
+        "have taken",
+        "take"
+      ],
+      "explanation": "明天八点正处于考试进行中，用将来进行时 will be taking。"
+    },
+    {
+      "id": "tq-20",
+      "tenseId": "future-perfect",
+      "tier": "extended",
+      "before": "By the end of this year, we ",
+      "answer": "will have learned",
+      "after": " over a thousand sentences.",
+      "zh": "到今年年底时，我们就已经学完一千多句话了。",
+      "options": [
+        "will have learned",
+        "learned",
+        "are learning",
+        "would learn"
+      ],
+      "explanation": "By + 将来时间节点（到今年年底时已经完成），用将来完成时。"
+    },
+    {
+      "id": "tq-21",
+      "tenseId": "future-perfect-continuous",
+      "tier": "extended",
+      "before": "By next month, she ",
+      "answer": "will have been teaching",
+      "after": " here for ten full years.",
+      "zh": "到下个月时，她就在这里连续任教整整十年了。",
+      "options": [
+        "will have been teaching",
+        "taught",
+        "teaches",
+        "was teaching"
+      ],
+      "explanation": "By next month（将来节点）+ for ten full years（持续时长），用将来完成进行时。"
+    },
+    {
+      "id": "tq-22",
+      "tenseId": "past-future-continuous",
+      "tier": "extended",
+      "before": "She told me she ",
+      "answer": "would be waiting",
+      "after": " at the café at three.",
+      "zh": "她当时告诉我三点时她会在咖啡馆等着。",
+      "options": [
+        "would be waiting",
+        "will be waiting",
+        "waited",
+        "has waited"
+      ],
+      "explanation": "主句 told 为过去时，转述后续某时刻“将会正在做”，用过去将来进行时。"
+    },
+    {
+      "id": "tq-23",
+      "tenseId": "past-future-perfect",
+      "tier": "extended",
+      "before": "They hoped they ",
+      "answer": "would have finished",
+      "after": " the bridge before winter came.",
+      "zh": "他们当时希望在冬天来临前就已经修完那座桥。",
+      "options": [
+        "would have finished",
+        "will have finished",
+        "finished",
+        "are finishing"
+      ],
+      "explanation": "站在过去（hoped）设想随后某节点前“就已经完成”，用过去将来完成时。"
+    },
+    {
+      "id": "tq-24",
+      "tenseId": "past-future-perfect-continuous",
+      "tier": "extended",
+      "before": "He calculated that by May he ",
+      "answer": "would have been running",
+      "after": " daily for six months.",
+      "zh": "他当时算过，到五月他就连续每天跑步满六个月了。",
+      "options": [
+        "would have been running",
+        "will have been running",
+        "ran",
+        "is running"
+      ],
+      "explanation": "主句 calculated 为过去时，搭配 by May + for six months 用过去将来完成进行时。"
+    }
+  ],
+  "times": [
+    {
+      "id": "present",
+      "label": "现在",
+      "en": "Present"
+    },
+    {
+      "id": "past",
+      "label": "过去",
+      "en": "Past"
+    },
+    {
+      "id": "future",
+      "label": "将来",
+      "en": "Future"
+    },
+    {
+      "id": "past-future",
+      "label": "过去将来",
+      "en": "Past Future"
+    }
+  ],
+  "aspects": [
+    {
+      "id": "simple",
+      "label": "一般体",
+      "en": "Simple"
+    },
+    {
+      "id": "continuous",
+      "label": "进行体",
+      "en": "Continuous"
+    },
+    {
+      "id": "perfect",
+      "label": "完成体",
+      "en": "Perfect"
+    },
+    {
+      "id": "perfect-continuous",
+      "label": "完成进行体",
+      "en": "Perfect Continuous"
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "write",
+      "label": "写报告 (write)",
+      "verb": "write"
+    },
+    {
+      "id": "read",
+      "label": "读英文书 (read)",
+      "verb": "read"
+    },
+    {
+      "id": "work",
+      "label": "做项目 (work)",
+      "verb": "work"
+    }
+  ]
+}

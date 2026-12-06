@@ -1,0 +1,414 @@
+{
+  "questions": [
+    {
+      "id": "wo-01",
+      "category": "时间与地点状语",
+      "chinese": "我昨天在图书馆遇见了她。",
+      "wrongExample": "I yesterday in the library met her.",
+      "correctChunks": [
+        "I",
+        "met her",
+        "in the library",
+        "yesterday."
+      ],
+      "shuffledChunks": [
+        "yesterday.",
+        "in the library",
+        "I",
+        "met her"
+      ],
+      "correctSentence": "I met her in the library yesterday.",
+      "explanation": "英文习惯先说主干（I met her），再把地点状语放在时间状语之前（地点 + 时间），不把时间地点夹在主谓之间。"
+    },
+    {
+      "id": "wo-02",
+      "category": "时间与地点状语",
+      "chinese": "会议将于明天上午九点在三楼开始。",
+      "wrongExample": "The meeting tomorrow morning at nine on the third floor will start.",
+      "correctChunks": [
+        "The meeting",
+        "will start",
+        "on the third floor",
+        "at nine",
+        "tomorrow morning."
+      ],
+      "shuffledChunks": [
+        "tomorrow morning.",
+        "will start",
+        "at nine",
+        "The meeting",
+        "on the third floor"
+      ],
+      "correctSentence": "The meeting will start on the third floor at nine tomorrow morning.",
+      "explanation": "英文地点在前、时间在后；多个时间状语并列时，小时间（at nine）放在大时间（tomorrow morning）之前，与中文顺序相反。"
+    },
+    {
+      "id": "wo-03",
+      "category": "时间与地点状语",
+      "chinese": "他上周五从上海坐高铁回到了杭州。",
+      "wrongExample": "He last Friday by high-speed train returned to Hangzhou from Shanghai.",
+      "correctChunks": [
+        "He",
+        "returned to Hangzhou",
+        "from Shanghai",
+        "by high-speed train",
+        "last Friday."
+      ],
+      "shuffledChunks": [
+        "last Friday.",
+        "from Shanghai",
+        "He",
+        "by high-speed train",
+        "returned to Hangzhou"
+      ],
+      "correctSentence": "He returned to Hangzhou from Shanghai by high-speed train last Friday.",
+      "explanation": "谓语动词紧跟主语，随后按「去向/地点 → 方式 → 时间」排列状语，句子立刻清晰自然。"
+    },
+    {
+      "id": "wo-04",
+      "category": "时间与地点状语",
+      "chinese": "我们每天晚饭后在公园散步二十分钟。",
+      "wrongExample": "We every day after dinner in the park walk for twenty minutes.",
+      "correctChunks": [
+        "We",
+        "walk",
+        "in the park",
+        "for twenty minutes",
+        "after dinner",
+        "every day."
+      ],
+      "shuffledChunks": [
+        "every day.",
+        "for twenty minutes",
+        "We",
+        "after dinner",
+        "in the park",
+        "walk"
+      ],
+      "correctSentence": "We walk in the park for twenty minutes after dinner every day.",
+      "explanation": "中文习惯把「每天晚饭后」放主语后，英文先把动作与地点（walk in the park）说完，再按「时长 → 具体时段 → 频率」排在句尾。"
+    },
+    {
+      "id": "wo-05",
+      "category": "宾语从句语序",
+      "chinese": "你能告诉我邮局在哪里吗？",
+      "wrongExample": "Could you tell me where is the post office?",
+      "correctChunks": [
+        "Could you",
+        "tell me",
+        "where",
+        "the post office",
+        "is?"
+      ],
+      "shuffledChunks": [
+        "is?",
+        "where",
+        "Could you",
+        "the post office",
+        "tell me"
+      ],
+      "correctSentence": "Could you tell me where the post office is?",
+      "explanation": "宾语从句一律用陈述语序（连接词 + 主语 + 谓语），不能把 is 提到 the post office 前面。"
+    },
+    {
+      "id": "wo-06",
+      "category": "宾语从句语序",
+      "chinese": "我不知道她为什么今天没有来。",
+      "wrongExample": "I don't know why didn't she come today.",
+      "correctChunks": [
+        "I don't know",
+        "why",
+        "she didn't come",
+        "today."
+      ],
+      "shuffledChunks": [
+        "today.",
+        "she didn't come",
+        "I don't know",
+        "why"
+      ],
+      "correctSentence": "I don't know why she didn't come today.",
+      "explanation": "why 引导宾语从句时保持「主语 + 助动词/谓语」（she didn't come），去掉一般疑问句的倒装。"
+    },
+    {
+      "id": "wo-07",
+      "category": "宾语从句语序",
+      "chinese": "请问你记得火车几点出发吗？",
+      "wrongExample": "Do you remember what time does the train leave?",
+      "correctChunks": [
+        "Do you remember",
+        "what time",
+        "the train",
+        "leaves?"
+      ],
+      "shuffledChunks": [
+        "leaves?",
+        "what time",
+        "Do you remember",
+        "the train"
+      ],
+      "correctSentence": "Do you remember what time the train leaves?",
+      "explanation": "主句已经是疑问句（Do you remember），从句不再需要助动词 does，直接把主语 the train 放在谓语 leaves 之前。"
+    },
+    {
+      "id": "wo-08",
+      "category": "宾语从句语序",
+      "chinese": "我们还不确定这个方案是否可行。",
+      "wrongExample": "We are not sure whether will this plan work.",
+      "correctChunks": [
+        "We are not sure",
+        "whether",
+        "this plan",
+        "will work."
+      ],
+      "shuffledChunks": [
+        "will work.",
+        "this plan",
+        "whether",
+        "We are not sure"
+      ],
+      "correctSentence": "We are not sure whether this plan will work.",
+      "explanation": "whether/if 引导宾语从句时同样必须用陈述语序：this plan will work，不能写成 will this plan work。"
+    },
+    {
+      "id": "wo-09",
+      "category": "定语后置修饰",
+      "chinese": "桌上那本蓝色封面的书是我的。",
+      "wrongExample": "On the desk the blue cover book is mine.",
+      "correctChunks": [
+        "The book",
+        "with a blue cover",
+        "on the desk",
+        "is mine."
+      ],
+      "shuffledChunks": [
+        "is mine.",
+        "on the desk",
+        "The book",
+        "with a blue cover"
+      ],
+      "correctSentence": "The book with a blue cover on the desk is mine.",
+      "explanation": "英文里介词短语作定语（with a blue cover、on the desk）要放在被修饰名词 the book 的后面，中文则习惯全部堆在名词前面。"
+    },
+    {
+      "id": "wo-10",
+      "category": "定语后置修饰",
+      "chinese": "正在窗边看书的那个女孩是我妹妹。",
+      "wrongExample": "Reading by the window the girl is my sister.",
+      "correctChunks": [
+        "The girl",
+        "reading",
+        "by the window",
+        "is my sister."
+      ],
+      "shuffledChunks": [
+        "is my sister.",
+        "by the window",
+        "reading",
+        "The girl"
+      ],
+      "correctSentence": "The girl reading by the window is my sister.",
+      "explanation": "分词短语（reading by the window）修饰名词时属于长定语，必须后置紧跟 The girl。"
+    },
+    {
+      "id": "wo-11",
+      "category": "定语后置修饰",
+      "chinese": "我今天有很多重要的事情要做。",
+      "wrongExample": "I have many to do important things today.",
+      "correctChunks": [
+        "I have",
+        "many important things",
+        "to do",
+        "today."
+      ],
+      "shuffledChunks": [
+        "today.",
+        "to do",
+        "I have",
+        "many important things"
+      ],
+      "correctSentence": "I have many important things to do today.",
+      "explanation": "单个形容词（important）前置，不定式短语（to do）作定语必须后置放在 things 之后。"
+    },
+    {
+      "id": "wo-12",
+      "category": "定语后置修饰",
+      "chinese": "你刚才推荐的那家餐馆味道真不错。",
+      "wrongExample": "You just recommended that restaurant tastes really good.",
+      "correctChunks": [
+        "The restaurant",
+        "that you just recommended",
+        "tastes",
+        "really good."
+      ],
+      "shuffledChunks": [
+        "really good.",
+        "that you just recommended",
+        "tastes",
+        "The restaurant"
+      ],
+      "correctSentence": "The restaurant that you just recommended tastes really good.",
+      "explanation": "定语从句永远紧跟在先行词（The restaurant）之后，先把中心名词拎出来，再用 that 从句补充限定。"
+    },
+    {
+      "id": "wo-13",
+      "category": "频率副词与否定",
+      "chinese": "她开会从来不迟到。",
+      "wrongExample": "She is late never for meetings.",
+      "correctChunks": [
+        "She",
+        "is",
+        "never",
+        "late",
+        "for meetings."
+      ],
+      "shuffledChunks": [
+        "for meetings.",
+        "late",
+        "She",
+        "never",
+        "is"
+      ],
+      "correctSentence": "She is never late for meetings.",
+      "explanation": "频率副词（always / usually / often / never）口诀：「be 动词、助动词、情态动词之后，实义动词之前」。"
+    },
+    {
+      "id": "wo-14",
+      "category": "频率副词与否定",
+      "chinese": "我平时很少在工作日喝咖啡。",
+      "wrongExample": "I drink seldom coffee on weekdays.",
+      "correctChunks": [
+        "I",
+        "seldom",
+        "drink coffee",
+        "on weekdays."
+      ],
+      "shuffledChunks": [
+        "on weekdays.",
+        "drink coffee",
+        "I",
+        "seldom"
+      ],
+      "correctSentence": "I seldom drink coffee on weekdays.",
+      "explanation": "seldom 修饰实义动词 drink 时应放在动词之前（I seldom drink），不能插在动词和宾语 coffee 之间。"
+    },
+    {
+      "id": "wo-15",
+      "category": "频率副词与否定",
+      "chinese": "我差点就忘记锁门了。",
+      "wrongExample": "I forgot almost to lock the door.",
+      "correctChunks": [
+        "I",
+        "almost",
+        "forgot",
+        "to lock the door."
+      ],
+      "shuffledChunks": [
+        "to lock the door.",
+        "forgot",
+        "almost",
+        "I"
+      ],
+      "correctSentence": "I almost forgot to lock the door.",
+      "explanation": "almost / hardly / nearly 这类程度副词同样放在实义动词 forgot 之前，不可拆开 forgot to。"
+    },
+    {
+      "id": "wo-16",
+      "category": "方式与程度状语",
+      "chinese": "她英语说得非常流利。",
+      "wrongExample": "She very fluently speaks English.",
+      "correctChunks": [
+        "She",
+        "speaks English",
+        "very fluently."
+      ],
+      "shuffledChunks": [
+        "very fluently.",
+        "She",
+        "speaks English"
+      ],
+      "correctSentence": "She speaks English very fluently.",
+      "explanation": "英文里「动词 + 宾语」不能被方式副词强行隔开，不能说 speaks very fluently English，应把 very fluently 放到宾语后面。"
+    },
+    {
+      "id": "wo-17",
+      "category": "方式与程度状语",
+      "chinese": "我非常喜欢这个安静的小镇。",
+      "wrongExample": "I very like this quiet town.",
+      "correctChunks": [
+        "I",
+        "like",
+        "this quiet town",
+        "very much."
+      ],
+      "shuffledChunks": [
+        "very much.",
+        "this quiet town",
+        "like",
+        "I"
+      ],
+      "correctSentence": "I like this quiet town very much.",
+      "explanation": "very 不能直接修饰动词 like；表示“非常喜欢”要用 very much 放在宾语之后，或用 really 放在 like 之前。"
+    },
+    {
+      "id": "wo-18",
+      "category": "方式与程度状语",
+      "chinese": "这个箱子够轻，她自己就能提起来。",
+      "wrongExample": "The box is enough light for her to carry alone.",
+      "correctChunks": [
+        "The box",
+        "is",
+        "light enough",
+        "for her",
+        "to carry alone."
+      ],
+      "shuffledChunks": [
+        "to carry alone.",
+        "light enough",
+        "for her",
+        "is",
+        "The box"
+      ],
+      "correctSentence": "The box is light enough for her to carry alone.",
+      "explanation": "enough 修饰名词放前面（enough time），修饰形容词/副词必须放后面（light enough），这是高频扣分点。"
+    },
+    {
+      "id": "wo-19",
+      "category": "感叹句与固定语序",
+      "chinese": "这部电影多么有意思啊！",
+      "wrongExample": "How an interesting movie this is!",
+      "correctChunks": [
+        "What",
+        "an interesting movie",
+        "this is!"
+      ],
+      "shuffledChunks": [
+        "this is!",
+        "What",
+        "an interesting movie"
+      ],
+      "correctSentence": "What an interesting movie this is!",
+      "explanation": "中心词是可数名词短语（an interesting movie）时用 What 引导感叹句；只有中心词是形容词/副词时才用 How（How interesting this movie is!）。"
+    },
+    {
+      "id": "wo-20",
+      "category": "感叹句与固定语序",
+      "chinese": "你能把那张地图递给我吗？",
+      "wrongExample": "Could you pass to me that map?",
+      "correctChunks": [
+        "Could you",
+        "pass",
+        "that map",
+        "to me?"
+      ],
+      "shuffledChunks": [
+        "to me?",
+        "Could you",
+        "that map",
+        "pass"
+      ],
+      "correctSentence": "Could you pass that map to me?",
+      "explanation": "双宾语只有两种合法语序：pass me that map（间宾 + 直宾）或 pass that map to me（直宾 + to + 间宾），不可把 to me 夹在中间。"
+    }
+  ]
+}

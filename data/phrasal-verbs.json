@@ -1,0 +1,1406 @@
+{
+  "families": [
+    {
+      "id": "pv-get",
+      "verb": "get",
+      "verbZh": "得到，到达，变得",
+      "category": "日常高频",
+      "tip": "get 表示“从一处到达另一状态”，关键看后面的小品词指向哪里。",
+      "items": [
+        {
+          "phrase": "get up",
+          "particle": "up",
+          "particleHint": "up = 起立向上",
+          "zh": "起床，站起来",
+          "exampleEn": "I usually get up at six thirty on weekdays.",
+          "exampleZh": "工作日我通常六点半起床。"
+        },
+        {
+          "phrase": "get over",
+          "particle": "over",
+          "particleHint": "over = 跨过障碍",
+          "zh": "克服，从……恢复",
+          "exampleEn": "Warm soup helps me get over a winter cold.",
+          "exampleZh": "一碗热汤能帮我从冬天的感冒中恢复过来。"
+        },
+        {
+          "phrase": "get on",
+          "particle": "on",
+          "particleHint": "on = 踏上交通工具",
+          "zh": "上车；相处；进展",
+          "exampleEn": "Please let passengers off before you get on.",
+          "exampleZh": "上车前请先让车里的乘客下来。"
+        },
+        {
+          "phrase": "get off",
+          "particle": "off",
+          "particleHint": "off = 离开脱离",
+          "zh": "下车；动身",
+          "exampleEn": "We need to get off at the next subway stop.",
+          "exampleZh": "我们得在下一站下地铁。"
+        },
+        {
+          "phrase": "get back",
+          "particle": "back",
+          "particleHint": "back = 回到原处",
+          "zh": "回来，取回",
+          "exampleEn": "Call me as soon as you get back home.",
+          "exampleZh": "你一回到家就给我打个电话。"
+        },
+        {
+          "phrase": "get through",
+          "particle": "through",
+          "particleHint": "through = 穿过难关",
+          "zh": "熬过，通过；接通电话",
+          "exampleEn": "Good friends help us get through hard weeks.",
+          "exampleZh": "好朋友会帮我们熬过艰难的日子。"
+        }
+      ]
+    },
+    {
+      "id": "pv-take",
+      "verb": "take",
+      "verbZh": "拿，带，接受",
+      "category": "日常高频",
+      "tip": "take 是“带走/接手”，搭配 off、up、over、in 后意思画面极鲜明。",
+      "items": [
+        {
+          "phrase": "take off",
+          "particle": "off",
+          "particleHint": "off = 离开地面/身体",
+          "zh": "起飞；脱掉；突然走红",
+          "exampleEn": "Please take off your wet coat at the door.",
+          "exampleZh": "请在门口把湿外套脱下来。"
+        },
+        {
+          "phrase": "take up",
+          "particle": "up",
+          "particleHint": "up = 拿起开始/占满",
+          "zh": "开始学；占据时间空间",
+          "exampleEn": "Many adults take up painting to relax on weekends.",
+          "exampleZh": "很多成年人周末开始学画画来放松。"
+        },
+        {
+          "phrase": "take over",
+          "particle": "over",
+          "particleHint": "over = 跨过去接管",
+          "zh": "接管，接手",
+          "exampleEn": "My sister will take over the family bookstore soon.",
+          "exampleZh": "我姐姐很快就会接手家里的小书店。"
+        },
+        {
+          "phrase": "take in",
+          "particle": "in",
+          "particleHint": "in = 收入脑海/内部",
+          "zh": "吸收，理解；收留",
+          "exampleEn": "Short notes help beginners take in new rules easily.",
+          "exampleZh": "简短笔记能帮初学者轻松吸收新规则。"
+        },
+        {
+          "phrase": "take out",
+          "particle": "out",
+          "particleHint": "out = 拿出户外",
+          "zh": "取出，带出；倒垃圾",
+          "exampleEn": "Remember to take out the trash before leaving.",
+          "exampleZh": "出门前记得把垃圾带出去倒了。"
+        },
+        {
+          "phrase": "take back",
+          "particle": "back",
+          "particleHint": "back = 收回退回",
+          "zh": "收回前言，退货",
+          "exampleEn": "I must take back what I said in anger.",
+          "exampleZh": "我必须收回我刚才气头上说的话。"
+        }
+      ]
+    },
+    {
+      "id": "pv-put",
+      "verb": "put",
+      "verbZh": "放，放置",
+      "category": "日常高频",
+      "tip": "put 表“放到某处”：放到外面=熄灭、放到以后=推迟、放到身上=穿上。",
+      "items": [
+        {
+          "phrase": "put on",
+          "particle": "on",
+          "particleHint": "on = 附着到身上",
+          "zh": "穿上，戴上；上演",
+          "exampleEn": "Put on a warm scarf before walking outside.",
+          "exampleZh": "出门散步前戴上一条暖和的围巾。"
+        },
+        {
+          "phrase": "put off",
+          "particle": "off",
+          "particleHint": "off = 推开延后",
+          "zh": "推迟，拖延",
+          "exampleEn": "Do not put off today's review until tomorrow.",
+          "exampleZh": "不要把今天的复习推迟到明天。"
+        },
+        {
+          "phrase": "put out",
+          "particle": "out",
+          "particleHint": "out = 弄灭/伸出",
+          "zh": "扑灭；发布；伸出",
+          "exampleEn": "Pour sand over the campfire to put out every spark.",
+          "exampleZh": "往篝火上倒沙子，把所有火星都扑灭。"
+        },
+        {
+          "phrase": "put up",
+          "particle": "up",
+          "particleHint": "up = 举起/张贴/搭建",
+          "zh": "张贴，搭建；容忍",
+          "exampleEn": "Let us put up the holiday lanterns this evening.",
+          "exampleZh": "今晚我们把节日灯笼挂起来吧。"
+        },
+        {
+          "phrase": "put down",
+          "particle": "down",
+          "particleHint": "down = 落到纸上/下方",
+          "zh": "放下；记下来",
+          "exampleEn": "Put down your phone and read for fifteen minutes.",
+          "exampleZh": "放下手机，静下心读十五分钟书。"
+        },
+        {
+          "phrase": "put away",
+          "particle": "away",
+          "particleHint": "away = 收到远处原位",
+          "zh": "收拾好，放回原处",
+          "exampleEn": "Please put away your notebooks after class.",
+          "exampleZh": "下课后请把笔记本收拾放好。"
+        }
+      ]
+    },
+    {
+      "id": "pv-give",
+      "verb": "give",
+      "verbZh": "给，付出",
+      "category": "日常高频",
+      "tip": "give up（向上交出=放弃）与 give in（向内退让=屈服）是最容易混的两组。",
+      "items": [
+        {
+          "phrase": "give up",
+          "particle": "up",
+          "particleHint": "up = 彻底放手",
+          "zh": "放弃，戒掉",
+          "exampleEn": "Never give up when you meet a tricky sentence.",
+          "exampleZh": "遇到棘手长句时千万不要放弃。"
+        },
+        {
+          "phrase": "give in",
+          "particle": "in",
+          "particleHint": "in = 往里退让",
+          "zh": "屈服，让步；上交",
+          "exampleEn": "Stay patient and do not give in to boredom.",
+          "exampleZh": "保持耐心，别向一时的枯燥妥协。"
+        },
+        {
+          "phrase": "give out",
+          "particle": "out",
+          "particleHint": "out = 向外分发/耗尽",
+          "zh": "分发；耗尽，精疲力竭",
+          "exampleEn": "Volunteers give out water bottles at the finish line.",
+          "exampleZh": "志愿者们在终点线分发瓶装水。"
+        },
+        {
+          "phrase": "give away",
+          "particle": "away",
+          "particleHint": "away = 送走",
+          "zh": "免费赠送；泄露秘密",
+          "exampleEn": "We plan to give away old storybooks to a village school.",
+          "exampleZh": "我们打算把旧故事书捐给乡村学校。"
+        },
+        {
+          "phrase": "give back",
+          "particle": "back",
+          "particleHint": "back = 退还回去",
+          "zh": "归还，回馈",
+          "exampleEn": "Remember to give back the pen you borrowed yesterday.",
+          "exampleZh": "记得把昨天借的笔还给人家。"
+        },
+        {
+          "phrase": "give off",
+          "particle": "off",
+          "particleHint": "off = 向外散发",
+          "zh": "发出（气味、光、热）",
+          "exampleEn": "White lilies give off a sweet smell after rain.",
+          "exampleZh": "雨后的白百合散发出清甜的香气。"
+        }
+      ]
+    },
+    {
+      "id": "pv-look",
+      "verb": "look",
+      "verbZh": "看，注视",
+      "category": "日常高频",
+      "tip": "look 后接不同方向小品词，就像把视线射向不同地方（up 往上查词、into 往里调查）。",
+      "items": [
+        {
+          "phrase": "look up",
+          "particle": "up",
+          "particleHint": "up = 抬头查/仰望",
+          "zh": "查阅（词典）；好转",
+          "exampleEn": "Look up any unfamiliar root in the pocket chart.",
+          "exampleZh": "遇到不熟的词根，去口袋速查表里查一下。"
+        },
+        {
+          "phrase": "look after",
+          "particle": "after",
+          "particleHint": "after = 追随照看",
+          "zh": "照顾，照料",
+          "exampleEn": "Neighbors look after our cat while we travel.",
+          "exampleZh": "我们外出旅行时，邻居帮忙照看小猫。"
+        },
+        {
+          "phrase": "look for",
+          "particle": "for",
+          "particleHint": "for = 为了目标寻找",
+          "zh": "寻找，期待",
+          "exampleEn": "Always look for clear time clues in tense quizzes.",
+          "exampleZh": "做时态自测时，记得先找清晰的时间线索。"
+        },
+        {
+          "phrase": "look into",
+          "particle": "into",
+          "particleHint": "into = 深入内部",
+          "zh": "调查，研究",
+          "exampleEn": "The team will look into that bug right away.",
+          "exampleZh": "团队会立刻深入排查那个问题。"
+        },
+        {
+          "phrase": "look out",
+          "particle": "out",
+          "particleHint": "out = 往外警觉",
+          "zh": "当心，留神",
+          "exampleEn": "Look out for wet steps near the front gate.",
+          "exampleZh": "小心大门口附近湿滑的台阶。"
+        },
+        {
+          "phrase": "look over",
+          "particle": "over",
+          "particleHint": "over = 从头到尾扫一遍",
+          "zh": "快速浏览，检查",
+          "exampleEn": "Take two minutes to look over your answers first.",
+          "exampleZh": "先花两分钟把答案整体检查一遍。"
+        }
+      ]
+    },
+    {
+      "id": "pv-make",
+      "verb": "make",
+      "verbZh": "制作，做成",
+      "category": "日常高频",
+      "tip": "make up 是高考四六级头号多义短语（编造 / 组成 / 弥补 / 和好 / 化妆）。",
+      "items": [
+        {
+          "phrase": "make up",
+          "particle": "up",
+          "particleHint": "up = 拼凑完整/补齐",
+          "zh": "编造；组成；弥补；和好",
+          "exampleEn": "Do not make up excuses when you forget homework.",
+          "exampleZh": "忘记写作业时不要编借口。"
+        },
+        {
+          "phrase": "make out",
+          "particle": "out",
+          "particleHint": "out = 辨认出来",
+          "zh": "勉强看清，听懂，理解",
+          "exampleEn": "Can you make out the tiny street sign in the fog?",
+          "exampleZh": "大雾里你能看清那个小小的路牌吗？"
+        },
+        {
+          "phrase": "make of",
+          "particle": "of",
+          "particleHint": "of = 认为/理解",
+          "zh": "认为，理解，看待",
+          "exampleEn": "What do you make of this new study schedule?",
+          "exampleZh": "你对这个新的学习时间表怎么看？"
+        },
+        {
+          "phrase": "make over",
+          "particle": "over",
+          "particleHint": "over = 彻底翻新",
+          "zh": "翻新，改造；转让",
+          "exampleEn": "They plan to make over the old reading room.",
+          "exampleZh": "他们打算把那间老阅览室彻底翻新一下。"
+        },
+        {
+          "phrase": "make off",
+          "particle": "off",
+          "particleHint": "off = 溜走逃离",
+          "zh": "匆忙离开，逃走",
+          "exampleEn": "The cheeky squirrel tried to make off with a nut.",
+          "exampleZh": "那只调皮的松鼠想叼着坚果溜走。"
+        },
+        {
+          "phrase": "make for",
+          "particle": "for",
+          "particleHint": "for = 朝……促成/前往",
+          "zh": "走向；有助于，促成",
+          "exampleEn": "Short daily habits make for steady speaking fluency.",
+          "exampleZh": "每天短时好习惯有助于练出稳健的口语流利度。"
+        }
+      ]
+    },
+    {
+      "id": "pv-come",
+      "verb": "come",
+      "verbZh": "来，出现",
+      "category": "日常高频",
+      "tip": "come 常表“自然来到眼前”：偶遇 come across、出版/结果出来 come out。",
+      "items": [
+        {
+          "phrase": "come across",
+          "particle": "across",
+          "particleHint": "across = 横跨撞见",
+          "zh": "偶然遇到，无意中发现",
+          "exampleEn": "You often come across useful idioms while reading blogs.",
+          "exampleZh": "读英文博客时你常常会偶遇实用习语。"
+        },
+        {
+          "phrase": "come up",
+          "particle": "up",
+          "particleHint": "up = 冒出来",
+          "zh": "走近；被提出；突然出现",
+          "exampleEn": "New questions often come up during class discussion.",
+          "exampleZh": "课堂讨论时常常会冒出新问题。"
+        },
+        {
+          "phrase": "come out",
+          "particle": "out",
+          "particleHint": "out = 显露出来",
+          "zh": "出版，发行；结果出来；开花",
+          "exampleEn": "Exam scores usually come out on Friday afternoon.",
+          "exampleZh": "考试成绩通常周五下午出来。"
+        },
+        {
+          "phrase": "come back",
+          "particle": "back",
+          "particleHint": "back = 回到原点",
+          "zh": "回来；重新记起",
+          "exampleEn": "Old melodies soon come back when you hear them.",
+          "exampleZh": "听到老旋律时，记忆很快就会回来。"
+        },
+        {
+          "phrase": "come on",
+          "particle": "on",
+          "particleHint": "on = 推进加油",
+          "zh": "加油，快点；得了吧",
+          "exampleEn": "Come on, finish the last five cards before dinner.",
+          "exampleZh": "加油，晚饭前把最后五张词卡刷完。"
+        },
+        {
+          "phrase": "come true",
+          "particle": "true",
+          "particleHint": "true = 变成现实",
+          "zh": "（愿望、梦想）实现",
+          "exampleEn": "Keep working steadily and watch your dream come true.",
+          "exampleZh": "稳扎稳打坚持下去，看着你的梦想成真。"
+        }
+      ]
+    },
+    {
+      "id": "pv-go",
+      "verb": "go",
+      "verbZh": "去，进行",
+      "category": "日常高频",
+      "tip": "go 是“离开当前去往某处或延续”，注意 go over（仔细复习检查）和 go through（经历/通读）。",
+      "items": [
+        {
+          "phrase": "go on",
+          "particle": "on",
+          "particleHint": "on = 接着往前",
+          "zh": "继续，持续；发生",
+          "exampleEn": "Take a quick sip of water and go on reading.",
+          "exampleZh": "喝一小口水，然后继续读下去。"
+        },
+        {
+          "phrase": "go over",
+          "particle": "over",
+          "particleHint": "over = 再翻一遍",
+          "zh": "复习，仔细检查",
+          "exampleEn": "Let us go over these common prepositions once more.",
+          "exampleZh": "我们把这些常用介词再复习一遍吧。"
+        },
+        {
+          "phrase": "go out",
+          "particle": "out",
+          "particleHint": "out = 出门/熄灭",
+          "zh": "外出；（灯火）熄灭；过时",
+          "exampleEn": "We rarely go out for dinner on rainy weekdays.",
+          "exampleZh": "下雨的工作日我们很少外出吃晚饭。"
+        },
+        {
+          "phrase": "go through",
+          "particle": "through",
+          "particleHint": "through = 从头穿到尾",
+          "zh": "仔细浏览；经历困难",
+          "exampleEn": "Always go through the checklist before shipping code.",
+          "exampleZh": "交付前务必把检查清单从头过一遍。"
+        },
+        {
+          "phrase": "go off",
+          "particle": "off",
+          "particleHint": "off = 触发离开/变质",
+          "zh": "（闹钟）响；食物变质；熄灭",
+          "exampleEn": "My morning alarm will go off at seven sharp.",
+          "exampleZh": "我的早间闹钟七点整会准时响。"
+        },
+        {
+          "phrase": "go back",
+          "particle": "back",
+          "particleHint": "back = 退回",
+          "zh": "回去，追溯到",
+          "exampleEn": "You can go back to the chart anytime for review.",
+          "exampleZh": "你随时都可以回到总表页面复习。"
+        }
+      ]
+    },
+    {
+      "id": "pv-turn",
+      "verb": "turn",
+      "verbZh": "转，转动，变成",
+      "category": "行动与推进",
+      "tip": "电器开关（on/off）、音量调高低（up/down）和剧情反转（out）全都靠 turn。",
+      "items": [
+        {
+          "phrase": "turn on",
+          "particle": "on",
+          "particleHint": "on = 接通开启",
+          "zh": "打开（电源、灯、设备）",
+          "exampleEn": "Turn on the desk lamp before reading at night.",
+          "exampleZh": "晚上看书前先把台灯打开。"
+        },
+        {
+          "phrase": "turn off",
+          "particle": "off",
+          "particleHint": "off = 切断关闭",
+          "zh": "关掉（电源、通知）",
+          "exampleEn": "Turn off phone alerts during your twenty-minute drill.",
+          "exampleZh": "做二十分钟专练时先把手机提醒关掉。"
+        },
+        {
+          "phrase": "turn up",
+          "particle": "up",
+          "particleHint": "up = 拧大/露面",
+          "zh": "调大音量；意外出现",
+          "exampleEn": "Turn up the speaker slightly so everyone can hear.",
+          "exampleZh": "把音箱音量稍微调大一点，让大家都能听见。"
+        },
+        {
+          "phrase": "turn down",
+          "particle": "down",
+          "particleHint": "down = 拧小/往下压拒绝",
+          "zh": "调小音量；婉言拒绝",
+          "exampleEn": "Turn down the music when others are studying nearby.",
+          "exampleZh": "旁边有人学习时把音乐声调小一点。"
+        },
+        {
+          "phrase": "turn out",
+          "particle": "out",
+          "particleHint": "out = 最终现出结果",
+          "zh": "结果证明是，原来是",
+          "exampleEn": "Long words often turn out easy once you split them.",
+          "exampleZh": "长单词一拆开，结果往往会发现其实很简单。"
+        },
+        {
+          "phrase": "turn in",
+          "particle": "in",
+          "particleHint": "in = 交进里面",
+          "zh": "上交（作业）；上床睡觉",
+          "exampleEn": "Remember to turn in your worksheet on Friday.",
+          "exampleZh": "记得周五把练习卷交上来。"
+        }
+      ]
+    },
+    {
+      "id": "pv-break",
+      "verb": "break",
+      "verbZh": "打破，断开",
+      "category": "行动与推进",
+      "tip": "记住“咔嚓拆开/爆发”：break down 拆解/抛锚、break out 突然爆发、break up 解散拆分。",
+      "items": [
+        {
+          "phrase": "break down",
+          "particle": "down",
+          "particleHint": "down = 拆散倒下",
+          "zh": "拆解分析；（机器）出故障",
+          "exampleEn": "Break down long sentences into clear grammar chunks.",
+          "exampleZh": "把长句拆解成清晰的语法语块。"
+        },
+        {
+          "phrase": "break out",
+          "particle": "out",
+          "particleHint": "out = 冲破爆发",
+          "zh": "（战争、火灾、掌声）爆发",
+          "exampleEn": "Loud cheers break out whenever the home team scores.",
+          "exampleZh": "每当主队进球时，现场就会爆发出热烈欢呼。"
+        },
+        {
+          "phrase": "break up",
+          "particle": "up",
+          "particleHint": "up = 碎成几份",
+          "zh": "打碎；散会；（关系）分手",
+          "exampleEn": "Short breaks help break up two hours of heavy study.",
+          "exampleZh": "短暂休息能把两小时的高强度学习切分得更轻松。"
+        },
+        {
+          "phrase": "break in",
+          "particle": "in",
+          "particleHint": "in = 强行闯入/打断",
+          "zh": "破门而入；插嘴",
+          "exampleEn": "Do not break in while someone else is answering.",
+          "exampleZh": "别人还在回答问题时不要突然插嘴。"
+        },
+        {
+          "phrase": "break through",
+          "particle": "through",
+          "particleHint": "through = 冲破阻挡",
+          "zh": "突破，突围",
+          "exampleEn": "Sunlight managed to break through the morning fog.",
+          "exampleZh": "阳光穿透了清晨的薄雾。"
+        },
+        {
+          "phrase": "break away",
+          "particle": "away",
+          "particleHint": "away = 挣脱离开",
+          "zh": "挣脱，脱离旧习惯",
+          "exampleEn": "Try to break away from translating word by word.",
+          "exampleZh": "试着摆脱逐字死译的习惯。"
+        }
+      ]
+    },
+    {
+      "id": "pv-bring",
+      "verb": "bring",
+      "verbZh": "带来，引起",
+      "category": "行动与推进",
+      "tip": "bring 把东西带过来：bring up 带大（养育）/ 提出话题、bring back 带回回忆。",
+      "items": [
+        {
+          "phrase": "bring up",
+          "particle": "up",
+          "particleHint": "up = 养大/摆上台面",
+          "zh": "抚养长大；提出（话题）",
+          "exampleEn": "Please bring up any unclear rule in our Q&A.",
+          "exampleZh": "有哪条规则不清楚，请在答疑时直接提出来。"
+        },
+        {
+          "phrase": "bring back",
+          "particle": "back",
+          "particleHint": "back = 带回",
+          "zh": "归还，带回；唤起回忆",
+          "exampleEn": "Old photos bring back warm memories of primary school.",
+          "exampleZh": "老照片会唤起小学时期的温暖回忆。"
+        },
+        {
+          "phrase": "bring about",
+          "particle": "about",
+          "particleHint": "about = 带来周围变化",
+          "zh": "引起，导致，促成",
+          "exampleEn": "Tiny daily improvements bring about huge changes.",
+          "exampleZh": "每天微小的改进会带来巨大的变化。"
+        },
+        {
+          "phrase": "bring out",
+          "particle": "out",
+          "particleHint": "out = 显露/推出新品",
+          "zh": "推出（新书）；发挥出优势",
+          "exampleEn": "Good teachers bring out the best in every student.",
+          "exampleZh": "好老师能激发每位学生最好的一面。"
+        },
+        {
+          "phrase": "bring in",
+          "particle": "in",
+          "particleHint": "in = 引入进来",
+          "zh": "引进，引入；赚得",
+          "exampleEn": "Weekend markets bring in visitors from nearby towns.",
+          "exampleZh": "周末集市吸引来邻近城镇的游客。"
+        },
+        {
+          "phrase": "bring down",
+          "particle": "down",
+          "particleHint": "down = 拉低",
+          "zh": "降低（成本/价格），打倒",
+          "exampleEn": "Printing worksheets in black ink helps bring down costs.",
+          "exampleZh": "用黑白墨水打印练习卷有助于降低成本。"
+        }
+      ]
+    },
+    {
+      "id": "pv-set",
+      "verb": "set",
+      "verbZh": "设定，安放",
+      "category": "行动与推进",
+      "tip": "set 表“摆好准备行动”：set up 搭好成立、set off 出发出发点、set aside 拨出时间。",
+      "items": [
+        {
+          "phrase": "set up",
+          "particle": "up",
+          "particleHint": "up = 竖起搭好",
+          "zh": "建立，搭建，安装",
+          "exampleEn": "Set up a quiet desk corner only for evening study.",
+          "exampleZh": "专门在书桌一角布置出晚间安静学习区。"
+        },
+        {
+          "phrase": "set off",
+          "particle": "off",
+          "particleHint": "off = 离开出发/触发",
+          "zh": "出发，动身；触发警报",
+          "exampleEn": "We plan to set off early tomorrow before traffic.",
+          "exampleZh": "我们打算明天一早趁不堵车前出发。"
+        },
+        {
+          "phrase": "set out",
+          "particle": "out",
+          "particleHint": "out = 迈步出门/展开",
+          "zh": "动身；着手开始",
+          "exampleEn": "She decided to set out on a fresh reading challenge.",
+          "exampleZh": "她决定开启一项全新的阅读挑战。"
+        },
+        {
+          "phrase": "set down",
+          "particle": "down",
+          "particleHint": "down = 落笔写下",
+          "zh": "记下，放下",
+          "exampleEn": "Set down three new expressions in your notebook today.",
+          "exampleZh": "今天在笔记本上记下三条新表达吧。"
+        },
+        {
+          "phrase": "set back",
+          "particle": "back",
+          "particleHint": "back = 往后拨/受阻",
+          "zh": "推迟，阻碍；使花钱",
+          "exampleEn": "Heavy rain may set back the bridge repairs slightly.",
+          "exampleZh": "大雨可能会让修桥进度略微推迟。"
+        },
+        {
+          "phrase": "set aside",
+          "particle": "aside",
+          "particleHint": "aside = 留在一旁专用",
+          "zh": "留出（时间/钱），暂搁",
+          "exampleEn": "Set aside fifteen minutes before sleep for review.",
+          "exampleZh": "睡前留出十五分钟用来复习。"
+        }
+      ]
+    },
+    {
+      "id": "pv-keep",
+      "verb": "keep",
+      "verbZh": "保持，维持",
+      "category": "行动与推进",
+      "tip": "keep 自带“持续不断”属性：keep on 继续、keep up 跟上节奏、keep out 挡在外面。",
+      "items": [
+        {
+          "phrase": "keep on",
+          "particle": "on",
+          "particleHint": "on = 持续不断",
+          "zh": "继续不停地做",
+          "exampleEn": "Even if you miss one day, keep on practicing.",
+          "exampleZh": "哪怕漏了一天，也要继续坚持练习下去。"
+        },
+        {
+          "phrase": "keep up",
+          "particle": "up",
+          "particleHint": "up = 不掉队保持高度",
+          "zh": "保持，跟上（节奏/进度）",
+          "exampleEn": "Great work! Keep up the steady momentum this week.",
+          "exampleZh": "干得漂亮！这周继续保持这样稳定的势头。"
+        },
+        {
+          "phrase": "keep out",
+          "particle": "out",
+          "particleHint": "out = 挡在外面",
+          "zh": "挡在外面，勿入",
+          "exampleEn": "Thick curtains keep out morning glare from the desk.",
+          "exampleZh": "厚窗帘能把早晨刺眼的阳光挡在书桌外面。"
+        },
+        {
+          "phrase": "keep off",
+          "particle": "off",
+          "particleHint": "off = 远离不碰",
+          "zh": "避开，不靠近，勿踩",
+          "exampleEn": "Signs ask visitors to keep off the fresh green grass.",
+          "exampleZh": "牌子上写着请游客不要踩踏新绿的草坪。"
+        },
+        {
+          "phrase": "keep back",
+          "particle": "back",
+          "particleHint": "back = 留在后面/隐瞒",
+          "zh": "控制住；隐瞒；向后退",
+          "exampleEn": "Please keep back from the yellow subway safety line.",
+          "exampleZh": "请站在地铁黄色安全线后方。"
+        },
+        {
+          "phrase": "keep down",
+          "particle": "down",
+          "particleHint": "down = 压低",
+          "zh": "压低（声音），控制数量",
+          "exampleEn": "Keep down the noise in the quiet reading hall.",
+          "exampleZh": "在安静的阅览室里请压低声音。"
+        }
+      ]
+    },
+    {
+      "id": "pv-carry",
+      "verb": "carry",
+      "verbZh": "搬运，携带",
+      "category": "行动与推进",
+      "tip": "工作汇报极高频词组：carry out 执行落地、carry on 继续下去。",
+      "items": [
+        {
+          "phrase": "carry out",
+          "particle": "out",
+          "particleHint": "out = 做出来落地",
+          "zh": "执行，实施，完成计划",
+          "exampleEn": "Simple daily plans are much easier to carry out.",
+          "exampleZh": "简单的每日计划执行起来容易得多。"
+        },
+        {
+          "phrase": "carry on",
+          "particle": "on",
+          "particleHint": "on = 接着扛着走",
+          "zh": "继续进行，坚持",
+          "exampleEn": "Take a short breath and carry on with your draft.",
+          "exampleZh": "缓一口气，接着把你的草稿写完。"
+        },
+        {
+          "phrase": "carry away",
+          "particle": "away",
+          "particleHint": "away = 被带跑神",
+          "zh": "冲走；使激动忘形",
+          "exampleEn": "Do not let small praise carry away your focus.",
+          "exampleZh": "别让一点小表扬把你的专注力冲昏头脑。"
+        },
+        {
+          "phrase": "carry over",
+          "particle": "over",
+          "particleHint": "over = 跨到下一阶段",
+          "zh": "延续，结转到下期",
+          "exampleEn": "Unused points carry over to next month's challenge.",
+          "exampleZh": "未使用的积分会结转到下个月的挑战中。"
+        },
+        {
+          "phrase": "carry through",
+          "particle": "through",
+          "particleHint": "through = 撑过完成",
+          "zh": "顺利完成，渡过难关",
+          "exampleEn": "Calm habits carry through even on busy weekdays.",
+          "exampleZh": "从容的习惯在忙碌的工作日也能帮你稳稳撑过去。"
+        },
+        {
+          "phrase": "carry back",
+          "particle": "back",
+          "particleHint": "back = 带回到过去",
+          "zh": "使回忆起，带回",
+          "exampleEn": "The smell of rain can carry back childhood summers.",
+          "exampleZh": "雨后的气味常常把人带回童年的夏天。"
+        }
+      ]
+    },
+    {
+      "id": "pv-hold",
+      "verb": "hold",
+      "verbZh": "握住，保持",
+      "category": "行动与推进",
+      "tip": "日常和电话用语核心：hold on 别挂断/稍等、hold up 举起/耽搁堵车。",
+      "items": [
+        {
+          "phrase": "hold on",
+          "particle": "on",
+          "particleHint": "on = 抓紧别放",
+          "zh": "稍等，别挂断；坚持住",
+          "exampleEn": "Hold on a second while I look up that word.",
+          "exampleZh": "稍等一秒钟，我查一下那个单词。"
+        },
+        {
+          "phrase": "hold up",
+          "particle": "up",
+          "particleHint": "up = 举高/卡住停滞",
+          "zh": "举起；耽搁，阻塞交通",
+          "exampleEn": "Road repairs often hold up the morning bus.",
+          "exampleZh": "修路常常会耽搁早班公交。"
+        },
+        {
+          "phrase": "hold back",
+          "particle": "back",
+          "particleHint": "back = 拉住退后",
+          "zh": "抑制（情绪），阻挡，犹豫",
+          "exampleEn": "Do not hold back when asking questions in class.",
+          "exampleZh": "课堂提问时别不好意思开口。"
+        },
+        {
+          "phrase": "hold out",
+          "particle": "out",
+          "particleHint": "out = 伸出来/撑下去",
+          "zh": "伸出；坚持，维持供应",
+          "exampleEn": "Hold out your hand to feel the cool raindrops.",
+          "exampleZh": "伸出手感受一下凉爽的雨滴。"
+        },
+        {
+          "phrase": "hold off",
+          "particle": "off",
+          "particleHint": "off = 推开暂缓",
+          "zh": "推迟，暂时不行动",
+          "exampleEn": "Let us hold off buying new books until we finish this.",
+          "exampleZh": "先忍住不买新书，等把手头这本读完再说。"
+        },
+        {
+          "phrase": "hold down",
+          "particle": "down",
+          "particleHint": "down = 按住控制",
+          "zh": "按住，控制成本；保住工作",
+          "exampleEn": "Place a stone on the paper to hold down the corner.",
+          "exampleZh": "拿颗小石子压在纸角上别让风吹跑。"
+        }
+      ]
+    },
+    {
+      "id": "pv-work",
+      "verb": "work",
+      "verbZh": "工作，运转",
+      "category": "行动与推进",
+      "tip": "work out 一词多用（算出答案 / 健身锻炼 / 结果顺利解决），极值得整句记。",
+      "items": [
+        {
+          "phrase": "work out",
+          "particle": "out",
+          "particleHint": "out = 算出理顺/户外流汗",
+          "zh": "算出，想出；健身；进展顺利",
+          "exampleEn": "Try to work out the root meaning before checking answers.",
+          "exampleZh": "看答案前试着自己先推算出词根含义。"
+        },
+        {
+          "phrase": "work on",
+          "particle": "on",
+          "particleHint": "on = 在……上下功夫",
+          "zh": "致力于，打磨改进",
+          "exampleEn": "Spend ten minutes to work on vowel length today.",
+          "exampleZh": "今天花十分钟专门打磨一下元音长短。"
+        },
+        {
+          "phrase": "work up",
+          "particle": "up",
+          "particleHint": "up = 攒起来激发",
+          "zh": "鼓起（勇气），逐步建立",
+          "exampleEn": "Long walks quickly work up a healthy appetite.",
+          "exampleZh": "走远路很快就能让人胃口大开。"
+        },
+        {
+          "phrase": "work through",
+          "particle": "through",
+          "particleHint": "through = 逐条攻克",
+          "zh": "逐步解决，理顺处理",
+          "exampleEn": "Work through one section at a time without rushing.",
+          "exampleZh": "一次踏踏实实攻克一个板块，不用着急。"
+        },
+        {
+          "phrase": "work in",
+          "particle": "in",
+          "particleHint": "in = 穿插挤进",
+          "zh": "插入安排进日程",
+          "exampleEn": "Work in five minutes of review while waiting for tea.",
+          "exampleZh": "等茶泡好时顺手插进五分钟复习。"
+        },
+        {
+          "phrase": "work off",
+          "particle": "off",
+          "particleHint": "off = 消耗掉",
+          "zh": "消耗掉（热量/情绪/债务）",
+          "exampleEn": "A brisk evening jog helps work off daytime stress.",
+          "exampleZh": "傍晚快跑一圈能消耗掉白天的压力。"
+        }
+      ]
+    },
+    {
+      "id": "pv-run",
+      "verb": "run",
+      "verbZh": "跑，运转",
+      "category": "变化与交互",
+      "tip": "run out（跑光了=用完耗尽）与 run into（迎面撞上=偶遇/遇麻烦）必背！",
+      "items": [
+        {
+          "phrase": "run out",
+          "particle": "out",
+          "particleHint": "out = 跑空漏光",
+          "zh": "用完，耗尽",
+          "exampleEn": "Save your draft before your laptop batteries run out.",
+          "exampleZh": "电脑电池耗尽前记得把草稿保存好。"
+        },
+        {
+          "phrase": "run into",
+          "particle": "into",
+          "particleHint": "into = 一头撞进",
+          "zh": "偶遇；撞上麻烦",
+          "exampleEn": "You may run into tricky idioms in native novels.",
+          "exampleZh": "读原版小说时你可能会碰上棘手的习语。"
+        },
+        {
+          "phrase": "run over",
+          "particle": "over",
+          "particleHint": "over = 从上面碾过/顺一遍",
+          "zh": "快速过一遍；溢出；撞倒",
+          "exampleEn": "Let us run over the key words one last time.",
+          "exampleZh": "我们把核心单词最后快速过一遍吧。"
+        },
+        {
+          "phrase": "run away",
+          "particle": "away",
+          "particleHint": "away = 跑远逃开",
+          "zh": "逃跑，逃避",
+          "exampleEn": "Do not run away from long words—split them first.",
+          "exampleZh": "遇到长难词别躲着走——先把它拆开。"
+        },
+        {
+          "phrase": "run after",
+          "particle": "after",
+          "particleHint": "after = 在后面追",
+          "zh": "追赶，追求",
+          "exampleEn": "Puppies love to run after bright rolling balls.",
+          "exampleZh": "小狗喜欢追着滚来滚去的亮色小球跑。"
+        },
+        {
+          "phrase": "run through",
+          "particle": "through",
+          "particleHint": "through = 一穿到底",
+          "zh": "快速浏览，排练；贯穿",
+          "exampleEn": "Run through the whole script once before recording.",
+          "exampleZh": "正式录音前把整份稿子从头顺一遍。"
+        }
+      ]
+    },
+    {
+      "id": "pv-cut",
+      "verb": "cut",
+      "verbZh": "切，剪，削减",
+      "category": "变化与交互",
+      "tip": "cut down（砍倒/砍低=削减用量）和 cut off（剪断联系/断水断电）最常考。",
+      "items": [
+        {
+          "phrase": "cut down",
+          "particle": "down",
+          "particleHint": "down = 砍低减少",
+          "zh": "削减，减少；砍倒",
+          "exampleEn": "Try to cut down on sugary drinks during study hours.",
+          "exampleZh": "学习期间尽量少喝含糖饮料。"
+        },
+        {
+          "phrase": "cut off",
+          "particle": "off",
+          "particleHint": "off = 一刀切断",
+          "zh": "切断（供应/通话），隔绝",
+          "exampleEn": "Heavy snowstorms can cut off remote mountain roads.",
+          "exampleZh": "大暴雪有时会切断偏远山区的道路。"
+        },
+        {
+          "phrase": "cut out",
+          "particle": "out",
+          "particleHint": "out = 剪掉拿掉",
+          "zh": "删去，戒掉；剪下",
+          "exampleEn": "Cut out repeated labels to keep screens clean.",
+          "exampleZh": "删掉重复的标签，让页面保持清爽。"
+        },
+        {
+          "phrase": "cut in",
+          "particle": "in",
+          "particleHint": "in = 切进来",
+          "zh": "插嘴，插队，突然并线",
+          "exampleEn": "Wait for a pause before you politely cut in.",
+          "exampleZh": "等对方停顿一下再礼貌插话。"
+        },
+        {
+          "phrase": "cut back",
+          "particle": "back",
+          "particleHint": "back = 往回修剪",
+          "zh": "缩减（开支/预算）",
+          "exampleEn": "We decided to cut back on needless monthly bills.",
+          "exampleZh": "我们决定缩减不必要的每月开支。"
+        },
+        {
+          "phrase": "cut up",
+          "particle": "up",
+          "particleHint": "up = 彻底切碎",
+          "zh": "切碎，剪碎",
+          "exampleEn": "Cut up fresh carrots into small even cubes first.",
+          "exampleZh": "先把新鲜胡萝卜切成均匀的小丁。"
+        }
+      ]
+    },
+    {
+      "id": "pv-pick",
+      "verb": "pick",
+      "verbZh": "捡，摘，挑选",
+      "category": "变化与交互",
+      "tip": "pick up 是生活万能短语：捡起东西 / 开车接人 / 顺便学会一门外语。",
+      "items": [
+        {
+          "phrase": "pick up",
+          "particle": "up",
+          "particleHint": "up = 从地捡起/顺便习得",
+          "zh": "捡起；开车接人；学会",
+          "exampleEn": "Children pick up natural rhythm quickly by listening.",
+          "exampleZh": "孩子们通过多听能很快习得自然的语流节奏。"
+        },
+        {
+          "phrase": "pick out",
+          "particle": "out",
+          "particleHint": "out = 从一堆里挑出来",
+          "zh": "挑选出，辨认出",
+          "exampleEn": "Pick out ten useful words to review tonight.",
+          "exampleZh": "挑出十个今天晚上要复习的实用词。"
+        },
+        {
+          "phrase": "pick on",
+          "particle": "on",
+          "particleHint": "on = 盯着压在别人身上",
+          "zh": "故意刁难，欺负",
+          "exampleEn": "Older kids should never pick on younger classmates.",
+          "exampleZh": "大孩子绝不应该欺负低年级的同学。"
+        },
+        {
+          "phrase": "pick off",
+          "particle": "off",
+          "particleHint": "off = 一一摘掉",
+          "zh": "逐个摘除，精准击落",
+          "exampleEn": "Pick off dry leaves from the balcony potted roses.",
+          "exampleZh": "把阳台盆栽月季上的枯叶摘掉。"
+        },
+        {
+          "phrase": "pick over",
+          "particle": "over",
+          "particleHint": "over = 翻检挑拣",
+          "zh": "仔细挑选",
+          "exampleEn": "Shoppers pick over fresh peaches at the fruit stall.",
+          "exampleZh": "顾客们在水果摊前仔细挑选新鲜桃子。"
+        },
+        {
+          "phrase": "pick apart",
+          "particle": "apart",
+          "particleHint": "apart = 拆散挑毛病",
+          "zh": "吹毛求疵，逐条拆解批评",
+          "exampleEn": "Do not pick apart every typo before finishing the draft.",
+          "exampleZh": "没写完初稿前别死抠每一个错别字。"
+        }
+      ]
+    },
+    {
+      "id": "pv-call",
+      "verb": "call",
+      "verbZh": "叫，打电话",
+      "category": "变化与交互",
+      "tip": "注意区分：call off（叫停取消）vs put off（往后推迟），一个彻底取消、一个改期。",
+      "items": [
+        {
+          "phrase": "call off",
+          "particle": "off",
+          "particleHint": "off = 叫停脱离",
+          "zh": "取消（活动/比赛）",
+          "exampleEn": "Heavy rain forced organizers to call off the match.",
+          "exampleZh": "大雨迫使主办方取消了这场比赛。"
+        },
+        {
+          "phrase": "call on",
+          "particle": "on",
+          "particleHint": "on = 登门/点名到某人",
+          "zh": "拜访；呼吁；点名回答",
+          "exampleEn": "The teacher likes to call on shy students gently.",
+          "exampleZh": "老师喜欢温和地点名让腼腆的学生回答问题。"
+        },
+        {
+          "phrase": "call up",
+          "particle": "up",
+          "particleHint": "up = 唤起/打通电话",
+          "zh": "打电话；唤起回忆；征召",
+          "exampleEn": "Old songs easily call up memories of student days.",
+          "exampleZh": "老歌很容易唤起学生时代的记忆。"
+        },
+        {
+          "phrase": "call back",
+          "particle": "back",
+          "particleHint": "back = 回拨回去",
+          "zh": "回电话，召回",
+          "exampleEn": "Tell him I will call back right after dinner.",
+          "exampleZh": "告诉他我吃完晚饭就马上回电话。"
+        },
+        {
+          "phrase": "call in",
+          "particle": "in",
+          "particleHint": "in = 请进来/打入",
+          "zh": "召来，请……帮忙；打电话请假",
+          "exampleEn": "We had to call in a plumber to fix the sink.",
+          "exampleZh": "我们不得不请了位水暖工来修水槽。"
+        },
+        {
+          "phrase": "call out",
+          "particle": "out",
+          "particleHint": "out = 大声喊出",
+          "zh": "大声喊出；公开指出",
+          "exampleEn": "Call out the past tense before tapping the key.",
+          "exampleZh": "按键输入前先大声读出过去式。"
+        }
+      ]
+    },
+    {
+      "id": "pv-fall",
+      "verb": "fall",
+      "verbZh": "落下，跌倒",
+      "category": "变化与交互",
+      "tip": "fall 接介词很有画面感：fall behind 掉队落在后面、fall apart 散架崩溃。",
+      "items": [
+        {
+          "phrase": "fall behind",
+          "particle": "behind",
+          "particleHint": "behind = 落在后面",
+          "zh": "落后，掉队",
+          "exampleEn": "Do not worry if you fall behind—steady pace wins.",
+          "exampleZh": "暂时落后也别慌——稳住节奏就能赢。"
+        },
+        {
+          "phrase": "fall apart",
+          "particle": "apart",
+          "particleHint": "apart = 散成几瓣",
+          "zh": "散架，崩溃，土崩瓦解",
+          "exampleEn": "Old paperbacks fall apart if you bend the spine.",
+          "exampleZh": "旧平装书把书脊折狠了就会散页。"
+        },
+        {
+          "phrase": "fall off",
+          "particle": "off",
+          "particleHint": "off = 从高处滑落",
+          "zh": "跌落；（数量/质量）下降",
+          "exampleEn": "Practice energy tends to fall off without clear goals.",
+          "exampleZh": "没有明确目标时，练习热情往往会往下掉。"
+        },
+        {
+          "phrase": "fall out",
+          "particle": "out",
+          "particleHint": "out = 掉出/闹掰离队",
+          "zh": "掉落；（头发）脱落；闹翻",
+          "exampleEn": "Loose pages may fall out of a torn folder.",
+          "exampleZh": "破掉的文件夹里散页可能会掉出来。"
+        },
+        {
+          "phrase": "fall in",
+          "particle": "in",
+          "particleHint": "in = 塌进去/排进队",
+          "zh": "塌陷；集合站队；同意",
+          "exampleEn": "Old roofs can fall in under heavy winter snow.",
+          "exampleZh": "冬天积雪太厚时老屋顶可能会塌陷。"
+        },
+        {
+          "phrase": "fall back",
+          "particle": "back",
+          "particleHint": "back = 退回依赖",
+          "zh": "后退，退却；转而依靠",
+          "exampleEn": "Good speakers rarely fall back on word-for-word notes.",
+          "exampleZh": "好演讲者很少退回去依赖逐字稿。"
+        }
+      ]
+    },
+    {
+      "id": "pv-hang",
+      "verb": "hang",
+      "verbZh": "悬挂，停留",
+      "category": "变化与交互",
+      "tip": "美剧口语最常见：hang out（闲逛聚会）、hang up（挂断电话）、hang on（坚持/等等）。",
+      "items": [
+        {
+          "phrase": "hang out",
+          "particle": "out",
+          "particleHint": "out = 出门闲逛",
+          "zh": "闲逛，聚会消磨时光",
+          "exampleEn": "Classmates often hang out at that quiet park café.",
+          "exampleZh": "同学们常去公园那家安静的咖啡馆聚聚。"
+        },
+        {
+          "phrase": "hang up",
+          "particle": "up",
+          "particleHint": "up = 挂回听筒",
+          "zh": "挂断电话；把衣服挂起来",
+          "exampleEn": "Wait a moment—do not hang up before I check.",
+          "exampleZh": "等一下——我还没查完呢先别挂电话。"
+        },
+        {
+          "phrase": "hang on",
+          "particle": "on",
+          "particleHint": "on = 紧抓不放",
+          "zh": "稍等，坚持下去",
+          "exampleEn": "Hang on through the tough week and things will click.",
+          "exampleZh": "撑过这难熬的一周，后面一下子就顺了。"
+        },
+        {
+          "phrase": "hang around",
+          "particle": "around",
+          "particleHint": "around = 在周围转悠",
+          "zh": "在附近闲待，逗留",
+          "exampleEn": "Stray cats often hang around the warm bakery door.",
+          "exampleZh": "流浪猫常在温暖的面包店门口转悠。"
+        },
+        {
+          "phrase": "hang back",
+          "particle": "back",
+          "particleHint": "back = 缩在后面",
+          "zh": "退缩，犹豫不前",
+          "exampleEn": "Do not hang back when the group invites ideas.",
+          "exampleZh": "小组征集想法时别往后缩。"
+        },
+        {
+          "phrase": "hang together",
+          "particle": "together",
+          "particleHint": "together = 紧紧连在一起",
+          "zh": "团结一致；（故事）自洽连贯",
+          "exampleEn": "Good stories hang together from start to finish.",
+          "exampleZh": "好故事从头到尾逻辑都严丝合缝。"
+        }
+      ]
+    },
+    {
+      "id": "pv-pass",
+      "verb": "pass",
+      "verbZh": "经过，传递",
+      "category": "变化与交互",
+      "tip": "pass 表“传过去”：pass down 一代代往下传、pass out 晕倒或分发。",
+      "items": [
+        {
+          "phrase": "pass away",
+          "particle": "away",
+          "particleHint": "away = 远去离世",
+          "zh": "去世，逝世（委婉语）",
+          "exampleEn": "Even great authors must pass away someday, yet their books stay.",
+          "exampleZh": "哪怕伟大的作家终有一天会离世，他们的作品依然长存。"
+        },
+        {
+          "phrase": "pass out",
+          "particle": "out",
+          "particleHint": "out = 失去意识/分发出去",
+          "zh": "昏倒；分发传单试卷",
+          "exampleEn": "Monitors help pass out clean worksheets before the quiz.",
+          "exampleZh": "测验前班长帮忙把干净练习卷发下去。"
+        },
+        {
+          "phrase": "pass down",
+          "particle": "down",
+          "particleHint": "down = 往下代传递",
+          "zh": "把（传统/手艺）传下来",
+          "exampleEn": "Grandparents pass down folk proverbs to young kids.",
+          "exampleZh": "祖辈们把民间谚语一代代传给孩子们。"
+        },
+        {
+          "phrase": "pass on",
+          "particle": "on",
+          "particleHint": "on = 继续接力传递",
+          "zh": "转交，传递；谢绝",
+          "exampleEn": "Pass on useful tips to classmates who missed class.",
+          "exampleZh": "把实用的窍门转告给缺课的同学吧。"
+        },
+        {
+          "phrase": "pass by",
+          "particle": "by",
+          "particleHint": "by = 从旁经过",
+          "zh": "从旁路过；（时间）流逝",
+          "exampleEn": "Waves of bikes pass by our window every morning.",
+          "exampleZh": "每天早上都有成群的自行车从我们窗外经过。"
+        },
+        {
+          "phrase": "pass over",
+          "particle": "over",
+          "particleHint": "over = 从头上越过忽略",
+          "zh": "忽略，略过不提",
+          "exampleEn": "Do not pass over small prepositions during dictation.",
+          "exampleZh": "听写时别把小小的介词漏过去了。"
+        }
+      ]
+    },
+    {
+      "id": "pv-show",
+      "verb": "show",
+      "verbZh": "展示，露出",
+      "category": "变化与交互",
+      "tip": "show up（现身露面）和 show off（到处炫耀）是最经典的一对口语词。",
+      "items": [
+        {
+          "phrase": "show up",
+          "particle": "up",
+          "particleHint": "up = 露面出现",
+          "zh": "如约出现，露面",
+          "exampleEn": "Make sure you show up five minutes before the talk.",
+          "exampleZh": "务必在讲座开始前五分钟到场。"
+        },
+        {
+          "phrase": "show off",
+          "particle": "off",
+          "particleHint": "off = 张扬显摆",
+          "zh": "炫耀，卖弄",
+          "exampleEn": "Good speakers communicate clearly rather than show off.",
+          "exampleZh": "好的表达者追求清晰沟通，而不是炫技。"
+        },
+        {
+          "phrase": "show around",
+          "particle": "around",
+          "particleHint": "around = 四处带着看",
+          "zh": "带……四处参观",
+          "exampleEn": "Let us show around our new visitors after lunch.",
+          "exampleZh": "午饭后我们带新访客四处转转参观一下。"
+        },
+        {
+          "phrase": "show out",
+          "particle": "out",
+          "particleHint": "out = 送出门外",
+          "zh": "把（客人）送到门口",
+          "exampleEn": "Please show out our guests before locking the gate.",
+          "exampleZh": "锁大门前请先把客人礼貌送出去。"
+        },
+        {
+          "phrase": "show in",
+          "particle": "in",
+          "particleHint": "in = 领进门",
+          "zh": "领（客人）进来",
+          "exampleEn": "Show in the next student for the speaking check.",
+          "exampleZh": "请把下一位来测口语的同学领进来。"
+        },
+        {
+          "phrase": "show through",
+          "particle": "through",
+          "particleHint": "through = 透出来",
+          "zh": "（感情/品质）流露出来",
+          "exampleEn": "Your patient effort will show through in your writing.",
+          "exampleZh": "你踏实的积累会在作文里自然流露出来。"
+        }
+      ]
+    }
+  ],
+  "particleIntuition": [
+    {
+      "particle": "up",
+      "zh": "向上 / 彻底 / 出现"
+    },
+    {
+      "particle": "out",
+      "zh": "向外 / 耗尽 / 弄清"
+    },
+    {
+      "particle": "off",
+      "zh": "脱离 / 离开 / 取消"
+    },
+    {
+      "particle": "on",
+      "zh": "接触 / 继续 / 开启"
+    },
+    {
+      "particle": "in",
+      "zh": "向内 / 参与 / 吸收"
+    },
+    {
+      "particle": "over",
+      "zh": "跨越 / 翻转 / 仔细审视"
+    },
+    {
+      "particle": "down",
+      "zh": "向下 / 减弱 / 记下"
+    },
+    {
+      "particle": "back",
+      "zh": "向回 / 退缩 / 归还"
+    }
+  ]
+}

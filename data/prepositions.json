@@ -1,0 +1,1032 @@
+{
+  "prepositions": [
+    {
+      "id": "time-at",
+      "word": "at",
+      "group": "time",
+      "coreZh": "精确时刻点（几点几分、午夜、正午）",
+      "rule": "把时间想象成钟表上的“一个具体点”：at 7:30, at noon, at midnight, at night。",
+      "pitfall": "morning / afternoon / evening 用 in，但具体某天上午（on Monday morning）改用 on。",
+      "examples": [
+        {
+          "en": "The morning train leaves at seven thirty sharp.",
+          "zh": "早班列车七点半准时发车。"
+        },
+        {
+          "en": "Quiet crickets start singing at midnight.",
+          "zh": "安静的蟋蟀在午夜时分开始鸣叫。"
+        }
+      ]
+    },
+    {
+      "id": "time-on",
+      "word": "on",
+      "group": "time",
+      "coreZh": "具体某一天（星期、日期、特定早晚）",
+      "rule": "只要落到日历上的“某一天”或那一天的某时段，一律用 on：on Monday, on May 1st。",
+      "pitfall": "别把 on June 5th 错写成 in June 5th（只有月份才用 in，带了具体几号就用 on）。",
+      "examples": [
+        {
+          "en": "We hold an English corner on Wednesday evenings.",
+          "zh": "我们每周三晚上举办英语角。"
+        },
+        {
+          "en": "School begins on September first every year.",
+          "zh": "每年九月一日开学。"
+        }
+      ]
+    },
+    {
+      "id": "time-in",
+      "word": "in",
+      "group": "time",
+      "coreZh": "大时间段（年、月、季节、早午晚）+ 多久之后",
+      "rule": "比“一天”更大的时间容器（in 2026, in July, in spring）以及泛指早午晚（in the morning）。",
+      "pitfall": "in ten minutes 表示“十分钟之后（将来）”，不要和 after 混用。",
+      "examples": [
+        {
+          "en": "Cherry blossoms open in early spring.",
+          "zh": "樱花在初春时节绽放。"
+        },
+        {
+          "en": "The warm bread will be ready in ten minutes.",
+          "zh": "热面包十分钟后就烤好了。"
+        }
+      ]
+    },
+    {
+      "id": "time-by",
+      "word": "by",
+      "group": "time",
+      "coreZh": "不迟于……（截止红线）",
+      "rule": "强调“截止到某个时间点前必须完成”，动作在截止线或之前结束。",
+      "pitfall": "by Friday 表示“最迟周五交”，unlike until（一直持续到周五才停）。",
+      "examples": [
+        {
+          "en": "Please submit your short essay by Friday noon.",
+          "zh": "请在周五中午之前提交你的短文。"
+        },
+        {
+          "en": "We should finish all ten cards by nine o'clock.",
+          "zh": "到九点前我们应该就能刷完这十张卡片。"
+        }
+      ]
+    },
+    {
+      "id": "time-until",
+      "word": "until",
+      "group": "time",
+      "coreZh": "一直持续到……为止",
+      "rule": "强调动作或状态“不断延续”，直到某个终点时刻才停止或改变。",
+      "pitfall": "如果动词是短暂动作（如 leave / arrive），往往要搭配否定 not ... until（直到……才）。",
+      "examples": [
+        {
+          "en": "The community library stays open until nine at night.",
+          "zh": "社区图书馆晚上一直开放到九点。"
+        },
+        {
+          "en": "Wait at the gate until the rain stops.",
+          "zh": "在门口等到雨停为止。"
+        }
+      ]
+    },
+    {
+      "id": "time-during",
+      "word": "during",
+      "group": "time",
+      "coreZh": "在……事件/期间内",
+      "rule": "后面必须接“带有起止含义的事件或时段名词”（during the meeting, during summer）。",
+      "pitfall": "后面接“具体数字时长”（如 two hours）要用 for，不能说 during two hours。",
+      "examples": [
+        {
+          "en": "Keep your phone silent during the concert.",
+          "zh": "音乐会期间请将手机保持静音。"
+        },
+        {
+          "en": "We visited two coastal towns during the holiday.",
+          "zh": "假期期间我们游览了两座海滨小镇。"
+        }
+      ]
+    },
+    {
+      "id": "place-in",
+      "word": "in",
+      "group": "place",
+      "coreZh": "在……立体容器/边界内部",
+      "rule": "物体被四周或边界包裹在里面（in a box, in the room, in Beijing）。",
+      "pitfall": "树上长出的果子用 on the tree，停在树枝里面的鸟用 in the tree。",
+      "examples": [
+        {
+          "en": "Keep your spare keys in the wooden drawer.",
+          "zh": "把备用钥匙放在木抽屉里面。"
+        },
+        {
+          "en": "Small sparrows are singing in the tall oak tree.",
+          "zh": "小麻雀们正在高大的橡树枝间唱歌。"
+        }
+      ]
+    },
+    {
+      "id": "place-on",
+      "word": "on",
+      "group": "place",
+      "coreZh": "紧贴在……表面之上",
+      "rule": "只要两个物体表面有“接触贴合”，无论桌面、墙面还是天花板都用 on。",
+      "pitfall": "挂在墙上的画用 on the wall，但嵌进墙里的窗户/钉子用 in the wall。",
+      "examples": [
+        {
+          "en": "Leave the printed worksheet on the study desk.",
+          "zh": "把打印好的练习卷放在书桌面上。"
+        },
+        {
+          "en": "Hang this landscape painting on the living room wall.",
+          "zh": "把这幅风景画挂在客厅墙上。"
+        }
+      ]
+    },
+    {
+      "id": "place-at",
+      "word": "at",
+      "group": "place",
+      "coreZh": "地图上的小地点 / 门口 / 某处功能点",
+      "rule": "把地点看作一个不强调内部大小的“坐标点”：at the door, at the bus stop, at school。",
+      "pitfall": "arrive at + 小地点（station / airport），arrive in + 大城市或国家。",
+      "examples": [
+        {
+          "en": "Meet me at the main gate of the library.",
+          "zh": "我们在图书馆正门口碰面。"
+        },
+        {
+          "en": "Wait at the bus stop across from the bakery.",
+          "zh": "在面包店对面的公交站牌那儿等。"
+        }
+      ]
+    },
+    {
+      "id": "place-above",
+      "word": "above",
+      "group": "place",
+      "coreZh": "在……上方（更高位置，不一定正上方）",
+      "rule": "仅强调“高度/数值更高”，不一定垂直对齐，也不接触（如海平面、温度、货架上层）。",
+      "pitfall": "温度高于零度、价格高于预算等抽象高度优先用 above，不用 over。",
+      "examples": [
+        {
+          "en": "The cabin sits high above the misty valley.",
+          "zh": "小木屋坐落在云雾缭绕的山谷高处上方。"
+        },
+        {
+          "en": "Place your reading notes on the shelf above the desk.",
+          "zh": "把读书笔记放在书桌上方的隔板上。"
+        }
+      ]
+    },
+    {
+      "id": "place-over",
+      "word": "over",
+      "group": "place",
+      "coreZh": "在……正上方 / 悬跨 / 覆盖",
+      "rule": "强调“正上方悬着”或“从上面罩住/跨过”（a bridge over the river, a blanket over the chair）。",
+      "pitfall": "说“把毯子盖在膝盖上”用 over，因为有覆盖动作；静止更高处用 above。",
+      "examples": [
+        {
+          "en": "A warm lamp hangs directly over the dining table.",
+          "zh": "一盏暖灯正垂悬在餐桌正上方。"
+        },
+        {
+          "en": "Spread a thin blanket over the sleeping baby.",
+          "zh": "给熟睡的宝宝盖上一条薄毯子。"
+        }
+      ]
+    },
+    {
+      "id": "place-under",
+      "word": "under",
+      "group": "place",
+      "coreZh": "在……正下方（常有遮盖感）",
+      "rule": "与 over 相对，指就在某物正底下被挡住/盖住（under the table, under a tree）。",
+      "pitfall": "抽象“在……条件/管理之下”也常用 under（under pressure / under control）。",
+      "examples": [
+        {
+          "en": "Our cat loves sleeping under the sunny sofa.",
+          "zh": "我们家猫咪最爱睡在阳台的沙发底下。"
+        },
+        {
+          "en": "We rested under a wide oak tree after lunch.",
+          "zh": "午饭后我们在大橡树底下乘凉休息。"
+        }
+      ]
+    },
+    {
+      "id": "place-below",
+      "word": "below",
+      "group": "place",
+      "coreZh": "在……下面（位置或数值更低）",
+      "rule": "与 above 相对，表示“高度、排名或刻度更低”（below zero, below the line）。",
+      "pitfall": "天气“零下五度”必须说 five degrees below zero，不说 under zero。",
+      "examples": [
+        {
+          "en": "Temperatures often drop below zero in January.",
+          "zh": "一月份气温经常降到零度以下。"
+        },
+        {
+          "en": "Read the Chinese note printed just below each line.",
+          "zh": "读一下印在每行英文正下方的中文释义。"
+        }
+      ]
+    },
+    {
+      "id": "place-between",
+      "word": "between",
+      "group": "place",
+      "coreZh": "在（两者或明确几者）之间",
+      "rule": "对象之间彼此界限分明（通常是 A and B 两个，也可以是两两界限清晰的多方）。",
+      "pitfall": "注意固定搭配是 between A and B，不要误写成 between A to B。",
+      "examples": [
+        {
+          "en": "The small café sits between the bookshop and the park.",
+          "zh": "那家小咖啡馆就在书店和公园之间。"
+        },
+        {
+          "en": "Spot the subtle difference between these two vowels.",
+          "zh": "听出这两个元音之间微妙的差别。"
+        }
+      ]
+    },
+    {
+      "id": "place-among",
+      "word": "among",
+      "group": "place",
+      "coreZh": "在（三者以上群体）之中",
+      "rule": "被周围一圈同类的人或物包围在当中（among friends, among pine trees）。",
+      "pitfall": "别用 among A and B；只要用 and 并列具体两个名字，就改用 between。",
+      "examples": [
+        {
+          "en": "A small stone path winds among tall pine trees.",
+          "zh": "一条石子小路蜿蜒穿过高大的松树林之中。"
+        },
+        {
+          "en": "This free tool is popular among high school students.",
+          "zh": "这个免费工具在高中生群体中非常受欢迎。"
+        }
+      ]
+    },
+    {
+      "id": "move-into",
+      "word": "into",
+      "group": "movement",
+      "coreZh": "从外面进入里面",
+      "rule": "带着方向和动作，“走进、倒入、变成”一个封闭空间或新状态。",
+      "pitfall": "静止在房间里说 in the room，强调“推门走进去”才用 walk into the room。",
+      "examples": [
+        {
+          "en": "She walked quietly into the sunny reading room.",
+          "zh": "她轻手轻脚地走进阳光充足的阅览室。"
+        },
+        {
+          "en": "Pour warm water slowly into the ceramic mug.",
+          "zh": "把温水慢慢倒进陶瓷马克杯里。"
+        }
+      ]
+    },
+    {
+      "id": "move-out-of",
+      "word": "out of",
+      "group": "movement",
+      "coreZh": "从里面出来到外面",
+      "rule": "与 into 正好相反，表示“离开内部空间、耗尽/脱离”。",
+      "pitfall": "注意 out 后面必须带 of 才能接名词宾语（run out of the room）。",
+      "examples": [
+        {
+          "en": "He took a fresh notebook out of his backpack.",
+          "zh": "他从背包里拿出了一本新笔记本。"
+        },
+        {
+          "en": "Happy kids ran out of the classroom at four.",
+          "zh": "四点钟放学时，开心的孩子们跑出了教室。"
+        }
+      ]
+    },
+    {
+      "id": "move-through",
+      "word": "through",
+      "group": "movement",
+      "coreZh": "从立体内部（隧道/树林/窗户）穿过",
+      "rule": "想象钻进一个三维通道、树林、雾气或门洞，从一端穿到另一端。",
+      "pitfall": "穿过森林、隧道、人群用 through；过马路/游过河这种平面跨越用 across。",
+      "examples": [
+        {
+          "en": "The express train sped through the mountain tunnel.",
+          "zh": "特快列车飞驰穿过山体隧道。"
+        },
+        {
+          "en": "Morning sunlight shone through the kitchen window.",
+          "zh": "清晨的阳光透过厨房窗户照了进来。"
+        }
+      ]
+    },
+    {
+      "id": "move-across",
+      "word": "across",
+      "group": "movement",
+      "coreZh": "横跨平面（马路/河面/广场）到对面",
+      "rule": "从二维表面的一边走到另一边（walk across the street, swim across the lake）。",
+      "pitfall": "across 是介词，前面要加动词（go/walk across），不要直接把 across 当动词用（动词是 cross）。",
+      "examples": [
+        {
+          "en": "Look both ways before walking across the busy street.",
+          "zh": "过繁忙马路前先向两边看看。"
+        },
+        {
+          "en": "They rowed a small wooden boat across the lake.",
+          "zh": "他们划着一艘小木船横渡湖面。"
+        }
+      ]
+    },
+    {
+      "id": "move-along",
+      "word": "along",
+      "group": "movement",
+      "coreZh": "沿着（线形道路、河岸、海岸）前行",
+      "rule": "顺着一条长线走，方向与路线平行，不横穿（walk along the river）。",
+      "pitfall": "顺着海岸/走廊走是 along；横渡河流到对岸才是 across。",
+      "examples": [
+        {
+          "en": "We rode bikes along the quiet river path.",
+          "zh": "我们沿着安静的河畔小道骑自行车。"
+        },
+        {
+          "en": "Tall lanterns hang neatly along the old street.",
+          "zh": "高高的灯笼整齐地挂在老街两侧沿线。"
+        }
+      ]
+    },
+    {
+      "id": "move-past",
+      "word": "past",
+      "group": "movement",
+      "coreZh": "从旁边经过、走过",
+      "rule": "从某个地标旁边路过并继续往前走（walk past the bakery），不进去也不停。",
+      "pitfall": "past 作介词（walk past），而 passed 是动词 pass 的过去式，拼写别混！",
+      "examples": [
+        {
+          "en": "I walk past that cozy bookshop every morning.",
+          "zh": "每天早上我都会路过那家温馨的书店。"
+        },
+        {
+          "en": "A flock of geese flew past the tall clock tower.",
+          "zh": "一群大雁从高高的钟楼旁飞过。"
+        }
+      ]
+    },
+    {
+      "id": "move-toward",
+      "word": "toward",
+      "group": "movement",
+      "coreZh": "朝向……方向（不一定抵达）",
+      "rule": "只强调面向或朝某个目标移动的方向（towards 为英式常见变体，两者同义）。",
+      "pitfall": "to 强调“走到终点到达”，toward 只强调“朝着那个方向走”。",
+      "examples": [
+        {
+          "en": "The friendly dog trotted happily toward its owner.",
+          "zh": "友好的小狗欢快地朝主人小跑过去。"
+        },
+        {
+          "en": "Dark rain clouds drifted slowly toward the harbor.",
+          "zh": "乌云慢慢朝海港方向飘去。"
+        }
+      ]
+    },
+    {
+      "id": "move-around",
+      "word": "around",
+      "group": "movement",
+      "coreZh": "围绕……一圈，在……周围四处",
+      "rule": "既指绕着圆心转圈（around the track），也指在某片区域四处逛逛（walk around town）。",
+      "pitfall": "表达“大约几点”也可说 around seven（七点左右）。",
+      "examples": [
+        {
+          "en": "I jog three times around the park lake each morning.",
+          "zh": "我每天早上绕着公园湖跑三圈。"
+        },
+        {
+          "en": "Friends sat warmly around the evening campfire.",
+          "zh": "朋友们围坐在晚间的篝火旁聊天。"
+        }
+      ]
+    },
+    {
+      "id": "move-onto",
+      "word": "onto",
+      "group": "movement",
+      "coreZh": "跳到/移动到……表面之上",
+      "rule": "into 是“进入里面”，onto 就是“跳上/放到表面”，带有动态移动过程。",
+      "pitfall": "静止在桌面上用 on the table；猫一跃跳上桌子用 jump onto the table。",
+      "examples": [
+        {
+          "en": "The orange cat jumped lightly onto the sunny desk.",
+          "zh": "橘猫轻盈地跳上了阳光照耀的书桌。"
+        },
+        {
+          "en": "Step carefully onto the wooden boat from the dock.",
+          "zh": "从码头小心踩上木船。"
+        }
+      ]
+    }
+  ],
+  "contrasts": [
+    {
+      "id": "pc-time-in-on-at",
+      "title": "时间金字塔：in / on / at",
+      "summary": "越泛越大用 in，落到某天用 on，精确到点用 at。",
+      "items": [
+        {
+          "label": "in（大时段）",
+          "en": "in 2026 / in July / in the morning",
+          "zh": "年、月、季节、早午晚"
+        },
+        {
+          "label": "on（具体某天）",
+          "en": "on Monday / on May 1st / on a rainy night",
+          "zh": "星期、日期、带修饰的特定早晚"
+        },
+        {
+          "label": "at（时刻点）",
+          "en": "at 7:30 / at noon / at midnight",
+          "zh": "具体钟点、正午、午夜"
+        }
+      ]
+    },
+    {
+      "id": "pc-place-in-on-at",
+      "title": "空间位置：in / on / at",
+      "summary": "容器里用 in，表面贴着用 on，小地点坐标用 at。",
+      "items": [
+        {
+          "label": "in（内部）",
+          "en": "keys in the drawer / live in Beijing",
+          "zh": "三维空间或大城市里面"
+        },
+        {
+          "label": "on（表面）",
+          "en": "book on the desk / picture on the wall",
+          "zh": "接触任何平面的表面"
+        },
+        {
+          "label": "at（坐标点）",
+          "en": "wait at the gate / at the bus stop",
+          "zh": "门口、站牌等地图小点"
+        }
+      ]
+    },
+    {
+      "id": "pc-across-through",
+      "title": "穿过对比：across vs through",
+      "summary": "表面横过用 across，立体内部穿行用 through。",
+      "items": [
+        {
+          "label": "across（平面跨越）",
+          "en": "walk across the street / swim across the river",
+          "zh": "马路、桥梁、湖面等二维表面"
+        },
+        {
+          "label": "through（内部穿过）",
+          "en": "drive through the tunnel / walk through the woods",
+          "zh": "隧道、森林、窗户等三维空间"
+        }
+      ]
+    },
+    {
+      "id": "pc-above-over",
+      "title": "上方对比：above vs over",
+      "summary": "单纯更高用 above，正上方悬吊或覆盖用 over。",
+      "items": [
+        {
+          "label": "above（高度更高）",
+          "en": "temperatures above zero / clouds above the peak",
+          "zh": "斜上方、海拔或刻度更高"
+        },
+        {
+          "label": "over（正上方/覆盖）",
+          "en": "a lamp over the table / a blanket over the chair",
+          "zh": "垂直正上方或罩住表面"
+        }
+      ]
+    },
+    {
+      "id": "pc-by-until",
+      "title": "时间终点：by vs until",
+      "summary": "截止前做完用 by（瞬时红线），一直持续到某刻用 until。",
+      "items": [
+        {
+          "label": "by（不迟于）",
+          "en": "Finish your essay by Friday.",
+          "zh": "周五或周五前交掉即可"
+        },
+        {
+          "label": "until（延续到）",
+          "en": "The shop stays open until nine.",
+          "zh": "一直开着，九点才关门"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "pq-1",
+      "prepositionId": "time-at",
+      "group": "time",
+      "before": "Our morning train leaves ",
+      "answer": "at",
+      "after": " seven thirty sharp.",
+      "zh": "我们的早班火车七点半整发车。",
+      "options": [
+        "at",
+        "on",
+        "in",
+        "during"
+      ],
+      "explanation": "具体钟点 7:30 是精确时刻点，用 at。"
+    },
+    {
+      "id": "pq-2",
+      "prepositionId": "time-on",
+      "group": "time",
+      "before": "We hold a speaking club ",
+      "answer": "on",
+      "after": " Wednesday evenings.",
+      "zh": "我们每周三晚上举办口语角。",
+      "options": [
+        "on",
+        "in",
+        "at",
+        "by"
+      ],
+      "explanation": "具体到星期几或某一天的晚上（Wednesday evenings），用 on。"
+    },
+    {
+      "id": "pq-3",
+      "prepositionId": "time-in",
+      "group": "time",
+      "before": "Sweet cherry blossoms open ",
+      "answer": "in",
+      "after": " early spring.",
+      "zh": "甜美的樱花在初春时节开放。",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "until"
+      ],
+      "explanation": "季节（spring）属于大于一天的时段，用 in。"
+    },
+    {
+      "id": "pq-4",
+      "prepositionId": "time-on",
+      "group": "time",
+      "before": "We met in that quiet park ",
+      "answer": "on",
+      "after": " a rainy Sunday afternoon.",
+      "zh": "我们在一个下雨的周日下午在那个安静的公园相遇。",
+      "options": [
+        "on",
+        "in",
+        "at",
+        "during"
+      ],
+      "explanation": "虽有 afternoon，但前面加了修饰指具体某一天下午，改用 on。"
+    },
+    {
+      "id": "pq-5",
+      "prepositionId": "time-in",
+      "group": "time",
+      "before": "Dinner will be ready ",
+      "answer": "in",
+      "after": " fifteen minutes.",
+      "zh": "晚饭十五分钟后就好了。",
+      "options": [
+        "in",
+        "at",
+        "on",
+        "until"
+      ],
+      "explanation": "in + 时间段表示“在……之后（将来完成）”。"
+    },
+    {
+      "id": "pq-6",
+      "prepositionId": "time-by",
+      "group": "time",
+      "before": "Please email your final draft ",
+      "answer": "by",
+      "after": " five o'clock today.",
+      "zh": "请在今天五点之前发来你的终稿。",
+      "options": [
+        "by",
+        "until",
+        "during",
+        "in"
+      ],
+      "explanation": "强调截止时间红线（不迟于五点），用 by。"
+    },
+    {
+      "id": "pq-7",
+      "prepositionId": "time-until",
+      "group": "time",
+      "before": "The reading room stays open ",
+      "answer": "until",
+      "after": " ten every night.",
+      "zh": "阅览室每晚一直开到十点为止。",
+      "options": [
+        "until",
+        "by",
+        "at",
+        "on"
+      ],
+      "explanation": "stays open 是持续状态，“一直延续到十点”用 until。"
+    },
+    {
+      "id": "pq-8",
+      "prepositionId": "time-during",
+      "group": "time",
+      "before": "Turn off notifications ",
+      "answer": "during",
+      "after": " the listening test.",
+      "zh": "听力测试期间请关掉手机通知。",
+      "options": [
+        "during",
+        "by",
+        "on",
+        "at"
+      ],
+      "explanation": "后面接具体事件名词 the listening test，表“在……期间”用 during。"
+    },
+    {
+      "id": "pq-9",
+      "prepositionId": "time-at",
+      "group": "time",
+      "before": "We always eat lunch together ",
+      "answer": "at",
+      "after": " noon.",
+      "zh": "我们总是在正午一起吃午饭。",
+      "options": [
+        "at",
+        "on",
+        "in",
+        "by"
+      ],
+      "explanation": "noon（正午）与 midnight（午夜）视作具体时刻点，固定用 at。"
+    },
+    {
+      "id": "pq-10",
+      "prepositionId": "time-on",
+      "group": "time",
+      "before": "The museum opened ",
+      "answer": "on",
+      "after": " May 18th last year.",
+      "zh": "这座博物馆于去年五月十八日开馆。",
+      "options": [
+        "on",
+        "in",
+        "at",
+        "until"
+      ],
+      "explanation": "带具体几号的日期（May 18th）用 on；光写 May 才用 in。"
+    },
+    {
+      "id": "pq-11",
+      "prepositionId": "place-in",
+      "group": "place",
+      "before": "Keep your spare keys ",
+      "answer": "in",
+      "after": " the top drawer.",
+      "zh": "把你的备用钥匙放在最上面那个抽屉里。",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "above"
+      ],
+      "explanation": "抽屉是封闭三维容器内部，用 in。"
+    },
+    {
+      "id": "pq-12",
+      "prepositionId": "place-on",
+      "group": "place",
+      "before": "Hang that watercolor poster ",
+      "answer": "on",
+      "after": " the white wall.",
+      "zh": "把那张水彩海报挂在白墙面上。",
+      "options": [
+        "on",
+        "in",
+        "at",
+        "over"
+      ],
+      "explanation": "贴挂在墙表面有接触，用 on。"
+    },
+    {
+      "id": "pq-13",
+      "prepositionId": "place-at",
+      "group": "place",
+      "before": "Someone is waiting for you ",
+      "answer": "at",
+      "after": " the front door.",
+      "zh": "有人在前门口等你。",
+      "options": [
+        "at",
+        "in",
+        "on",
+        "among"
+      ],
+      "explanation": "门口、路口等具体位置坐标点用 at。"
+    },
+    {
+      "id": "pq-14",
+      "prepositionId": "place-over",
+      "group": "place",
+      "before": "Spread a light blanket ",
+      "answer": "over",
+      "after": " the sleeping child.",
+      "zh": "给熟睡的孩子盖上一条薄毯子。",
+      "options": [
+        "over",
+        "above",
+        "under",
+        "between"
+      ],
+      "explanation": "有覆盖、遮罩在正上方的意思，用 over。"
+    },
+    {
+      "id": "pq-15",
+      "prepositionId": "place-above",
+      "group": "place",
+      "before": "White clouds floated high ",
+      "answer": "above",
+      "after": " the quiet valley.",
+      "zh": "白云高高漂浮在宁静的山谷上方。",
+      "options": [
+        "above",
+        "on",
+        "under",
+        "into"
+      ],
+      "explanation": "强调高度更高且无接触，用 above。"
+    },
+    {
+      "id": "pq-16",
+      "prepositionId": "place-under",
+      "group": "place",
+      "before": "Our lazy dog is napping ",
+      "answer": "under",
+      "after": " the kitchen table.",
+      "zh": "我们家懒狗正在餐桌底下打盹。",
+      "options": [
+        "under",
+        "above",
+        "on",
+        "among"
+      ],
+      "explanation": "在餐桌正下方被遮蔽的位置，用 under。"
+    },
+    {
+      "id": "pq-17",
+      "prepositionId": "place-below",
+      "group": "place",
+      "before": "Winter temperatures often fall ",
+      "answer": "below",
+      "after": " zero here.",
+      "zh": "这里冬天气温常常降到零度以下。",
+      "options": [
+        "below",
+        "under",
+        "on",
+        "between"
+      ],
+      "explanation": "温度、海拔、刻度“低于某值”固定用 below。"
+    },
+    {
+      "id": "pq-18",
+      "prepositionId": "place-between",
+      "group": "place",
+      "before": "The bakery sits ",
+      "answer": "between",
+      "after": " the bank and the post office.",
+      "zh": "那家面包店就在银行和邮局之间。",
+      "options": [
+        "between",
+        "among",
+        "around",
+        "along"
+      ],
+      "explanation": "两者之间且用 and 连接（the bank and the post office），用 between。"
+    },
+    {
+      "id": "pq-19",
+      "prepositionId": "place-among",
+      "group": "place",
+      "before": "A tiny cabin stood hidden ",
+      "answer": "among",
+      "after": " tall pine trees.",
+      "zh": "一座小木屋隐匿在高大的松树林之中。",
+      "options": [
+        "among",
+        "between",
+        "on",
+        "at"
+      ],
+      "explanation": "被三棵以上树木环绕在群体当中，用 among。"
+    },
+    {
+      "id": "pq-20",
+      "prepositionId": "place-in",
+      "group": "place",
+      "before": "Look! Two small birds are resting ",
+      "answer": "in",
+      "after": " the apple tree.",
+      "zh": "看！两只小鸟正在苹果树枝叶间歇脚。",
+      "options": [
+        "in",
+        "on",
+        "over",
+        "onto"
+      ],
+      "explanation": "树本身长出来的果实/树叶用 on the tree，飞来躲在树冠里的鸟用 in the tree。"
+    },
+    {
+      "id": "pq-21",
+      "prepositionId": "move-into",
+      "group": "movement",
+      "before": "Pour the hot milk slowly ",
+      "answer": "into",
+      "after": " the glass bowl.",
+      "zh": "把热牛奶慢慢倒进玻璃碗里。",
+      "options": [
+        "into",
+        "onto",
+        "across",
+        "along"
+      ],
+      "explanation": "从外面倾倒进入容器内部，用 into。"
+    },
+    {
+      "id": "pq-22",
+      "prepositionId": "move-out-of",
+      "group": "movement",
+      "before": "She took a crisp map ",
+      "answer": "out of",
+      "after": " her travel bag.",
+      "zh": "她从旅行包里拿出一张平整的地图。",
+      "options": [
+        "out of",
+        "into",
+        "onto",
+        "through"
+      ],
+      "explanation": "从封闭背包内部拿出来，用 out of。"
+    },
+    {
+      "id": "pq-23",
+      "prepositionId": "move-through",
+      "group": "movement",
+      "before": "The subway train raced ",
+      "answer": "through",
+      "after": " the dark tunnel.",
+      "zh": "地铁列车飞驰穿过漆黑的隧道。",
+      "options": [
+        "through",
+        "across",
+        "along",
+        "onto"
+      ],
+      "explanation": "从三维隧道内部穿行而过，用 through。"
+    },
+    {
+      "id": "pq-24",
+      "prepositionId": "move-across",
+      "group": "movement",
+      "before": "Wait for the green light before walking ",
+      "answer": "across",
+      "after": " the street.",
+      "zh": "过马路前请先等绿灯。",
+      "options": [
+        "across",
+        "through",
+        "into",
+        "past"
+      ],
+      "explanation": "横穿二维马路表面到对面，用 across。"
+    },
+    {
+      "id": "pq-25",
+      "prepositionId": "move-along",
+      "group": "movement",
+      "before": "We took an evening stroll ",
+      "answer": "along",
+      "after": " the quiet riverbank.",
+      "zh": "傍晚我们沿着安静的河岸散了会儿步。",
+      "options": [
+        "along",
+        "across",
+        "through",
+        "into"
+      ],
+      "explanation": "顺着河岸线形路径前行，用 along。"
+    },
+    {
+      "id": "pq-26",
+      "prepositionId": "move-past",
+      "group": "movement",
+      "before": "I ride ",
+      "answer": "past",
+      "after": " the old clock tower on my way to work.",
+      "zh": "上班路上我每天骑车从老钟楼旁经过。",
+      "options": [
+        "past",
+        "into",
+        "onto",
+        "among"
+      ],
+      "explanation": "从地标旁边路过而不进入，用介词 past。"
+    },
+    {
+      "id": "pq-27",
+      "prepositionId": "move-toward",
+      "group": "movement",
+      "before": "The puppy ran happily ",
+      "answer": "toward",
+      "after": " the open garden gate.",
+      "zh": "小狗欢快地朝敞开的花园大门跑去。",
+      "options": [
+        "toward",
+        "around",
+        "out of",
+        "below"
+      ],
+      "explanation": "强调面向并朝着某方向移动，用 toward。"
+    },
+    {
+      "id": "pq-28",
+      "prepositionId": "move-around",
+      "group": "movement",
+      "before": "Runners jogged three laps ",
+      "answer": "around",
+      "after": " the sports track.",
+      "zh": "跑步者绕着运动场跑道慢跑了三圈。",
+      "options": [
+        "around",
+        "through",
+        "across",
+        "onto"
+      ],
+      "explanation": "围绕跑道转圈运动，用 around。"
+    },
+    {
+      "id": "pq-29",
+      "prepositionId": "move-onto",
+      "group": "movement",
+      "before": "The little cat leaped lightly ",
+      "answer": "onto",
+      "after": " the warm windowsill.",
+      "zh": "小猫轻盈地一跃跳上了温暖的窗台。",
+      "options": [
+        "onto",
+        "into",
+        "through",
+        "along"
+      ],
+      "explanation": "从下方跳上到一个平面表面，用动态介词 onto。"
+    },
+    {
+      "id": "pq-30",
+      "prepositionId": "move-through",
+      "group": "movement",
+      "before": "Bright morning rays came ",
+      "answer": "through",
+      "after": " the open glass window.",
+      "zh": "清晨明亮的阳光透过敞开的玻璃窗洒了进来。",
+      "options": [
+        "through",
+        "across",
+        "along",
+        "onto"
+      ],
+      "explanation": "光线穿过窗户洞口进入室内，用 through。"
+    }
+  ],
+  "groupMeta": {
+    "time": {
+      "label": "时间介词",
+      "englishLabel": "Time",
+      "summary": "点、面、大范围的时间刻度，以及截止与持续区间。"
+    },
+    "place": {
+      "label": "空间位置",
+      "englishLabel": "Place",
+      "summary": "容器内部、接触表面、上空覆盖以及两者/多者之间的静态位置。"
+    },
+    "movement": {
+      "label": "运动轨迹",
+      "englishLabel": "Movement",
+      "summary": "进入、穿洞、横跨表面、沿着线走或绕圈的动态路径方向。"
+    }
+  }
+}

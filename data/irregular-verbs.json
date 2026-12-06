@@ -1,0 +1,3750 @@
+{
+  "verbs": [
+    {
+      "base": "cost",
+      "past": "cost",
+      "participle": "cost",
+      "zh": "花费",
+      "pattern": "AAA",
+      "level": "core"
+    },
+    {
+      "base": "cut",
+      "past": "cut",
+      "participle": "cut",
+      "zh": "切，割",
+      "pattern": "AAA",
+      "level": "core"
+    },
+    {
+      "base": "hit",
+      "past": "hit",
+      "participle": "hit",
+      "zh": "打，击中",
+      "pattern": "AAA",
+      "level": "core"
+    },
+    {
+      "base": "hurt",
+      "past": "hurt",
+      "participle": "hurt",
+      "zh": "伤害，疼痛",
+      "pattern": "AAA",
+      "level": "core"
+    },
+    {
+      "base": "let",
+      "past": "let",
+      "participle": "let",
+      "zh": "让",
+      "pattern": "AAA",
+      "level": "core"
+    },
+    {
+      "base": "put",
+      "past": "put",
+      "participle": "put",
+      "zh": "放",
+      "pattern": "AAA",
+      "level": "core"
+    },
+    {
+      "base": "read",
+      "past": "read",
+      "participle": "read",
+      "zh": "读（过去式读 /red/）",
+      "pattern": "AAA",
+      "level": "core"
+    },
+    {
+      "base": "set",
+      "past": "set",
+      "participle": "set",
+      "zh": "放置，设定",
+      "pattern": "AAA",
+      "level": "core"
+    },
+    {
+      "base": "shut",
+      "past": "shut",
+      "participle": "shut",
+      "zh": "关闭",
+      "pattern": "AAA",
+      "level": "core"
+    },
+    {
+      "base": "spread",
+      "past": "spread",
+      "participle": "spread",
+      "zh": "传播，展开",
+      "pattern": "AAA",
+      "level": "core"
+    },
+    {
+      "base": "bet",
+      "past": "bet",
+      "participle": "bet",
+      "zh": "打赌",
+      "pattern": "AAA",
+      "level": "advanced"
+    },
+    {
+      "base": "broadcast",
+      "past": "broadcast",
+      "participle": "broadcast",
+      "zh": "广播",
+      "pattern": "AAA",
+      "level": "advanced"
+    },
+    {
+      "base": "burst",
+      "past": "burst",
+      "participle": "burst",
+      "zh": "爆发，突然破裂",
+      "pattern": "AAA",
+      "level": "advanced"
+    },
+    {
+      "base": "cast",
+      "past": "cast",
+      "participle": "cast",
+      "zh": "投掷，铸造",
+      "pattern": "AAA",
+      "level": "advanced"
+    },
+    {
+      "base": "quit",
+      "past": "quit",
+      "participle": "quit",
+      "zh": "放弃，辞职",
+      "pattern": "AAA",
+      "level": "advanced"
+    },
+    {
+      "base": "split",
+      "past": "split",
+      "participle": "split",
+      "zh": "分裂，劈开",
+      "pattern": "AAA",
+      "level": "advanced"
+    },
+    {
+      "base": "bring",
+      "past": "brought",
+      "participle": "brought",
+      "zh": "带来",
+      "pattern": "ABB",
+      "level": "core"
+    },
+    {
+      "base": "build",
+      "past": "built",
+      "participle": "built",
+      "zh": "建造",
+      "pattern": "ABB",
+      "level": "core"
+    },
+    {
+      "base": "burn",
+      "past": "burnt / burned",
+      "participle": "burnt / burned",
+      "zh": "燃烧",
+      "pattern": "ABB",
+      "level": "core"
+    },
+    {
+      "base": "buy",
+      "past": "bought",
+      "participle": "bought",
+      "zh": "买",
+      "pattern": "ABB",
+      "level": "core"
+    },
+    {
+      "base": "catch",
+      "past": "caught",
+      "participle": "caught",
+      "zh": "抓住，赶上",
+      "pattern": "ABB",
+      "level": "core"
+    },
+    {
+      "base": "deal",
+      "past": "dealt",
+      "participle": "dealt",
+      "zh": "处理，交易",
+      "pattern": "ABB",
+      "level": "core"
+    },
+    {
+      "base": "dig",
+      "past": "dug",
+      "participle": "dug",
+      "zh": "挖",
+      "pattern": "ABB",
+      "level": "core"
+    },
+    {
+      "base": "dream",
+      "past": "dreamt / dreamed",
+      "participle": "dreamt / dreamed",
+      "zh": "做梦，梦想",
+      "pattern": "ABB",
+      "level": "core"
+    },
+    {
+      "base": "feed",
+      "past": "fed",
+      "participle": "fed",
+      "zh": "喂养",
+      "pattern": "ABB",
+      "level": "core"
+    },
+    {
+      "base": "feel",
+      "past": "felt",
+      "participle": "felt",
+      "zh": "感觉",
+      "pattern": "ABB",
+      "level": "core"
+    },
+    {
+      "base": "fight",
+      "past": "fought",
+      "participle": "fought",
+      "zh": "战斗，打架",
+      "pattern": "ABB",
+      "level": "core"
+    },
+    {
+      "base": "find",
+      "past": "found",
+      "participle": "found",
+      "zh": "找到，发现",
+      "pattern": "ABB",
+      "level": "core"
+    },
+    {
+      "base": "get",
+      "past": "got",
+      "participle": "got / gotten",
+      "zh": "得到，变得",
+      "pattern": "ABB",
+      "level": "core"
+    },
+    {
+      "base": "hang",
+      "past": "hung",
+      "participle": "hung",
+      "zh": "悬挂（绞死用 hanged）",
+      "pattern": "ABB",
+      "level": "core"
+    },
+    {
+      "base": "have",
+      "past": "had",
+      "participle": "had",
+      "zh": "有，吃",
+      "pattern": "ABB",
+      "level": "core"
+    },
+    {
+      "base": "hear",
+      "past": "heard",
+      "participle": "heard",
+      "zh": "听见",
+      "pattern": "ABB",
+      "level": "core"
+    },
+    {
+      "base": "hold",
+      "past": "held",
+      "participle": "held",
+      "zh": "握住，举办",
+      "pattern": "ABB",
+      "level": "core"
+    },
+    {
+      "base": "keep",
+      "past": "kept",
+      "participle": "kept",
+      "zh": "保持，保存",
+      "pattern": "ABB",
+      "level": "core"
+    },
+    {
+      "base": "lay",
+      "past": "laid",
+      "participle": "laid",
+      "zh": "放置，下蛋",
+      "pattern": "ABB",
+      "level": "core"
+    },
+    {
+      "base": "lead",
+      "past": "led",
+      "participle": "led",
+      "zh": "带领，通向",
+      "pattern": "ABB",
+      "level": "core"
+    },
+    {
+      "base": "learn",
+      "past": "learnt / learned",
+      "participle": "learnt / learned",
+      "zh": "学习",
+      "pattern": "ABB",
+      "level": "core"
+    },
+    {
+      "base": "leave",
+      "past": "left",
+      "participle": "left",
+      "zh": "离开，留下",
+      "pattern": "ABB",
+      "level": "core"
+    },
+    {
+      "base": "lend",
+      "past": "lent",
+      "participle": "lent",
+      "zh": "借出",
+      "pattern": "ABB",
+      "level": "core"
+    },
+    {
+      "base": "light",
+      "past": "lit / lighted",
+      "participle": "lit / lighted",
+      "zh": "点燃，照亮",
+      "pattern": "ABB",
+      "level": "core"
+    },
+    {
+      "base": "lose",
+      "past": "lost",
+      "participle": "lost",
+      "zh": "丢失，输掉",
+      "pattern": "ABB",
+      "level": "core"
+    },
+    {
+      "base": "make",
+      "past": "made",
+      "participle": "made",
+      "zh": "制作，使",
+      "pattern": "ABB",
+      "level": "core"
+    },
+    {
+      "base": "mean",
+      "past": "meant",
+      "participle": "meant",
+      "zh": "意思是，打算",
+      "pattern": "ABB",
+      "level": "core"
+    },
+    {
+      "base": "meet",
+      "past": "met",
+      "participle": "met",
+      "zh": "遇见，满足",
+      "pattern": "ABB",
+      "level": "core"
+    },
+    {
+      "base": "pay",
+      "past": "paid",
+      "participle": "paid",
+      "zh": "支付",
+      "pattern": "ABB",
+      "level": "core"
+    },
+    {
+      "base": "say",
+      "past": "said",
+      "participle": "said",
+      "zh": "说",
+      "pattern": "ABB",
+      "level": "core"
+    },
+    {
+      "base": "sell",
+      "past": "sold",
+      "participle": "sold",
+      "zh": "卖",
+      "pattern": "ABB",
+      "level": "core"
+    },
+    {
+      "base": "send",
+      "past": "sent",
+      "participle": "sent",
+      "zh": "发送，寄",
+      "pattern": "ABB",
+      "level": "core"
+    },
+    {
+      "base": "shine",
+      "past": "shone",
+      "participle": "shone",
+      "zh": "照耀，发光",
+      "pattern": "ABB",
+      "level": "core"
+    },
+    {
+      "base": "shoot",
+      "past": "shot",
+      "participle": "shot",
+      "zh": "射击，拍摄",
+      "pattern": "ABB",
+      "level": "core"
+    },
+    {
+      "base": "sit",
+      "past": "sat",
+      "participle": "sat",
+      "zh": "坐",
+      "pattern": "ABB",
+      "level": "core"
+    },
+    {
+      "base": "sleep",
+      "past": "slept",
+      "participle": "slept",
+      "zh": "睡觉",
+      "pattern": "ABB",
+      "level": "core"
+    },
+    {
+      "base": "smell",
+      "past": "smelt / smelled",
+      "participle": "smelt / smelled",
+      "zh": "闻，散发气味",
+      "pattern": "ABB",
+      "level": "core"
+    },
+    {
+      "base": "spell",
+      "past": "spelt / spelled",
+      "participle": "spelt / spelled",
+      "zh": "拼写",
+      "pattern": "ABB",
+      "level": "core"
+    },
+    {
+      "base": "spend",
+      "past": "spent",
+      "participle": "spent",
+      "zh": "花费，度过",
+      "pattern": "ABB",
+      "level": "core"
+    },
+    {
+      "base": "stand",
+      "past": "stood",
+      "participle": "stood",
+      "zh": "站立，忍受",
+      "pattern": "ABB",
+      "level": "core"
+    },
+    {
+      "base": "stick",
+      "past": "stuck",
+      "participle": "stuck",
+      "zh": "粘贴，卡住",
+      "pattern": "ABB",
+      "level": "core"
+    },
+    {
+      "base": "sweep",
+      "past": "swept",
+      "participle": "swept",
+      "zh": "打扫，席卷",
+      "pattern": "ABB",
+      "level": "core"
+    },
+    {
+      "base": "teach",
+      "past": "taught",
+      "participle": "taught",
+      "zh": "教",
+      "pattern": "ABB",
+      "level": "core"
+    },
+    {
+      "base": "tell",
+      "past": "told",
+      "participle": "told",
+      "zh": "告诉，讲述",
+      "pattern": "ABB",
+      "level": "core"
+    },
+    {
+      "base": "think",
+      "past": "thought",
+      "participle": "thought",
+      "zh": "思考，认为",
+      "pattern": "ABB",
+      "level": "core"
+    },
+    {
+      "base": "understand",
+      "past": "understood",
+      "participle": "understood",
+      "zh": "理解",
+      "pattern": "ABB",
+      "level": "core"
+    },
+    {
+      "base": "win",
+      "past": "won",
+      "participle": "won",
+      "zh": "赢，获得",
+      "pattern": "ABB",
+      "level": "core"
+    },
+    {
+      "base": "bend",
+      "past": "bent",
+      "participle": "bent",
+      "zh": "弯曲",
+      "pattern": "ABB",
+      "level": "advanced"
+    },
+    {
+      "base": "bleed",
+      "past": "bled",
+      "participle": "bled",
+      "zh": "流血",
+      "pattern": "ABB",
+      "level": "advanced"
+    },
+    {
+      "base": "flee",
+      "past": "fled",
+      "participle": "fled",
+      "zh": "逃离",
+      "pattern": "ABB",
+      "level": "advanced"
+    },
+    {
+      "base": "seek",
+      "past": "sought",
+      "participle": "sought",
+      "zh": "寻找，寻求",
+      "pattern": "ABB",
+      "level": "advanced"
+    },
+    {
+      "base": "slide",
+      "past": "slid",
+      "participle": "slid",
+      "zh": "滑动",
+      "pattern": "ABB",
+      "level": "advanced"
+    },
+    {
+      "base": "strike",
+      "past": "struck",
+      "participle": "struck",
+      "zh": "敲击，罢工",
+      "pattern": "ABB",
+      "level": "advanced"
+    },
+    {
+      "base": "swing",
+      "past": "swung",
+      "participle": "swung",
+      "zh": "摇摆，挥动",
+      "pattern": "ABB",
+      "level": "advanced"
+    },
+    {
+      "base": "be",
+      "past": "was / were",
+      "participle": "been",
+      "zh": "是，存在",
+      "pattern": "ABC",
+      "level": "core"
+    },
+    {
+      "base": "begin",
+      "past": "began",
+      "participle": "begun",
+      "zh": "开始",
+      "pattern": "ABC",
+      "level": "core"
+    },
+    {
+      "base": "bite",
+      "past": "bit",
+      "participle": "bitten",
+      "zh": "咬",
+      "pattern": "ABC",
+      "level": "core"
+    },
+    {
+      "base": "blow",
+      "past": "blew",
+      "participle": "blown",
+      "zh": "吹",
+      "pattern": "ABC",
+      "level": "core"
+    },
+    {
+      "base": "break",
+      "past": "broke",
+      "participle": "broken",
+      "zh": "打破，中断",
+      "pattern": "ABC",
+      "level": "core"
+    },
+    {
+      "base": "choose",
+      "past": "chose",
+      "participle": "chosen",
+      "zh": "选择",
+      "pattern": "ABC",
+      "level": "core"
+    },
+    {
+      "base": "do",
+      "past": "did",
+      "participle": "done",
+      "zh": "做",
+      "pattern": "ABC",
+      "level": "core"
+    },
+    {
+      "base": "draw",
+      "past": "drew",
+      "participle": "drawn",
+      "zh": "画，拉",
+      "pattern": "ABC",
+      "level": "core"
+    },
+    {
+      "base": "drink",
+      "past": "drank",
+      "participle": "drunk",
+      "zh": "喝",
+      "pattern": "ABC",
+      "level": "core"
+    },
+    {
+      "base": "drive",
+      "past": "drove",
+      "participle": "driven",
+      "zh": "驾驶，驱使",
+      "pattern": "ABC",
+      "level": "core"
+    },
+    {
+      "base": "eat",
+      "past": "ate",
+      "participle": "eaten",
+      "zh": "吃",
+      "pattern": "ABC",
+      "level": "core"
+    },
+    {
+      "base": "fall",
+      "past": "fell",
+      "participle": "fallen",
+      "zh": "落下，跌倒",
+      "pattern": "ABC",
+      "level": "core"
+    },
+    {
+      "base": "fly",
+      "past": "flew",
+      "participle": "flown",
+      "zh": "飞，放飞",
+      "pattern": "ABC",
+      "level": "core"
+    },
+    {
+      "base": "forget",
+      "past": "forgot",
+      "participle": "forgotten",
+      "zh": "忘记",
+      "pattern": "ABC",
+      "level": "core"
+    },
+    {
+      "base": "forgive",
+      "past": "forgave",
+      "participle": "forgiven",
+      "zh": "原谅",
+      "pattern": "ABC",
+      "level": "core"
+    },
+    {
+      "base": "freeze",
+      "past": "froze",
+      "participle": "frozen",
+      "zh": "结冰，冻结",
+      "pattern": "ABC",
+      "level": "core"
+    },
+    {
+      "base": "give",
+      "past": "gave",
+      "participle": "given",
+      "zh": "给",
+      "pattern": "ABC",
+      "level": "core"
+    },
+    {
+      "base": "go",
+      "past": "went",
+      "participle": "gone",
+      "zh": "去",
+      "pattern": "ABC",
+      "level": "core"
+    },
+    {
+      "base": "grow",
+      "past": "grew",
+      "participle": "grown",
+      "zh": "生长，种植",
+      "pattern": "ABC",
+      "level": "core"
+    },
+    {
+      "base": "hide",
+      "past": "hid",
+      "participle": "hidden",
+      "zh": "隐藏",
+      "pattern": "ABC",
+      "level": "core"
+    },
+    {
+      "base": "know",
+      "past": "knew",
+      "participle": "known",
+      "zh": "知道，认识",
+      "pattern": "ABC",
+      "level": "core"
+    },
+    {
+      "base": "lie",
+      "past": "lay",
+      "participle": "lain",
+      "zh": "躺，位于（说谎用 lied）",
+      "pattern": "ABC",
+      "level": "core"
+    },
+    {
+      "base": "mistake",
+      "past": "mistook",
+      "participle": "mistaken",
+      "zh": "误解，弄错",
+      "pattern": "ABC",
+      "level": "core"
+    },
+    {
+      "base": "ride",
+      "past": "rode",
+      "participle": "ridden",
+      "zh": "骑，乘坐",
+      "pattern": "ABC",
+      "level": "core"
+    },
+    {
+      "base": "ring",
+      "past": "rang",
+      "participle": "rung",
+      "zh": "响铃，打电话",
+      "pattern": "ABC",
+      "level": "core"
+    },
+    {
+      "base": "rise",
+      "past": "rose",
+      "participle": "risen",
+      "zh": "上升，起床",
+      "pattern": "ABC",
+      "level": "core"
+    },
+    {
+      "base": "see",
+      "past": "saw",
+      "participle": "seen",
+      "zh": "看见，明白",
+      "pattern": "ABC",
+      "level": "core"
+    },
+    {
+      "base": "shake",
+      "past": "shook",
+      "participle": "shaken",
+      "zh": "摇动，握手",
+      "pattern": "ABC",
+      "level": "core"
+    },
+    {
+      "base": "show",
+      "past": "showed",
+      "participle": "shown",
+      "zh": "展示，表明",
+      "pattern": "ABC",
+      "level": "core"
+    },
+    {
+      "base": "sing",
+      "past": "sang",
+      "participle": "sung",
+      "zh": "唱歌",
+      "pattern": "ABC",
+      "level": "core"
+    },
+    {
+      "base": "sink",
+      "past": "sank",
+      "participle": "sunk",
+      "zh": "下沉",
+      "pattern": "ABC",
+      "level": "core"
+    },
+    {
+      "base": "speak",
+      "past": "spoke",
+      "participle": "spoken",
+      "zh": "说话，发言",
+      "pattern": "ABC",
+      "level": "core"
+    },
+    {
+      "base": "steal",
+      "past": "stole",
+      "participle": "stolen",
+      "zh": "偷",
+      "pattern": "ABC",
+      "level": "core"
+    },
+    {
+      "base": "swim",
+      "past": "swam",
+      "participle": "swum",
+      "zh": "游泳",
+      "pattern": "ABC",
+      "level": "core"
+    },
+    {
+      "base": "take",
+      "past": "took",
+      "participle": "taken",
+      "zh": "拿，花费",
+      "pattern": "ABC",
+      "level": "core"
+    },
+    {
+      "base": "tear",
+      "past": "tore",
+      "participle": "torn",
+      "zh": "撕破",
+      "pattern": "ABC",
+      "level": "core"
+    },
+    {
+      "base": "throw",
+      "past": "threw",
+      "participle": "thrown",
+      "zh": "扔，投",
+      "pattern": "ABC",
+      "level": "core"
+    },
+    {
+      "base": "wake",
+      "past": "woke",
+      "participle": "woken",
+      "zh": "醒来，唤醒",
+      "pattern": "ABC",
+      "level": "core"
+    },
+    {
+      "base": "wear",
+      "past": "wore",
+      "participle": "worn",
+      "zh": "穿，戴",
+      "pattern": "ABC",
+      "level": "core"
+    },
+    {
+      "base": "write",
+      "past": "wrote",
+      "participle": "written",
+      "zh": "写",
+      "pattern": "ABC",
+      "level": "core"
+    },
+    {
+      "base": "arise",
+      "past": "arose",
+      "participle": "arisen",
+      "zh": "出现，产生",
+      "pattern": "ABC",
+      "level": "advanced"
+    },
+    {
+      "base": "bear",
+      "past": "bore",
+      "participle": "borne / born",
+      "zh": "承受，生育",
+      "pattern": "ABC",
+      "level": "advanced"
+    },
+    {
+      "base": "forbid",
+      "past": "forbade",
+      "participle": "forbidden",
+      "zh": "禁止",
+      "pattern": "ABC",
+      "level": "advanced"
+    },
+    {
+      "base": "shrink",
+      "past": "shrank",
+      "participle": "shrunk",
+      "zh": "收缩，减少",
+      "pattern": "ABC",
+      "level": "advanced"
+    },
+    {
+      "base": "swear",
+      "past": "swore",
+      "participle": "sworn",
+      "zh": "发誓",
+      "pattern": "ABC",
+      "level": "advanced"
+    },
+    {
+      "base": "become",
+      "past": "became",
+      "participle": "become",
+      "zh": "成为，变得",
+      "pattern": "ABA",
+      "level": "core"
+    },
+    {
+      "base": "come",
+      "past": "came",
+      "participle": "come",
+      "zh": "来",
+      "pattern": "ABA",
+      "level": "core"
+    },
+    {
+      "base": "overcome",
+      "past": "overcame",
+      "participle": "overcome",
+      "zh": "克服，战胜",
+      "pattern": "ABA",
+      "level": "advanced"
+    },
+    {
+      "base": "run",
+      "past": "ran",
+      "participle": "run",
+      "zh": "跑，经营",
+      "pattern": "ABA",
+      "level": "core"
+    },
+    {
+      "base": "beat",
+      "past": "beat",
+      "participle": "beaten",
+      "zh": "打败，敲打",
+      "pattern": "AAB",
+      "level": "core"
+    }
+  ],
+  "patterns": {
+    "AAA": {
+      "label": "AAA 型（三式相同）",
+      "summary": "原形、过去式、过去分词拼写完全一致，重点注意 read 读音变化。"
+    },
+    "ABB": {
+      "label": "ABB 型（后两式相同）",
+      "summary": "考试占比最高的一类，记住过去式就同时掌握了过去分词。"
+    },
+    "ABC": {
+      "label": "ABC 型（三式各异）",
+      "summary": "原形、过去式、过去分词互不相同，可按 i-a-u 或 -en 尾缀分组记。"
+    },
+    "ABA": {
+      "label": "ABA 型（首尾相同）",
+      "summary": "原形与过去分词相同，只有过去式变形（如 come-came-come）。"
+    },
+    "AAB": {
+      "label": "AAB 型（前两式相同）",
+      "summary": "极少数动词原形和过去式相同，过去分词加 -en（beat-beat-beaten）。"
+    }
+  },
+  "examples": {
+    "cost": {
+      "base": {
+        "before": "Tickets usually ",
+        "word": "cost",
+        "after": " twenty dollars at this theater.",
+        "zh": "这家剧院的门票平时花二十美元。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "The ticket ",
+        "word": "cost",
+        "after": " twenty dollars yesterday.",
+        "zh": "昨天这张门票花了二十美元。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "The tickets have already ",
+        "word": "cost",
+        "after": " us sixty dollars.",
+        "zh": "这些门票已经花了我们六十美元。",
+        "cue": "已经完成"
+      }
+    },
+    "cut": {
+      "base": {
+        "before": "We ",
+        "word": "cut",
+        "after": " the birthday cake after dinner.",
+        "zh": "我们晚饭后切生日蛋糕。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "We ",
+        "word": "cut",
+        "after": " the birthday cake last night.",
+        "zh": "我们昨晚切了生日蛋糕。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "We have already ",
+        "word": "cut",
+        "after": " the birthday cake.",
+        "zh": "我们已经切好生日蛋糕了。",
+        "cue": "已经完成"
+      }
+    },
+    "hit": {
+      "base": {
+        "before": "I often ",
+        "word": "hit",
+        "after": " the tennis ball over the net.",
+        "zh": "我经常把网球打过球网。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "I ",
+        "word": "hit",
+        "after": " the tennis ball over the net yesterday.",
+        "zh": "我昨天把网球打过了球网。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "I have ",
+        "word": "hit",
+        "after": " the tennis ball over the net twice.",
+        "zh": "我已经把网球打过球网两次了。",
+        "cue": "已经完成"
+      }
+    },
+    "hurt": {
+      "base": {
+        "before": "These tight shoes ",
+        "word": "hurt",
+        "after": " my feet when I walk.",
+        "zh": "我走路时这双紧鞋会磨痛我的脚。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "Those tight shoes ",
+        "word": "hurt",
+        "after": " my feet yesterday.",
+        "zh": "昨天那双紧鞋磨痛了我的脚。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "Those tight shoes have ",
+        "word": "hurt",
+        "after": " my feet all day.",
+        "zh": "那双紧鞋已经磨痛我的脚一整天了。",
+        "cue": "已经完成"
+      }
+    },
+    "let": {
+      "base": {
+        "before": "My parents ",
+        "word": "let",
+        "after": " me play outside after school.",
+        "zh": "我父母允许我放学后在外面玩。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "My parents ",
+        "word": "let",
+        "after": " me play outside yesterday afternoon.",
+        "zh": "我父母昨天下午允许我在外面玩了。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "My parents have ",
+        "word": "let",
+        "after": " me play outside for an hour.",
+        "zh": "我父母已经让我在外面玩了一个小时了。",
+        "cue": "已经完成"
+      }
+    },
+    "put": {
+      "base": {
+        "before": "I always ",
+        "word": "put",
+        "after": " my keys on the desk.",
+        "zh": "我平时总是把钥匙放在书桌上。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "I ",
+        "word": "put",
+        "after": " my keys on the desk this morning.",
+        "zh": "我今天早上把钥匙放在了书桌上。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "I have already ",
+        "word": "put",
+        "after": " my keys on the desk.",
+        "zh": "我已经把钥匙放到书桌上了。",
+        "cue": "已经完成"
+      }
+    },
+    "read": {
+      "base": {
+        "before": "I ",
+        "word": "read",
+        "after": " this storybook before bed every night.",
+        "zh": "我每天睡前都会读这本故事书。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "I ",
+        "word": "read",
+        "after": " this storybook last night.",
+        "zh": "我昨晚读了这本故事书。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "I have ",
+        "word": "read",
+        "after": " this storybook three times already.",
+        "zh": "我已经把这本故事书读过三遍了。",
+        "cue": "已经完成"
+      }
+    },
+    "set": {
+      "base": {
+        "before": "I ",
+        "word": "set",
+        "after": " my alarm for seven every night.",
+        "zh": "我每晚都把闹钟定在七点。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "I ",
+        "word": "set",
+        "after": " my alarm for seven last night.",
+        "zh": "我昨晚把闹钟定在了七点。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "I have already ",
+        "word": "set",
+        "after": " my alarm for seven.",
+        "zh": "我已经把闹钟定在七点了。",
+        "cue": "已经完成"
+      }
+    },
+    "shut": {
+      "base": {
+        "before": "I always ",
+        "word": "shut",
+        "after": " the front door before sleeping.",
+        "zh": "我睡前总是把前门关上。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "I ",
+        "word": "shut",
+        "after": " the front door quietly last night.",
+        "zh": "我昨晚轻轻关上了前门。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "I have already ",
+        "word": "shut",
+        "after": " the front door.",
+        "zh": "我已经把前门关好了。",
+        "cue": "已经完成"
+      }
+    },
+    "spread": {
+      "base": {
+        "before": "Good news can ",
+        "word": "spread",
+        "after": " quickly around the town.",
+        "zh": "好消息往往很快就会传遍小镇。",
+        "cue": "日常表达"
+      },
+      "past": {
+        "before": "The good news ",
+        "word": "spread",
+        "after": " quickly around the town yesterday.",
+        "zh": "昨天好消息很快传遍了小镇。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "The good news has already ",
+        "word": "spread",
+        "after": " around the town.",
+        "zh": "好消息已经传遍小镇了。",
+        "cue": "已经完成"
+      }
+    },
+    "bet": {
+      "base": {
+        "before": "I ",
+        "word": "bet",
+        "after": " five dollars on our school team every game.",
+        "zh": "每场比赛我都会押五美元在我们校队上。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "I ",
+        "word": "bet",
+        "after": " five dollars on our school team yesterday.",
+        "zh": "昨天我押了五美元在我们校队上。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "I have ",
+        "word": "bet",
+        "after": " five dollars on our school team this time.",
+        "zh": "这次我已经押了五美元在我们校队上。",
+        "cue": "已经完成"
+      }
+    },
+    "broadcast": {
+      "base": {
+        "before": "They ",
+        "word": "broadcast",
+        "after": " the school news every Friday.",
+        "zh": "他们每周五播报校园新闻。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "They ",
+        "word": "broadcast",
+        "after": " the school news last Friday.",
+        "zh": "他们上周五播报了校园新闻。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "They have already ",
+        "word": "broadcast",
+        "after": " the school news today.",
+        "zh": "他们今天已经播报过校园新闻了。",
+        "cue": "已经完成"
+      }
+    },
+    "burst": {
+      "base": {
+        "before": "Old balloons ",
+        "word": "burst",
+        "after": " easily in the hot sun.",
+        "zh": "旧气球在烈日下很容易爆掉。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "Two balloons ",
+        "word": "burst",
+        "after": " in the hot sun yesterday.",
+        "zh": "昨天有两个气球在烈日下爆掉了。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "All the balloons have ",
+        "word": "burst",
+        "after": " in the hot sun.",
+        "zh": "所有的气球在烈日下都已经爆掉了。",
+        "cue": "已经完成"
+      }
+    },
+    "cast": {
+      "base": {
+        "before": "We ",
+        "word": "cast",
+        "after": " our votes for class monitor every term.",
+        "zh": "我们每学期都投票选班长。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "We ",
+        "word": "cast",
+        "after": " our votes for class monitor yesterday.",
+        "zh": "我们昨天投票选了班长。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "We have already ",
+        "word": "cast",
+        "after": " our votes for class monitor.",
+        "zh": "我们已经投完选班长的票了。",
+        "cue": "已经完成"
+      }
+    },
+    "quit": {
+      "base": {
+        "before": "Many people try to ",
+        "word": "quit",
+        "after": " staying up late.",
+        "zh": "很多人都想改掉熬夜的习惯。",
+        "cue": "日常表达"
+      },
+      "past": {
+        "before": "He ",
+        "word": "quit",
+        "after": " staying up late last month.",
+        "zh": "他上个月戒掉了熬夜的习惯。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "He has ",
+        "word": "quit",
+        "after": " staying up late for three weeks.",
+        "zh": "他已经连续三周不熬夜了。",
+        "cue": "已经完成"
+      }
+    },
+    "split": {
+      "base": {
+        "before": "We always ",
+        "word": "split",
+        "after": " the lunch bill evenly.",
+        "zh": "我们平时总是平摊午饭账单。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "We ",
+        "word": "split",
+        "after": " the lunch bill evenly yesterday.",
+        "zh": "我们昨天平摊了午饭账单。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "We have already ",
+        "word": "split",
+        "after": " the lunch bill evenly.",
+        "zh": "我们已经平摊好午饭账单了。",
+        "cue": "已经完成"
+      }
+    },
+    "bring": {
+      "base": {
+        "before": "I ",
+        "word": "bring",
+        "after": " my notebook to class every day.",
+        "zh": "我每天都把笔记本带到课堂上。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "I ",
+        "word": "brought",
+        "after": " my notebook to class yesterday.",
+        "zh": "我昨天把笔记本带到了课堂上。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "I have ",
+        "word": "brought",
+        "after": " my notebook to class today.",
+        "zh": "我今天已经把笔记本带到课堂上了。",
+        "cue": "已经完成"
+      }
+    },
+    "build": {
+      "base": {
+        "before": "They ",
+        "word": "build",
+        "after": " wooden houses near the lake.",
+        "zh": "他们在湖边建造木屋。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "They ",
+        "word": "built",
+        "after": " a wooden house near the lake last year.",
+        "zh": "他们去年在湖边建了一座木屋。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "They have ",
+        "word": "built",
+        "after": " two wooden houses near the lake.",
+        "zh": "他们已经在湖边建了两座木屋。",
+        "cue": "已经完成"
+      }
+    },
+    "burn": {
+      "base": {
+        "before": "Dry leaves ",
+        "word": "burn",
+        "after": " quickly in the garden.",
+        "zh": "花园里的干树叶烧得很快。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "The dry leaves ",
+        "word": "burnt",
+        "after": " quickly in the garden yesterday.",
+        "zh": "昨天花园里的干树叶很快就烧完了。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "All the dry leaves have ",
+        "word": "burnt",
+        "after": " away.",
+        "zh": "所有的干树叶都已经烧尽了。",
+        "cue": "已经完成"
+      }
+    },
+    "buy": {
+      "base": {
+        "before": "I ",
+        "word": "buy",
+        "after": " fresh bread from this shop every morning.",
+        "zh": "我每天早上在这家店买新鲜面包。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "I ",
+        "word": "bought",
+        "after": " fresh bread from this shop yesterday morning.",
+        "zh": "我昨天早上在这家店买了新鲜面包。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "I have already ",
+        "word": "bought",
+        "after": " fresh bread from this shop today.",
+        "zh": "我今天已经在这家店买好新鲜面包了。",
+        "cue": "已经完成"
+      }
+    },
+    "catch": {
+      "base": {
+        "before": "I usually ",
+        "word": "catch",
+        "after": " the seven o'clock bus to school.",
+        "zh": "我平时常坐七点的公交去上学。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "I ",
+        "word": "caught",
+        "after": " the seven o'clock bus to school yesterday.",
+        "zh": "我昨天赶上了七点去学校的公交车。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "I have ",
+        "word": "caught",
+        "after": " the seven o'clock bus all week.",
+        "zh": "我这周每天都赶上了七点的公交车。",
+        "cue": "已经完成"
+      }
+    },
+    "deal": {
+      "base": {
+        "before": "We ",
+        "word": "deal",
+        "after": " with customer emails every morning.",
+        "zh": "我们每天早上处理客户邮件。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "We ",
+        "word": "dealt",
+        "after": " with all customer emails yesterday morning.",
+        "zh": "我们昨天早上处理完了所有客户邮件。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "We have already ",
+        "word": "dealt",
+        "after": " with today's customer emails.",
+        "zh": "我们已经处理完今天的客户邮件了。",
+        "cue": "已经完成"
+      }
+    },
+    "dig": {
+      "base": {
+        "before": "We ",
+        "word": "dig",
+        "after": " small holes in the garden every spring.",
+        "zh": "我们每年春天在花园里挖小土坑。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "We ",
+        "word": "dug",
+        "after": " small holes in the garden last Sunday.",
+        "zh": "我们上周日在花园里挖了小土坑。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "We have already ",
+        "word": "dug",
+        "after": " ten small holes in the garden.",
+        "zh": "我们已经在花园里挖好十个小土坑了。",
+        "cue": "已经完成"
+      }
+    },
+    "dream": {
+      "base": {
+        "before": "I often ",
+        "word": "dream",
+        "after": " of visiting Paris one day.",
+        "zh": "我常常梦想有一天能去巴黎旅游。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "I ",
+        "word": "dreamt",
+        "after": " of visiting Paris last night.",
+        "zh": "我昨晚梦见自己去了巴黎旅游。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "I have ",
+        "word": "dreamt",
+        "after": " of visiting Paris for years.",
+        "zh": "我多年来一直梦想着去巴黎旅游。",
+        "cue": "已经完成"
+      }
+    },
+    "feed": {
+      "base": {
+        "before": "I ",
+        "word": "feed",
+        "after": " our pet cat before dinner every day.",
+        "zh": "我每天晚饭前喂我们的宠物猫。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "I ",
+        "word": "fed",
+        "after": " our pet cat before dinner yesterday.",
+        "zh": "我昨天晚饭前喂了我们的宠物猫。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "I have already ",
+        "word": "fed",
+        "after": " our pet cat today.",
+        "zh": "我今天已经喂过我们的宠物猫了。",
+        "cue": "已经完成"
+      }
+    },
+    "feel": {
+      "base": {
+        "before": "I always ",
+        "word": "feel",
+        "after": " much happier after a walk.",
+        "zh": "散步之后我总是觉得开心很多。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "I ",
+        "word": "felt",
+        "after": " much happier after a walk yesterday.",
+        "zh": "昨天散步之后我觉得开心多了。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "I have ",
+        "word": "felt",
+        "after": " much happier since that walk.",
+        "zh": "从那次散步后我就一直觉得开心多了。",
+        "cue": "已经完成"
+      }
+    },
+    "fight": {
+      "base": {
+        "before": "They ",
+        "word": "fight",
+        "after": " hard for their team in every match.",
+        "zh": "每场比赛他们都会为团队奋力拼搏。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "They ",
+        "word": "fought",
+        "after": " hard for their team last Saturday.",
+        "zh": "上周六他们为团队奋力拼搏。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "They have ",
+        "word": "fought",
+        "after": " hard for their team all season.",
+        "zh": "整个赛季他们一直在为团队奋力拼搏。",
+        "cue": "已经完成"
+      }
+    },
+    "find": {
+      "base": {
+        "before": "I usually ",
+        "word": "find",
+        "after": " my lost pen under the sofa.",
+        "zh": "我通常能在沙发底下找到丢了的笔。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "I ",
+        "word": "found",
+        "after": " my lost pen under the sofa yesterday.",
+        "zh": "我昨天在沙发底下找到了丢了的笔。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "I have finally ",
+        "word": "found",
+        "after": " my lost pen under the sofa.",
+        "zh": "我终于在沙发底下找到丢了的笔了。",
+        "cue": "已经完成"
+      }
+    },
+    "get": {
+      "base": {
+        "before": "I ",
+        "word": "get",
+        "after": " a letter from my pen pal every month.",
+        "zh": "我每个月都会收到笔友的来信。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "I ",
+        "word": "got",
+        "after": " a letter from my pen pal yesterday.",
+        "zh": "我昨天收到了笔友的一封信。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "I have ",
+        "word": "got",
+        "after": " three letters from my pen pal this month.",
+        "zh": "这个月我已经收到笔友的三封信了。",
+        "cue": "已经完成"
+      }
+    },
+    "hang": {
+      "base": {
+        "before": "I always ",
+        "word": "hang",
+        "after": " my wet coat near the door.",
+        "zh": "我平时总是把湿外套挂在门边。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "I ",
+        "word": "hung",
+        "after": " my wet coat near the door last night.",
+        "zh": "我昨晚把湿外套挂在了门边。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "I have already ",
+        "word": "hung",
+        "after": " my wet coat near the door.",
+        "zh": "我已经把湿外套挂在门边了。",
+        "cue": "已经完成"
+      }
+    },
+    "have": {
+      "base": {
+        "before": "We ",
+        "word": "have",
+        "after": " lunch together at noon every Friday.",
+        "zh": "我们每周五中午一起吃午饭。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "We ",
+        "word": "had",
+        "after": " lunch together at noon last Friday.",
+        "zh": "我们上周五中午一起吃了午饭。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "We have already ",
+        "word": "had",
+        "after": " lunch together today.",
+        "zh": "我们今天已经一起吃过午饭了。",
+        "cue": "已经完成"
+      }
+    },
+    "hear": {
+      "base": {
+        "before": "I often ",
+        "word": "hear",
+        "after": " birds singing outside my window.",
+        "zh": "我常常听见窗外小鸟在唱歌。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "I ",
+        "word": "heard",
+        "after": " birds singing outside my window this morning.",
+        "zh": "今天早上我听见窗外小鸟在唱歌。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "I have ",
+        "word": "heard",
+        "after": " those birds singing all morning.",
+        "zh": "我整个早上都听见那些小鸟在唱歌。",
+        "cue": "已经完成"
+      }
+    },
+    "hold": {
+      "base": {
+        "before": "We ",
+        "word": "hold",
+        "after": " a class meeting every Monday afternoon.",
+        "zh": "我们每周一下午开一次班会。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "We ",
+        "word": "held",
+        "after": " a class meeting last Monday afternoon.",
+        "zh": "我们上周一下午开了一次班会。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "We have already ",
+        "word": "held",
+        "after": " this week's class meeting.",
+        "zh": "我们已经开过这周的班会了。",
+        "cue": "已经完成"
+      }
+    },
+    "keep": {
+      "base": {
+        "before": "I ",
+        "word": "keep",
+        "after": " a daily diary in English.",
+        "zh": "我平时坚持用英语写日记。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "I ",
+        "word": "kept",
+        "after": " a daily diary during last summer's trip.",
+        "zh": "去年夏天旅行期间我每天都写了日记。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "I have ",
+        "word": "kept",
+        "after": " a daily diary for two years.",
+        "zh": "我已经坚持写日记两年了。",
+        "cue": "已经完成"
+      }
+    },
+    "lay": {
+      "base": {
+        "before": "I always ",
+        "word": "lay",
+        "after": " the clean forks on the table.",
+        "zh": "我平时总是把干净叉子摆在桌上。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "I ",
+        "word": "laid",
+        "after": " the clean forks on the table just now.",
+        "zh": "我刚才把干净叉子摆在了桌上。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "I have already ",
+        "word": "laid",
+        "after": " the clean forks on the table.",
+        "zh": "我已经把干净叉子摆在桌上了。",
+        "cue": "已经完成"
+      }
+    },
+    "lead": {
+      "base": {
+        "before": "Local guides ",
+        "word": "lead",
+        "after": " hikers safely through the forest.",
+        "zh": "当地向导带徒步者安全穿过森林。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "A local guide ",
+        "word": "led",
+        "after": " us safely through the forest yesterday.",
+        "zh": "昨天一位当地向导带我们安全穿过了森林。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "This guide has ",
+        "word": "led",
+        "after": " many groups safely through the forest.",
+        "zh": "这位向导已经带过很多队伍安全穿过这片森林。",
+        "cue": "已经完成"
+      }
+    },
+    "learn": {
+      "base": {
+        "before": "We ",
+        "word": "learn",
+        "after": " five new words every morning.",
+        "zh": "我们每天早上学五个新单词。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "We ",
+        "word": "learnt",
+        "after": " five new words yesterday morning.",
+        "zh": "我们昨天早上学了五个新单词。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "We have already ",
+        "word": "learnt",
+        "after": " twenty new words this week.",
+        "zh": "这周我们已经学了二十个新单词了。",
+        "cue": "已经完成"
+      }
+    },
+    "leave": {
+      "base": {
+        "before": "I usually ",
+        "word": "leave",
+        "after": " the office at six o'clock.",
+        "zh": "我平时通常六点离开办公室。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "I ",
+        "word": "left",
+        "after": " the office at six o'clock yesterday.",
+        "zh": "我昨天六点离开了办公室。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "Everyone has already ",
+        "word": "left",
+        "after": " the office today.",
+        "zh": "今天大家都已经离开办公室了。",
+        "cue": "已经完成"
+      }
+    },
+    "lend": {
+      "base": {
+        "before": "I often ",
+        "word": "lend",
+        "after": " my math notes to my deskmate.",
+        "zh": "我经常把数学笔记借给同桌。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "I ",
+        "word": "lent",
+        "after": " my math notes to my deskmate yesterday.",
+        "zh": "我昨天把数学笔记借给了同桌。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "I have already ",
+        "word": "lent",
+        "after": " my math notes to my deskmate.",
+        "zh": "我已经把数学笔记借给同桌了。",
+        "cue": "已经完成"
+      }
+    },
+    "light": {
+      "base": {
+        "before": "We ",
+        "word": "light",
+        "after": " the red lanterns before dark.",
+        "zh": "我们天黑前把红灯笼点亮。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "We ",
+        "word": "lit",
+        "after": " the red lanterns last night.",
+        "zh": "我们昨晚点亮了红灯笼。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "We have already ",
+        "word": "lit",
+        "after": " all the red lanterns.",
+        "zh": "我们已经把所有红灯笼都点亮了。",
+        "cue": "已经完成"
+      }
+    },
+    "lose": {
+      "base": {
+        "before": "Be careful not to ",
+        "word": "lose",
+        "after": " your student card.",
+        "zh": "小心别把学生卡弄丢了。",
+        "cue": "祈使/建议"
+      },
+      "past": {
+        "before": "Tom ",
+        "word": "lost",
+        "after": " his student card yesterday.",
+        "zh": "汤姆昨天把学生卡弄丢了。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "Tom has ",
+        "word": "lost",
+        "after": " his student card twice this term.",
+        "zh": "汤姆这学期已经把学生卡弄丢两次了。",
+        "cue": "已经完成"
+      }
+    },
+    "make": {
+      "base": {
+        "before": "Mom and I ",
+        "word": "make",
+        "after": " fresh dumplings every Sunday.",
+        "zh": "妈妈和我每周日都会包新鲜饺子。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "Mom and I ",
+        "word": "made",
+        "after": " fresh dumplings last Sunday.",
+        "zh": "妈妈和我上周日包了新鲜饺子。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "Mom and I have already ",
+        "word": "made",
+        "after": " fresh dumplings for dinner.",
+        "zh": "妈妈和我已经为晚饭包好新鲜饺子了。",
+        "cue": "已经完成"
+      }
+    },
+    "mean": {
+      "base": {
+        "before": "Good friends never ",
+        "word": "mean",
+        "after": " to hurt each other.",
+        "zh": "好朋友从来不会故意伤害彼此。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "I never ",
+        "word": "meant",
+        "after": " to hurt you yesterday.",
+        "zh": "我昨天绝对不是故意伤害你的。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "I have never ",
+        "word": "meant",
+        "after": " to hurt anyone.",
+        "zh": "我从来都没有想过要伤害任何人。",
+        "cue": "已经完成"
+      }
+    },
+    "meet": {
+      "base": {
+        "before": "We ",
+        "word": "meet",
+        "after": " at the coffee shop every Saturday.",
+        "zh": "我们每周六在咖啡馆见面。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "We ",
+        "word": "met",
+        "after": " at the coffee shop last Saturday.",
+        "zh": "我们上周六在咖啡馆见了面。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "We have ",
+        "word": "met",
+        "after": " at that coffee shop three times.",
+        "zh": "我们已经在那家咖啡馆见过三次面了。",
+        "cue": "已经完成"
+      }
+    },
+    "pay": {
+      "base": {
+        "before": "I ",
+        "word": "pay",
+        "after": " the phone bill online every month.",
+        "zh": "我每个月都在网上缴话费。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "I ",
+        "word": "paid",
+        "after": " the phone bill online yesterday.",
+        "zh": "我昨天在网上缴了话费。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "I have already ",
+        "word": "paid",
+        "after": " this month's phone bill.",
+        "zh": "我已经缴清这个月的话费了。",
+        "cue": "已经完成"
+      }
+    },
+    "say": {
+      "base": {
+        "before": "They always ",
+        "word": "say",
+        "after": " thank you with a warm smile.",
+        "zh": "他们总是带着温暖的微笑说谢谢。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "She ",
+        "word": "said",
+        "after": " thank you with a warm smile yesterday.",
+        "zh": "她昨天带着温暖的微笑说了谢谢。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "She has already ",
+        "word": "said",
+        "after": " thank you to everyone.",
+        "zh": "她已经向大家都道过谢了。",
+        "cue": "已经完成"
+      }
+    },
+    "sell": {
+      "base": {
+        "before": "They ",
+        "word": "sell",
+        "after": " fresh apples at the weekend market.",
+        "zh": "他们在周末集市上卖新鲜苹果。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "They ",
+        "word": "sold",
+        "after": " all the fresh apples yesterday.",
+        "zh": "他们昨天把所有新鲜苹果都卖光了。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "All the fresh apples have been ",
+        "word": "sold",
+        "after": " out.",
+        "zh": "所有新鲜苹果都已经卖光了。",
+        "cue": "被动语态"
+      }
+    },
+    "send": {
+      "base": {
+        "before": "I ",
+        "word": "send",
+        "after": " my family a postcard on every trip.",
+        "zh": "每次旅行我都会给家里寄一张明信片。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "I ",
+        "word": "sent",
+        "after": " my family a postcard yesterday.",
+        "zh": "我昨天给家里寄了一张明信片。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "I have already ",
+        "word": "sent",
+        "after": " my family a postcard from here.",
+        "zh": "我已经从这里给家里寄出明信片了。",
+        "cue": "已经完成"
+      }
+    },
+    "shine": {
+      "base": {
+        "before": "Bright stars ",
+        "word": "shine",
+        "after": " in the clear night sky.",
+        "zh": "明亮的星星在晴朗的夜空中闪耀。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "Bright stars ",
+        "word": "shone",
+        "after": " in the clear sky last night.",
+        "zh": "昨晚晴朗的夜空中繁星闪耀。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "The stars have ",
+        "word": "shone",
+        "after": " brightly all night.",
+        "zh": "星星整晚都在明亮地闪烁着。",
+        "cue": "已经完成"
+      }
+    },
+    "shoot": {
+      "base": {
+        "before": "They often ",
+        "word": "shoot",
+        "after": " short travel videos in Beijing.",
+        "zh": "他们经常在北京拍摄旅行短片。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "They ",
+        "word": "shot",
+        "after": " a travel video in Beijing last autumn.",
+        "zh": "他们去年秋天在北京拍了一支旅行短片。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "They have ",
+        "word": "shot",
+        "after": " three travel videos in Beijing so far.",
+        "zh": "到目前为止他们已经在北京拍了三支旅行短片。",
+        "cue": "已经完成"
+      }
+    },
+    "sit": {
+      "base": {
+        "before": "We always ",
+        "word": "sit",
+        "after": " in the front row at concerts.",
+        "zh": "看音乐会时我们总是坐在前排。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "We ",
+        "word": "sat",
+        "after": " in the front row at the concert yesterday.",
+        "zh": "昨天音乐会我们坐在了前排。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "We have ",
+        "word": "sat",
+        "after": " in the front row for two hours.",
+        "zh": "我们已经在前排坐了两个小时了。",
+        "cue": "已经完成"
+      }
+    },
+    "sleep": {
+      "base": {
+        "before": "I usually ",
+        "word": "sleep",
+        "after": " for eight hours every night.",
+        "zh": "我平时每晚通常睡八个小时。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "I ",
+        "word": "slept",
+        "after": " for eight hours last night.",
+        "zh": "我昨晚睡了八个小时。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "The baby has ",
+        "word": "slept",
+        "after": " for eight hours straight.",
+        "zh": "宝宝已经连续睡了八个小时了。",
+        "cue": "已经完成"
+      }
+    },
+    "smell": {
+      "base": {
+        "before": "I always ",
+        "word": "smell",
+        "after": " fresh coffee when I enter the kitchen.",
+        "zh": "每次走进厨房我总能闻到现磨咖啡香。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "I ",
+        "word": "smelt",
+        "after": " fresh coffee when I entered the kitchen.",
+        "zh": "刚才走进厨房时我闻到了现磨咖啡香。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "We have ",
+        "word": "smelt",
+        "after": " fresh coffee in the kitchen all morning.",
+        "zh": "我们整个早上都在厨房里闻到现磨咖啡香。",
+        "cue": "已经完成"
+      }
+    },
+    "spell": {
+      "base": {
+        "before": "Students ",
+        "word": "spell",
+        "after": " each new word out loud in class.",
+        "zh": "学生们在课堂上大声拼读每个新词。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "He ",
+        "word": "spelt",
+        "after": " every new word right in yesterday's quiz.",
+        "zh": "他在昨天的测验里把每个新词都拼对了。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "All the new words were ",
+        "word": "spelt",
+        "after": " right on his paper.",
+        "zh": "他卷子上的所有新词全都拼写正确了。",
+        "cue": "被动语态"
+      }
+    },
+    "spend": {
+      "base": {
+        "before": "I ",
+        "word": "spend",
+        "after": " twenty minutes reading before bed.",
+        "zh": "我每天睡前花二十分钟看书。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "I ",
+        "word": "spent",
+        "after": " twenty minutes reading before bed last night.",
+        "zh": "我昨晚睡前花了二十分钟看书。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "I have ",
+        "word": "spent",
+        "after": " twenty minutes reading every night this week.",
+        "zh": "这周我每晚都花了二十分钟看书。",
+        "cue": "已经完成"
+      }
+    },
+    "stand": {
+      "base": {
+        "before": "Students ",
+        "word": "stand",
+        "after": " up when the teacher walks in.",
+        "zh": "老师走进来时学生们都会站起来。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "Everyone ",
+        "word": "stood",
+        "after": " up when the teacher walked in.",
+        "zh": "刚才老师走进来时大家都站了起来。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "He has ",
+        "word": "stood",
+        "after": " by the door for ten minutes.",
+        "zh": "他已经在门边站了十分钟了。",
+        "cue": "已经完成"
+      }
+    },
+    "stick": {
+      "base": {
+        "before": "I often ",
+        "word": "stick",
+        "after": " small study notes on the fridge.",
+        "zh": "我经常把学习小便签贴在冰箱上。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "I ",
+        "word": "stuck",
+        "after": " a study note on the fridge yesterday.",
+        "zh": "我昨天在冰箱上贴了一张学习便签。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "I have ",
+        "word": "stuck",
+        "after": " five study notes on the fridge so far.",
+        "zh": "到目前为止我已经在冰箱上贴了五张便签。",
+        "cue": "已经完成"
+      }
+    },
+    "sweep": {
+      "base": {
+        "before": "We ",
+        "word": "sweep",
+        "after": " the classroom floor after school.",
+        "zh": "我们每天放学后扫教室地板。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "We ",
+        "word": "swept",
+        "after": " the classroom floor after school yesterday.",
+        "zh": "我们昨天放学后扫了教室地板。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "We have already ",
+        "word": "swept",
+        "after": " the classroom floor clean.",
+        "zh": "我们已经把教室地板扫干净了。",
+        "cue": "已经完成"
+      }
+    },
+    "teach": {
+      "base": {
+        "before": "My parents ",
+        "word": "teach",
+        "after": " English at a local high school.",
+        "zh": "我父母在当地一所高中教英语。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "Miss Chen ",
+        "word": "taught",
+        "after": " English at this high school last year.",
+        "zh": "陈老师去年在这所高中教了英语。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "Miss Chen has ",
+        "word": "taught",
+        "after": " English here for ten years.",
+        "zh": "陈老师已经在这里教了十年英语了。",
+        "cue": "已经完成"
+      }
+    },
+    "tell": {
+      "base": {
+        "before": "Grandma and Grandpa ",
+        "word": "tell",
+        "after": " us old folk stories every weekend.",
+        "zh": "爷爷奶奶每周末都给我们讲老民间故事。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "Grandma ",
+        "word": "told",
+        "after": " us an old folk story last night.",
+        "zh": "奶奶昨晚给我们讲了一个老民间故事。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "Grandma has ",
+        "word": "told",
+        "after": " us that folk story many times.",
+        "zh": "奶奶已经给我们讲过很多遍那个民间故事了。",
+        "cue": "已经完成"
+      }
+    },
+    "think": {
+      "base": {
+        "before": "I always ",
+        "word": "think",
+        "after": " carefully before making a big choice.",
+        "zh": "做重大决定前我总是仔细思考。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "I ",
+        "word": "thought",
+        "after": " carefully before making my choice yesterday.",
+        "zh": "昨天做决定前我仔细思考了一番。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "I have ",
+        "word": "thought",
+        "after": " carefully about this choice for days.",
+        "zh": "关于这个决定我已经仔细考虑了好几天。",
+        "cue": "已经完成"
+      }
+    },
+    "understand": {
+      "base": {
+        "before": "We ",
+        "word": "understand",
+        "after": " this grammar rule clearly now.",
+        "zh": "我们现在很清楚这条语法规则了。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "He finally ",
+        "word": "understood",
+        "after": " the grammar rule after class yesterday.",
+        "zh": "昨天课后他终于明白了这条语法规则。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "Everyone has ",
+        "word": "understood",
+        "after": " the grammar rule now.",
+        "zh": "现在大家都已经理解这条语法规则了。",
+        "cue": "已经完成"
+      }
+    },
+    "win": {
+      "base": {
+        "before": "Our players work hard to ",
+        "word": "win",
+        "after": " the school match.",
+        "zh": "我们的队员努力训练以赢得校际比赛。",
+        "cue": "日常表达"
+      },
+      "past": {
+        "before": "Our team ",
+        "word": "won",
+        "after": " the school match yesterday.",
+        "zh": "我们队昨天赢得了校际比赛。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "Our team has ",
+        "word": "won",
+        "after": " three school matches in a row.",
+        "zh": "我们队已经连赢三场校际比赛了。",
+        "cue": "已经完成"
+      }
+    },
+    "bend": {
+      "base": {
+        "before": "Remember to ",
+        "word": "bend",
+        "after": " your knees when lifting heavy boxes.",
+        "zh": "搬重箱子时记得先弯下膝盖。",
+        "cue": "祈使/建议"
+      },
+      "past": {
+        "before": "He ",
+        "word": "bent",
+        "after": " his knees to lift the heavy box just now.",
+        "zh": "他刚才弯下膝盖搬起了那个重箱子。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "The strong wind has ",
+        "word": "bent",
+        "after": " the young tree sideways.",
+        "zh": "大风已经把那棵小树吹弯了。",
+        "cue": "已经完成"
+      }
+    },
+    "bleed": {
+      "base": {
+        "before": "Deep paper cuts ",
+        "word": "bleed",
+        "after": " quickly at first.",
+        "zh": "较深的纸划伤一开始会很快流血。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "His finger ",
+        "word": "bled",
+        "after": " a little after the paper cut yesterday.",
+        "zh": "昨天被纸划伤后他的手指流了一点血。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "His finger has not ",
+        "word": "bled",
+        "after": " since yesterday afternoon.",
+        "zh": "从昨天下午起他的手指就没再流血了。",
+        "cue": "已经完成"
+      }
+    },
+    "flee": {
+      "base": {
+        "before": "Small birds ",
+        "word": "flee",
+        "after": " when a loud truck passes by.",
+        "zh": "大卡车驶过时小鸟都会飞逃离开。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "All the birds ",
+        "word": "fled",
+        "after": " when the loud truck passed by just now.",
+        "zh": "刚才大卡车驶过时所有的鸟都惊飞了。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "All the birds have ",
+        "word": "fled",
+        "after": " from the noisy square.",
+        "zh": "所有的鸟都已经从喧闹的广场飞走了。",
+        "cue": "已经完成"
+      }
+    },
+    "seek": {
+      "base": {
+        "before": "Tired travelers often ",
+        "word": "seek",
+        "after": " a quiet place to rest.",
+        "zh": "疲惫的旅人常常寻找安静的地方休息。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "The hikers ",
+        "word": "sought",
+        "after": " a quiet place to rest yesterday.",
+        "zh": "昨天徒步者们找了一处安静的地方休息。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "They have ",
+        "word": "sought",
+        "after": " a quiet place to rest all afternoon.",
+        "zh": "他们整个下午都在寻找一处安静的地方休息。",
+        "cue": "已经完成"
+      }
+    },
+    "slide": {
+      "base": {
+        "before": "Kids love to ",
+        "word": "slide",
+        "after": " down the snowy hill in winter.",
+        "zh": "孩子们冬天喜欢从雪坡上滑下来。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "The kids ",
+        "word": "slid",
+        "after": " down the snowy hill yesterday.",
+        "zh": "昨天孩子们从雪坡上滑了下来。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "The kids have ",
+        "word": "slid",
+        "after": " down the snowy hill ten times today.",
+        "zh": "今天孩子们已经从雪坡上滑下来十次了。",
+        "cue": "已经完成"
+      }
+    },
+    "strike": {
+      "base": {
+        "before": "The old town clock will ",
+        "word": "strike",
+        "after": " twelve at noon.",
+        "zh": "老城钟楼一到正午就会敲响十二下。",
+        "cue": "将来/意愿"
+      },
+      "past": {
+        "before": "The old town clock ",
+        "word": "struck",
+        "after": " twelve at midnight last night.",
+        "zh": "昨晚午夜时老城钟楼敲响了十二下。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "Listen, the town clock has already ",
+        "word": "struck",
+        "after": " twelve.",
+        "zh": "听，老城钟楼已经敲响十二下了。",
+        "cue": "已经完成"
+      }
+    },
+    "swing": {
+      "base": {
+        "before": "The children ",
+        "word": "swing",
+        "after": " high in the park every weekend.",
+        "zh": "孩子们每周末都在公园里荡高秋千。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "He ",
+        "word": "swung",
+        "after": " high on the park rope yesterday.",
+        "zh": "昨天他在公园的绳索上荡得很高。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "He has ",
+        "word": "swung",
+        "after": " back and forth for ten minutes.",
+        "zh": "他已经来回荡了十分钟秋千了。",
+        "cue": "已经完成"
+      }
+    },
+    "be": {
+      "base": {
+        "before": "I try to ",
+        "word": "be",
+        "after": " ready before eight every morning.",
+        "zh": "我每天早上都尽量在八点前准备好。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "I ",
+        "word": "was",
+        "after": " ready before eight yesterday morning.",
+        "zh": "我昨天早上在八点前就准备好了。",
+        "cue": "过去发生",
+        "accepted": "was"
+      },
+      "participle": {
+        "before": "I have ",
+        "word": "been",
+        "after": " ready since eight o'clock.",
+        "zh": "从八点起我就已经准备好了。",
+        "cue": "已经完成"
+      }
+    },
+    "begin": {
+      "base": {
+        "before": "Morning classes ",
+        "word": "begin",
+        "after": " at eight o'clock sharp.",
+        "zh": "早上的课八点整开始。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "Our morning class ",
+        "word": "began",
+        "after": " at eight o'clock yesterday.",
+        "zh": "昨天我们早上的课八点准时开始了。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "Hurry up, the morning class has already ",
+        "word": "begun",
+        "after": ".",
+        "zh": "快点，早上的课已经开始了。",
+        "cue": "已经完成"
+      }
+    },
+    "bite": {
+      "base": {
+        "before": "Hungry mosquitoes often ",
+        "word": "bite",
+        "after": " my arms in summer.",
+        "zh": "夏天饥饿的蚊子经常咬我的胳膊。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "A mosquito ",
+        "word": "bit",
+        "after": " my arm last night.",
+        "zh": "昨晚一只蚊子咬了我的胳膊。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "My arm was ",
+        "word": "bitten",
+        "after": " by a mosquito last night.",
+        "zh": "昨晚我的胳膊被蚊子咬了一口。",
+        "cue": "被动语态"
+      }
+    },
+    "blow": {
+      "base": {
+        "before": "Cool winds ",
+        "word": "blow",
+        "after": " across the lake every evening.",
+        "zh": "每天傍晚都有凉风吹过湖面。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "A strong wind ",
+        "word": "blew",
+        "after": " across the lake last night.",
+        "zh": "昨晚一阵大风吹过了湖面。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "That strong wind has ",
+        "word": "blown",
+        "after": " across the lake all night.",
+        "zh": "那阵大风整晚都在湖面上吹着。",
+        "cue": "已经完成"
+      }
+    },
+    "break": {
+      "base": {
+        "before": "Be careful not to ",
+        "word": "break",
+        "after": " this glass cup.",
+        "zh": "小心别把这个玻璃杯打碎了。",
+        "cue": "祈使/建议"
+      },
+      "past": {
+        "before": "I ",
+        "word": "broke",
+        "after": " that glass cup yesterday morning.",
+        "zh": "我昨天早上不小心打碎了那个玻璃杯。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "That glass cup was ",
+        "word": "broken",
+        "after": " by accident.",
+        "zh": "那个玻璃杯不小心被打碎了。",
+        "cue": "被动语态"
+      }
+    },
+    "choose": {
+      "base": {
+        "before": "I usually ",
+        "word": "choose",
+        "after": " a seat near the window.",
+        "zh": "我平时通常选靠窗的座位。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "I ",
+        "word": "chose",
+        "after": " a seat near the window yesterday.",
+        "zh": "我昨天选了一个靠窗的座位。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "I have already ",
+        "word": "chosen",
+        "after": " a seat near the window.",
+        "zh": "我已经选好一个靠窗的座位了。",
+        "cue": "已经完成"
+      }
+    },
+    "do": {
+      "base": {
+        "before": "I ",
+        "word": "do",
+        "after": " my English homework right after dinner.",
+        "zh": "我每天晚饭后马上做英语作业。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "I ",
+        "word": "did",
+        "after": " my English homework right after dinner yesterday.",
+        "zh": "我昨天晚饭后马上做了英语作业。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "I have already ",
+        "word": "done",
+        "after": " my English homework tonight.",
+        "zh": "今晚的英语作业我已经做完了。",
+        "cue": "已经完成"
+      }
+    },
+    "draw": {
+      "base": {
+        "before": "Lily and I ",
+        "word": "draw",
+        "after": " small maps for new classmates.",
+        "zh": "莉莉和我平时给新同学画小地图。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "Lily ",
+        "word": "drew",
+        "after": " a small map for us yesterday.",
+        "zh": "莉莉昨天给我们画了一张小地图。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "Lily has already ",
+        "word": "drawn",
+        "after": " a small map for us.",
+        "zh": "莉莉已经给我们画好了一张小地图。",
+        "cue": "已经完成"
+      }
+    },
+    "drink": {
+      "base": {
+        "before": "I ",
+        "word": "drink",
+        "after": " a cup of warm milk every night.",
+        "zh": "我每天晚上喝一杯热牛奶。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "I ",
+        "word": "drank",
+        "after": " a cup of warm milk last night.",
+        "zh": "我昨晚喝了一杯热牛奶。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "I have already ",
+        "word": "drunk",
+        "after": " my cup of warm milk.",
+        "zh": "我已经喝完那杯热牛奶了。",
+        "cue": "已经完成"
+      }
+    },
+    "drive": {
+      "base": {
+        "before": "My parents ",
+        "word": "drive",
+        "after": " to the coast road every summer.",
+        "zh": "我父母每年夏天都开车去海岸公路。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "Dad ",
+        "word": "drove",
+        "after": " along the coast road last summer.",
+        "zh": "爸爸去年夏天沿着海岸公路开过车。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "Dad has ",
+        "word": "driven",
+        "after": " along the coast road three times.",
+        "zh": "爸爸已经沿着海岸公路开过三次车了。",
+        "cue": "已经完成"
+      }
+    },
+    "eat": {
+      "base": {
+        "before": "We ",
+        "word": "eat",
+        "after": " fresh apples after lunch every day.",
+        "zh": "我们每天午饭后吃新鲜苹果。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "We ",
+        "word": "ate",
+        "after": " fresh apples after lunch yesterday.",
+        "zh": "我们昨天午饭后吃了新鲜苹果。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "We have already ",
+        "word": "eaten",
+        "after": " all the fresh apples.",
+        "zh": "我们已经把新鲜苹果全吃完了。",
+        "cue": "已经完成"
+      }
+    },
+    "fall": {
+      "base": {
+        "before": "Yellow leaves ",
+        "word": "fall",
+        "after": " onto the yard every autumn.",
+        "zh": "每年秋天黄叶都会飘落到院子里。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "Many yellow leaves ",
+        "word": "fell",
+        "after": " onto the yard yesterday.",
+        "zh": "昨天许多黄叶飘落到了院子里。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "Thick yellow leaves have ",
+        "word": "fallen",
+        "after": " onto the yard.",
+        "zh": "院子里已经落了厚厚一层黄叶。",
+        "cue": "已经完成"
+      }
+    },
+    "fly": {
+      "base": {
+        "before": "Wild geese ",
+        "word": "fly",
+        "after": " south every late autumn.",
+        "zh": "每年深秋大雁都会飞往南方。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "The wild geese ",
+        "word": "flew",
+        "after": " south last month.",
+        "zh": "上个月大雁飞往南方了。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "The wild geese have already ",
+        "word": "flown",
+        "after": " south for winter.",
+        "zh": "大雁已经飞去南方过冬了。",
+        "cue": "已经完成"
+      }
+    },
+    "forget": {
+      "base": {
+        "before": "Try not to ",
+        "word": "forget",
+        "after": " your door key again.",
+        "zh": "尽量别再忘记带门钥匙了。",
+        "cue": "祈使/建议"
+      },
+      "past": {
+        "before": "I ",
+        "word": "forgot",
+        "after": " my door key on the table yesterday.",
+        "zh": "我昨天把门钥匙忘在桌上了。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "Oops, I have ",
+        "word": "forgotten",
+        "after": " my door key again.",
+        "zh": "哎呀，我又忘了带门钥匙了。",
+        "cue": "已经完成"
+      }
+    },
+    "forgive": {
+      "base": {
+        "before": "Good friends ",
+        "word": "forgive",
+        "after": " honest mistakes easily.",
+        "zh": "好朋友之间很容易原谅无心之失。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "She ",
+        "word": "forgave",
+        "after": " his honest mistake yesterday.",
+        "zh": "她昨天原谅了他的无心之失。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "She has already ",
+        "word": "forgiven",
+        "after": " his honest mistake.",
+        "zh": "她已经原谅了他的无心之失。",
+        "cue": "已经完成"
+      }
+    },
+    "freeze": {
+      "base": {
+        "before": "Small ponds ",
+        "word": "freeze",
+        "after": " quickly in cold winters.",
+        "zh": "寒冷的冬天里小池塘很快就会结冰。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "The small pond ",
+        "word": "froze",
+        "after": " completely last night.",
+        "zh": "昨晚那个小池塘完全结冰了。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "The small pond has ",
+        "word": "frozen",
+        "after": " solid since midnight.",
+        "zh": "从半夜起这个小池塘就已经冻得结结实实了。",
+        "cue": "已经完成"
+      }
+    },
+    "give": {
+      "base": {
+        "before": "I ",
+        "word": "give",
+        "after": " my friend a handmade card every year.",
+        "zh": "我每年都送朋友一张手工卡片。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "I ",
+        "word": "gave",
+        "after": " my friend a handmade card yesterday.",
+        "zh": "我昨天送了朋友一张手工卡片。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "I have already ",
+        "word": "given",
+        "after": " my friend a handmade card.",
+        "zh": "我已经送给朋友一张手工卡片了。",
+        "cue": "已经完成"
+      }
+    },
+    "go": {
+      "base": {
+        "before": "We ",
+        "word": "go",
+        "after": " to the city library every Saturday.",
+        "zh": "我们每周六都去市图书馆。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "We ",
+        "word": "went",
+        "after": " to the city library last Saturday.",
+        "zh": "我们上周六去了市图书馆。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "They have ",
+        "word": "gone",
+        "after": " to the city library this morning.",
+        "zh": "他们今天早上已经去市图书馆了。",
+        "cue": "已经完成"
+      }
+    },
+    "grow": {
+      "base": {
+        "before": "We ",
+        "word": "grow",
+        "after": " fresh tomatoes on our balcony every summer.",
+        "zh": "我们每年夏天都在阳台上种新鲜西红柿。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "We ",
+        "word": "grew",
+        "after": " fresh tomatoes on our balcony last summer.",
+        "zh": "去年夏天我们在阳台上种了新鲜西红柿。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "We have ",
+        "word": "grown",
+        "after": " fresh tomatoes on our balcony for three years.",
+        "zh": "我们在阳台上种新鲜西红柿已经三年了。",
+        "cue": "已经完成"
+      }
+    },
+    "hide": {
+      "base": {
+        "before": "I ",
+        "word": "hide",
+        "after": " the spare key inside this flowerpot.",
+        "zh": "我平时把备用钥匙藏在这个花盆里。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "I ",
+        "word": "hid",
+        "after": " the spare key inside this flowerpot yesterday.",
+        "zh": "我昨天把备用钥匙藏在了这个花盆里。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "The spare key is ",
+        "word": "hidden",
+        "after": " inside this flowerpot.",
+        "zh": "备用钥匙现在就藏在这个花盆里。",
+        "cue": "被动语态"
+      }
+    },
+    "know": {
+      "base": {
+        "before": "We ",
+        "word": "know",
+        "after": " each other very well at school.",
+        "zh": "我们在学校里彼此非常熟悉。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "I ",
+        "word": "knew",
+        "after": " him right away at the school gate yesterday.",
+        "zh": "昨天在学校门口我一眼就认出了他。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "We have ",
+        "word": "known",
+        "after": " each other for six years.",
+        "zh": "我们已经认识彼此六年了。",
+        "cue": "已经完成"
+      }
+    },
+    "lie": {
+      "base": {
+        "before": "Our tired dog likes to ",
+        "word": "lie",
+        "after": " beside the warm stove.",
+        "zh": "我们累坏的小狗平时喜欢躺在暖炉旁。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "Our tired dog ",
+        "word": "lay",
+        "after": " beside the warm stove last night.",
+        "zh": "昨晚我们累坏的小狗躺在暖炉旁。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "Our dog has ",
+        "word": "lain",
+        "after": " beside the warm stove all afternoon.",
+        "zh": "我们的小狗整个下午都躺在暖炉旁。",
+        "cue": "已经完成"
+      }
+    },
+    "mistake": {
+      "base": {
+        "before": "People often ",
+        "word": "mistake",
+        "after": " the twin brothers for each other.",
+        "zh": "人们平时经常把这对双胞胎兄弟认错。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "I ",
+        "word": "mistook",
+        "after": " him for his twin brother yesterday.",
+        "zh": "我昨天把他错认成他的双胞胎弟弟了。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "He is often ",
+        "word": "mistaken",
+        "after": " for his twin brother.",
+        "zh": "他经常被错认成他的双胞胎弟弟。",
+        "cue": "被动语态"
+      }
+    },
+    "ride": {
+      "base": {
+        "before": "I ",
+        "word": "ride",
+        "after": " my blue bike to school every morning.",
+        "zh": "我每天早上骑蓝色自行车去上学。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "I ",
+        "word": "rode",
+        "after": " my blue bike to school yesterday morning.",
+        "zh": "我昨天早上骑蓝色自行车去了学校。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "I have ",
+        "word": "ridden",
+        "after": " this blue bike to school for two years.",
+        "zh": "我骑这辆蓝色自行车上学已经两年了。",
+        "cue": "已经完成"
+      }
+    },
+    "ring": {
+      "base": {
+        "before": "The school bells ",
+        "word": "ring",
+        "after": " at eight o'clock every morning.",
+        "zh": "每天早上八点学校铃声都会响起。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "The school bell ",
+        "word": "rang",
+        "after": " at eight o'clock sharp yesterday.",
+        "zh": "昨天学校铃声在八点整响了起来。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "Hurry in, the school bell has already ",
+        "word": "rung",
+        "after": ".",
+        "zh": "快进教室吧，上课铃已经响过了。",
+        "cue": "已经完成"
+      }
+    },
+    "rise": {
+      "base": {
+        "before": "I watch the sun ",
+        "word": "rise",
+        "after": " above the sea every morning.",
+        "zh": "我每天早上看太阳从海平面升起。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "The bright sun ",
+        "word": "rose",
+        "after": " above the sea at six yesterday.",
+        "zh": "昨天六点旭日升起在海平面上。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "Look outside, the sun has already ",
+        "word": "risen",
+        "after": " above the sea.",
+        "zh": "看窗外，太阳已经升出大海了。",
+        "cue": "已经完成"
+      }
+    },
+    "see": {
+      "base": {
+        "before": "We often ",
+        "word": "see",
+        "after": " bright rainbows after summer rain.",
+        "zh": "夏日雨后我们常常看到明亮的彩虹。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "We ",
+        "word": "saw",
+        "after": " a bright rainbow after the rain yesterday.",
+        "zh": "昨天雨后我们看到了一道明亮的彩虹。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "We have ",
+        "word": "seen",
+        "after": " two bright rainbows this month.",
+        "zh": "这个月我们已经看到两道明亮的彩虹了。",
+        "cue": "已经完成"
+      }
+    },
+    "shake": {
+      "base": {
+        "before": "The players ",
+        "word": "shake",
+        "after": " hands politely before every game.",
+        "zh": "每场比赛前队员们都会礼貌握手。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "The players ",
+        "word": "shook",
+        "after": " hands politely before yesterday's game.",
+        "zh": "昨天赛前队员们礼貌地握了手。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "The players have already ",
+        "word": "shaken",
+        "after": " hands before the match.",
+        "zh": "赛前队员们都已经握过手了。",
+        "cue": "已经完成"
+      }
+    },
+    "show": {
+      "base": {
+        "before": "I ",
+        "word": "show",
+        "after": " my student card at the library gate.",
+        "zh": "我在图书馆门口出示学生卡。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "I ",
+        "word": "showed",
+        "after": " my student card at the gate yesterday.",
+        "zh": "我昨天在门口出示了学生卡。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "I have already ",
+        "word": "shown",
+        "after": " my student card at the gate.",
+        "zh": "我已经在门口出示过学生卡了。",
+        "cue": "已经完成"
+      }
+    },
+    "sing": {
+      "base": {
+        "before": "They ",
+        "word": "sing",
+        "after": " folk songs around the campfire.",
+        "zh": "他们平时围着篝火唱民谣。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "They ",
+        "word": "sang",
+        "after": " folk songs around the campfire last night.",
+        "zh": "昨晚他们围着篝火唱了民谣。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "They have ",
+        "word": "sung",
+        "after": " three folk songs around the campfire tonight.",
+        "zh": "今晚他们围着篝火已经唱了三首民谣了。",
+        "cue": "已经完成"
+      }
+    },
+    "sink": {
+      "base": {
+        "before": "Paper boats often ",
+        "word": "sink",
+        "after": " slowly in deep water.",
+        "zh": "纸船在深水里往往会慢慢沉下去。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "My paper boat ",
+        "word": "sank",
+        "after": " slowly in the pond yesterday.",
+        "zh": "昨天我的小纸船在池塘里慢慢沉下去了。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "Look, my paper boat has ",
+        "word": "sunk",
+        "after": " to the bottom.",
+        "zh": "看，我的小纸船已经沉到水底了。",
+        "cue": "已经完成"
+      }
+    },
+    "speak": {
+      "base": {
+        "before": "We ",
+        "word": "speak",
+        "after": " English together for twenty minutes every day.",
+        "zh": "我们每天一起说二十分钟英语。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "We ",
+        "word": "spoke",
+        "after": " English together after class yesterday.",
+        "zh": "昨天课后我们一起说了英语。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "We have ",
+        "word": "spoken",
+        "after": " English together every day this week.",
+        "zh": "这周我们每天都在一起说英语。",
+        "cue": "已经完成"
+      }
+    },
+    "steal": {
+      "base": {
+        "before": "Lock your bike so nobody can ",
+        "word": "steal",
+        "after": " it from the rack.",
+        "zh": "把车锁好，免得有人从车架上偷走。",
+        "cue": "日常表达"
+      },
+      "past": {
+        "before": "Someone ",
+        "word": "stole",
+        "after": " a bike from that rack last night.",
+        "zh": "昨晚有人从那个车架上偷走了一辆自行车。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "Two bikes have been ",
+        "word": "stolen",
+        "after": " from that rack this month.",
+        "zh": "这个月那个车架上已经有两辆车被偷了。",
+        "cue": "被动语态"
+      }
+    },
+    "swim": {
+      "base": {
+        "before": "I ",
+        "word": "swim",
+        "after": " ten laps at the pool every Wednesday.",
+        "zh": "我每周三在泳池游十个来回。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "I ",
+        "word": "swam",
+        "after": " ten laps at the pool yesterday.",
+        "zh": "我昨天在泳池游了十个来回。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "I have ",
+        "word": "swum",
+        "after": " ten laps at the pool this morning.",
+        "zh": "今天早上我已经在泳池游了十个来回了。",
+        "cue": "已经完成"
+      }
+    },
+    "take": {
+      "base": {
+        "before": "I ",
+        "word": "take",
+        "after": " the subway to work every morning.",
+        "zh": "我每天早上坐地铁去上班。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "I ",
+        "word": "took",
+        "after": " the subway to work yesterday morning.",
+        "zh": "我昨天早上坐地铁去上了班。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "I have ",
+        "word": "taken",
+        "after": " the subway to work all week.",
+        "zh": "这周我一直坐地铁去上班。",
+        "cue": "已经完成"
+      }
+    },
+    "tear": {
+      "base": {
+        "before": "Be careful not to ",
+        "word": "tear",
+        "after": " the corner of this map.",
+        "zh": "小心别把这张地图的边角撕破了。",
+        "cue": "祈使/建议"
+      },
+      "past": {
+        "before": "He ",
+        "word": "tore",
+        "after": " the corner of the map by mistake yesterday.",
+        "zh": "昨天他不小心把地图的边角撕破了。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "The corner of this map is ",
+        "word": "torn",
+        "after": ".",
+        "zh": "这张地图的边角已经撕破了。",
+        "cue": "被动语态"
+      }
+    },
+    "throw": {
+      "base": {
+        "before": "We ",
+        "word": "throw",
+        "after": " the frisbee across the park every Sunday.",
+        "zh": "我们每周日在公园里扔飞盘。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "Jack ",
+        "word": "threw",
+        "after": " the frisbee across the park yesterday.",
+        "zh": "杰克昨天在公园里把飞盘扔了出去。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "Jack has ",
+        "word": "thrown",
+        "after": " the frisbee into the bushes.",
+        "zh": "杰克已经把飞盘扔进灌木丛里了。",
+        "cue": "已经完成"
+      }
+    },
+    "wake": {
+      "base": {
+        "before": "I usually ",
+        "word": "wake",
+        "after": " up at six thirty every morning.",
+        "zh": "我每天早上通常六点半醒来。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "I ",
+        "word": "woke",
+        "after": " up at six thirty yesterday morning.",
+        "zh": "我昨天早上六点半醒来的。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "I have already ",
+        "word": "woken",
+        "after": " up early today.",
+        "zh": "我今天已经早早醒来了。",
+        "cue": "已经完成"
+      }
+    },
+    "wear": {
+      "base": {
+        "before": "Students ",
+        "word": "wear",
+        "after": " blue school uniforms on Mondays.",
+        "zh": "学生们每周一穿蓝色校服。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "Students ",
+        "word": "wore",
+        "after": " blue school uniforms last Monday.",
+        "zh": "上周一学生们穿了蓝色校服。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "I have ",
+        "word": "worn",
+        "after": " this blue school uniform for two years.",
+        "zh": "这件蓝色校服我已经穿了两年了。",
+        "cue": "已经完成"
+      }
+    },
+    "write": {
+      "base": {
+        "before": "I ",
+        "word": "write",
+        "after": " a short note to her every week.",
+        "zh": "我每周给她写一张小便条。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "I ",
+        "word": "wrote",
+        "after": " a short note to her last week.",
+        "zh": "我上周给她写了一张小便条。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "I have already ",
+        "word": "written",
+        "after": " a short note to her.",
+        "zh": "我已经给她写好一张小便条了。",
+        "cue": "已经完成"
+      }
+    },
+    "arise": {
+      "base": {
+        "before": "New questions often ",
+        "word": "arise",
+        "after": " during group meetings.",
+        "zh": "小组开会时常常会出现新问题。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "A new question ",
+        "word": "arose",
+        "after": " during yesterday's group meeting.",
+        "zh": "昨天的小组会议上出现了一个新问题。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "Several new questions have ",
+        "word": "arisen",
+        "after": " during today's meeting.",
+        "zh": "今天的会议上已经出现了好几个新问题。",
+        "cue": "已经完成"
+      }
+    },
+    "bear": {
+      "base": {
+        "before": "We ",
+        "word": "bear",
+        "after": " the heavy cost together every year.",
+        "zh": "我们每年一起分担这笔沉重的费用。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "We ",
+        "word": "bore",
+        "after": " the heavy cost together last year.",
+        "zh": "我们去年一起承担了这笔沉重的费用。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "We have ",
+        "word": "borne",
+        "after": " the heavy cost together for years.",
+        "zh": "多年来我们一直共同承担着这笔沉重的费用。",
+        "cue": "已经完成",
+        "accepted": "borne"
+      }
+    },
+    "forbid": {
+      "base": {
+        "before": "The museum rules ",
+        "word": "forbid",
+        "after": " loud talking inside.",
+        "zh": "博物馆规定禁止在馆内大声喧哗。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "The guide ",
+        "word": "forbade",
+        "after": " loud talking inside the hall yesterday.",
+        "zh": "昨天讲解员禁止大家在展厅里大声喧哗。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "Loud talking is strictly ",
+        "word": "forbidden",
+        "after": " inside the museum.",
+        "zh": "博物馆内严禁大声喧哗。",
+        "cue": "被动语态"
+      }
+    },
+    "shrink": {
+      "base": {
+        "before": "Wool sweaters often ",
+        "word": "shrink",
+        "after": " in hot water.",
+        "zh": "羊毛衫在热水里经常会缩水。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "My wool sweater ",
+        "word": "shrank",
+        "after": " in hot water yesterday.",
+        "zh": "昨天我的羊毛衫在热水里缩水了。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "Oh no, my wool sweater has ",
+        "word": "shrunk",
+        "after": " in the wash.",
+        "zh": "糟了，我的羊毛衫洗完已经缩水了。",
+        "cue": "已经完成"
+      }
+    },
+    "swear": {
+      "base": {
+        "before": "We ",
+        "word": "swear",
+        "after": " to keep our team promise.",
+        "zh": "我们发誓遵守团队约定。",
+        "cue": "日常表达"
+      },
+      "past": {
+        "before": "He ",
+        "word": "swore",
+        "after": " to keep our team promise yesterday.",
+        "zh": "他昨天发誓遵守我们的团队约定。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "They have ",
+        "word": "sworn",
+        "after": " to keep their team promise.",
+        "zh": "他们已经发誓要遵守团队约定。",
+        "cue": "已经完成"
+      }
+    },
+    "become": {
+      "base": {
+        "before": "New neighbors quickly ",
+        "word": "become",
+        "after": " good friends here.",
+        "zh": "这里的新邻居很快就会成为好朋友。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "They ",
+        "word": "became",
+        "after": " good friends after last summer's camp.",
+        "zh": "去年夏令营之后他们成了好朋友。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "They have ",
+        "word": "become",
+        "after": " good friends since last summer.",
+        "zh": "从去年夏天起他们就已经成了好朋友。",
+        "cue": "已经完成"
+      }
+    },
+    "come": {
+      "base": {
+        "before": "They ",
+        "word": "come",
+        "after": " home for dinner every Friday.",
+        "zh": "他们每周五回家吃晚饭。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "They ",
+        "word": "came",
+        "after": " home for dinner last Friday.",
+        "zh": "他们上周五回家吃了晚饭。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "They have already ",
+        "word": "come",
+        "after": " home for dinner.",
+        "zh": "他们已经回家吃晚饭了。",
+        "cue": "已经完成"
+      }
+    },
+    "overcome": {
+      "base": {
+        "before": "We can ",
+        "word": "overcome",
+        "after": " stage fright with practice.",
+        "zh": "多加练习我们就能克服怯场。",
+        "cue": "日常表达"
+      },
+      "past": {
+        "before": "She ",
+        "word": "overcame",
+        "after": " her stage fright last month.",
+        "zh": "她上个月克服了自己的怯场心理。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "She has finally ",
+        "word": "overcome",
+        "after": " her stage fright.",
+        "zh": "她终于克服了自己的怯场心理。",
+        "cue": "已经完成"
+      }
+    },
+    "run": {
+      "base": {
+        "before": "I ",
+        "word": "run",
+        "after": " in the park every morning.",
+        "zh": "我每天早上在公园跑步。",
+        "cue": "现在/习惯"
+      },
+      "past": {
+        "before": "I ",
+        "word": "ran",
+        "after": " in the park yesterday morning.",
+        "zh": "我昨天早上在公园跑了步。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "I have ",
+        "word": "run",
+        "after": " in the park every morning this week.",
+        "zh": "我这周每天早上都在公园跑步。",
+        "cue": "已经完成"
+      }
+    },
+    "beat": {
+      "base": {
+        "before": "Our players practice hard to ",
+        "word": "beat",
+        "after": " the defending champion.",
+        "zh": "我们的队员刻苦训练以击败卫冕冠军。",
+        "cue": "日常表达"
+      },
+      "past": {
+        "before": "Our team ",
+        "word": "beat",
+        "after": " the defending champion yesterday.",
+        "zh": "我们队昨天击败了卫冕冠军。",
+        "cue": "过去发生"
+      },
+      "participle": {
+        "before": "That defending champion has never been ",
+        "word": "beaten",
+        "after": " at home.",
+        "zh": "那支卫冕冠军在主场还从未被击败过。",
+        "cue": "被动语态"
+      }
+    }
+  }
+}

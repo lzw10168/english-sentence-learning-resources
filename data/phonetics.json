@@ -1,0 +1,1358 @@
+{
+  "symbols": [
+    {
+      "id": "i-long",
+      "symbol": "/iː/",
+      "category": "vowel",
+      "group": "前元音",
+      "name": "长元音",
+      "mouthTip": "嘴角向两侧拉平呈微笑状，舌尖抵下齿，舌前部高抬，气息拉长。",
+      "commonMistake": "发得太短、不够紧张，容易与短元音 /ɪ/ 混淆（如 sheep 与 ship）。",
+      "examples": [
+        {
+          "word": "see",
+          "ipa": "/siː/",
+          "zh": "看见"
+        },
+        {
+          "word": "sheep",
+          "ipa": "/ʃiːp/",
+          "zh": "绵羊"
+        },
+        {
+          "word": "please",
+          "ipa": "/pliːz/",
+          "zh": "请"
+        }
+      ]
+    },
+    {
+      "id": "i-short",
+      "symbol": "/ɪ/",
+      "category": "vowel",
+      "group": "前元音",
+      "name": "短元音",
+      "mouthTip": "嘴唇自然放松微张，舌位比 /iː/ 略低且靠后，短促轻快。",
+      "commonMistake": "仅仅把 /iː/ 截短，口腔肌肉没有放松，听起来仍像拉短的“衣”。",
+      "examples": [
+        {
+          "word": "sit",
+          "ipa": "/sɪt/",
+          "zh": "坐"
+        },
+        {
+          "word": "ship",
+          "ipa": "/ʃɪp/",
+          "zh": "船"
+        },
+        {
+          "word": "live",
+          "ipa": "/lɪv/",
+          "zh": "居住"
+        }
+      ]
+    },
+    {
+      "id": "e-short",
+      "symbol": "/e/",
+      "category": "vowel",
+      "group": "前元音",
+      "name": "短元音",
+      "mouthTip": "嘴唇扁平微张，上下齿间约容一指宽，舌尖轻抵下齿，短促清晰。",
+      "commonMistake": "开口过大发成 /æ/（如 bed 读成 bad），或开口过小接近 /ɪ/。",
+      "examples": [
+        {
+          "word": "bed",
+          "ipa": "/bed/",
+          "zh": "床"
+        },
+        {
+          "word": "head",
+          "ipa": "/hed/",
+          "zh": "头"
+        },
+        {
+          "word": "friend",
+          "ipa": "/frend/",
+          "zh": "朋友"
+        }
+      ]
+    },
+    {
+      "id": "ae-short",
+      "symbol": "/æ/",
+      "category": "vowel",
+      "group": "前元音",
+      "name": "梅花音（短元音）",
+      "mouthTip": "下巴明显下沉，嘴角向两边拉开，上下齿间约可容两指，舌前部压低。",
+      "commonMistake": "中国学习者最易开口不够大，把 bad 读成 bed、man 读成 men。",
+      "examples": [
+        {
+          "word": "cat",
+          "ipa": "/kæt/",
+          "zh": "猫"
+        },
+        {
+          "word": "bad",
+          "ipa": "/bæd/",
+          "zh": "坏的"
+        },
+        {
+          "word": "apple",
+          "ipa": "/ˈæpl/",
+          "zh": "苹果"
+        }
+      ]
+    },
+    {
+      "id": "wedge",
+      "symbol": "/ʌ/",
+      "category": "vowel",
+      "group": "中元音",
+      "name": "短元音",
+      "mouthTip": "口型自然微张放松，舌中部稍抬，气流短促有力从喉部发出。",
+      "commonMistake": "口张得太大发成汉语“啊”，或嘴唇收圆发成 /ɒ/。",
+      "examples": [
+        {
+          "word": "cup",
+          "ipa": "/kʌp/",
+          "zh": "杯子"
+        },
+        {
+          "word": "love",
+          "ipa": "/lʌv/",
+          "zh": "爱"
+        },
+        {
+          "word": "money",
+          "ipa": "/ˈmʌni/",
+          "zh": "钱"
+        }
+      ]
+    },
+    {
+      "id": "er-long",
+      "symbol": "/ɜː/",
+      "category": "vowel",
+      "group": "中元音",
+      "name": "长元音",
+      "mouthTip": "嘴唇扁平微张，舌中部抬平；美音中舌尖轻卷带儿化，英音不卷舌。",
+      "commonMistake": "发得太短变成弱读 /ə/，或卷舌过重像汉语生硬的“鹅”。",
+      "examples": [
+        {
+          "word": "bird",
+          "ipa": "/bɜːd/",
+          "zh": "鸟"
+        },
+        {
+          "word": "work",
+          "ipa": "/wɜːk/",
+          "zh": "工作"
+        },
+        {
+          "word": "learn",
+          "ipa": "/lɜːn/",
+          "zh": "学习"
+        }
+      ]
+    },
+    {
+      "id": "schwa",
+      "symbol": "/ə/",
+      "category": "vowel",
+      "group": "中元音",
+      "name": "中央弱元音",
+      "mouthTip": "全口腔最放松的状态，唇舌不刻意用力，轻而短，多出现在非重读音节。",
+      "commonMistake": "把非重读音节读得过重过长，导致整句节奏生硬、缺少轻重交替。",
+      "examples": [
+        {
+          "word": "about",
+          "ipa": "/əˈbaʊt/",
+          "zh": "关于"
+        },
+        {
+          "word": "teacher",
+          "ipa": "/ˈtiːtʃə/",
+          "zh": "老师"
+        },
+        {
+          "word": "banana",
+          "ipa": "/bəˈnɑːnə/",
+          "zh": "香蕉"
+        }
+      ]
+    },
+    {
+      "id": "u-long",
+      "symbol": "/uː/",
+      "category": "vowel",
+      "group": "后元音",
+      "name": "长元音",
+      "mouthTip": "双唇明显收圆并向前突出，舌后部高抬，发音饱满拉长。",
+      "commonMistake": "嘴唇不够圆不够撮起，读得像短促的 /ʊ/。",
+      "examples": [
+        {
+          "word": "food",
+          "ipa": "/fuːd/",
+          "zh": "食物"
+        },
+        {
+          "word": "blue",
+          "ipa": "/bluː/",
+          "zh": "蓝色"
+        },
+        {
+          "word": "school",
+          "ipa": "/skuːl/",
+          "zh": "学校"
+        }
+      ]
+    },
+    {
+      "id": "u-short",
+      "symbol": "/ʊ/",
+      "category": "vowel",
+      "group": "后元音",
+      "name": "短元音",
+      "mouthTip": "双唇微圆但保持放松，不向前撅嘴，舌后部稍抬，短促发声。",
+      "commonMistake": "读得过长过紧，导致 full 与 fool、look 与 Luke 听不出差别。",
+      "examples": [
+        {
+          "word": "book",
+          "ipa": "/bʊk/",
+          "zh": "书"
+        },
+        {
+          "word": "good",
+          "ipa": "/ɡʊd/",
+          "zh": "好的"
+        },
+        {
+          "word": "put",
+          "ipa": "/pʊt/",
+          "zh": "放"
+        }
+      ]
+    },
+    {
+      "id": "o-long",
+      "symbol": "/ɔː/",
+      "category": "vowel",
+      "group": "后元音",
+      "name": "长元音",
+      "mouthTip": "双唇收圆向前微突，口腔后部空间打开，声音深沉拉长。",
+      "commonMistake": "口型太扁或太短，变成汉语“奥”或短音 /ɒ/。",
+      "examples": [
+        {
+          "word": "door",
+          "ipa": "/dɔː/",
+          "zh": "门"
+        },
+        {
+          "word": "water",
+          "ipa": "/ˈwɔːtə/",
+          "zh": "水"
+        },
+        {
+          "word": "thought",
+          "ipa": "/θɔːt/",
+          "zh": "想法"
+        }
+      ]
+    },
+    {
+      "id": "o-short",
+      "symbol": "/ɒ/",
+      "category": "vowel",
+      "group": "后元音",
+      "name": "短元音",
+      "mouthTip": "嘴张大且双唇略微收圆，舌后部放低，短促发声（美音常接近 /ɑː/）。",
+      "commonMistake": "嘴唇收得太小变成汉语“欧”，或拉得太长变成 /ɔː/。",
+      "examples": [
+        {
+          "word": "hot",
+          "ipa": "/hɒt/",
+          "zh": "热的"
+        },
+        {
+          "word": "dog",
+          "ipa": "/dɒɡ/",
+          "zh": "狗"
+        },
+        {
+          "word": "want",
+          "ipa": "/wɒnt/",
+          "zh": "想要"
+        }
+      ]
+    },
+    {
+      "id": "a-long",
+      "symbol": "/ɑː/",
+      "category": "vowel",
+      "group": "后元音",
+      "name": "长元音",
+      "mouthTip": "嘴巴自然张大，舌身平放且微向后缩，像检查喉咙时说的“啊——”。",
+      "commonMistake": "嘴巴没完全张开，声音发扁发短，听起来像 /ʌ/。",
+      "examples": [
+        {
+          "word": "car",
+          "ipa": "/kɑː/",
+          "zh": "汽车"
+        },
+        {
+          "word": "father",
+          "ipa": "/ˈfɑːðə/",
+          "zh": "父亲"
+        },
+        {
+          "word": "park",
+          "ipa": "/pɑːk/",
+          "zh": "公园"
+        }
+      ]
+    },
+    {
+      "id": "ei",
+      "symbol": "/eɪ/",
+      "category": "vowel",
+      "group": "双元音",
+      "name": "合口双元音",
+      "mouthTip": "由 /e/ 自然滑向 /ɪ/，口型由半开收小，前重后轻，滑动完整。",
+      "commonMistake": "没有滑动过程，把 name 读成单元音“内姆”而少了收尾的 /ɪ/。",
+      "examples": [
+        {
+          "word": "day",
+          "ipa": "/deɪ/",
+          "zh": "天"
+        },
+        {
+          "word": "make",
+          "ipa": "/meɪk/",
+          "zh": "制作"
+        },
+        {
+          "word": "name",
+          "ipa": "/neɪm/",
+          "zh": "名字"
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "symbol": "/aɪ/",
+      "category": "vowel",
+      "group": "双元音",
+      "name": "合口双元音",
+      "mouthTip": "起点嘴巴张大发 /a/，顺滑收向 /ɪ/，前长后短、音量饱满。",
+      "commonMistake": "开口不够大，声音单薄扁平，缺少饱满的滑动感。",
+      "examples": [
+        {
+          "word": "time",
+          "ipa": "/taɪm/",
+          "zh": "时间"
+        },
+        {
+          "word": "like",
+          "ipa": "/laɪk/",
+          "zh": "喜欢"
+        },
+        {
+          "word": "write",
+          "ipa": "/raɪt/",
+          "zh": "写"
+        }
+      ]
+    },
+    {
+      "id": "oi",
+      "symbol": "/ɔɪ/",
+      "category": "vowel",
+      "group": "双元音",
+      "name": "合口双元音",
+      "mouthTip": "双唇先收圆发 /ɔ/，再展平滑向 /ɪ/，口型由圆变扁。",
+      "commonMistake": "两个元音之间割裂开来，听起来像两个独立音节。",
+      "examples": [
+        {
+          "word": "boy",
+          "ipa": "/bɔɪ/",
+          "zh": "男孩"
+        },
+        {
+          "word": "voice",
+          "ipa": "/vɔɪs/",
+          "zh": "声音"
+        },
+        {
+          "word": "enjoy",
+          "ipa": "/ɪnˈdʒɔɪ/",
+          "zh": "享受"
+        }
+      ]
+    },
+    {
+      "id": "ou",
+      "symbol": "/əʊ/",
+      "category": "vowel",
+      "group": "双元音",
+      "name": "合口双元音",
+      "mouthTip": "由放松的 /ə/（美音 /oʊ/）滑向收圆的 /ʊ/，收尾嘴唇要拢圆。",
+      "commonMistake": "直接发成汉语单元音“欧”，收尾嘴唇没有向前收圆。",
+      "examples": [
+        {
+          "word": "go",
+          "ipa": "/ɡəʊ/",
+          "zh": "去"
+        },
+        {
+          "word": "home",
+          "ipa": "/həʊm/",
+          "zh": "家"
+        },
+        {
+          "word": "know",
+          "ipa": "/nəʊ/",
+          "zh": "知道"
+        }
+      ]
+    },
+    {
+      "id": "au",
+      "symbol": "/aʊ/",
+      "category": "vowel",
+      "group": "双元音",
+      "name": "合口双元音",
+      "mouthTip": "嘴巴先大开，再迅速收圆滑向 /ʊ/，饱满清晰。",
+      "commonMistake": "起点嘴巴没张开，或结尾嘴唇没收圆导致发成汉语“奥”。",
+      "examples": [
+        {
+          "word": "now",
+          "ipa": "/naʊ/",
+          "zh": "现在"
+        },
+        {
+          "word": "house",
+          "ipa": "/haʊs/",
+          "zh": "房子"
+        },
+        {
+          "word": "sound",
+          "ipa": "/saʊnd/",
+          "zh": "声音"
+        }
+      ]
+    },
+    {
+      "id": "ia",
+      "symbol": "/ɪə/",
+      "category": "vowel",
+      "group": "双元音",
+      "name": "集中双元音",
+      "mouthTip": "从短元音 /ɪ/ 平滑过渡到中央弱元音 /ə/；美音常带卷舌 /ɪr/。",
+      "commonMistake": "把 /ɪ/ 拉长成 /iː/，或两音分节读得生硬。",
+      "examples": [
+        {
+          "word": "ear",
+          "ipa": "/ɪə/",
+          "zh": "耳朵"
+        },
+        {
+          "word": "here",
+          "ipa": "/hɪə/",
+          "zh": "这里"
+        },
+        {
+          "word": "idea",
+          "ipa": "/aɪˈdɪə/",
+          "zh": "想法"
+        }
+      ]
+    },
+    {
+      "id": "ea",
+      "symbol": "/eə/",
+      "category": "vowel",
+      "group": "双元音",
+      "name": "集中双元音",
+      "mouthTip": "由 /e/ 自然滑向 /ə/，嘴型微张放松；美音常发 /er/。",
+      "commonMistake": "口型太小与 /ɪə/ 混淆（如 hair 与 hear 不分）。",
+      "examples": [
+        {
+          "word": "air",
+          "ipa": "/eə/",
+          "zh": "空气"
+        },
+        {
+          "word": "care",
+          "ipa": "/keə/",
+          "zh": "关心"
+        },
+        {
+          "word": "where",
+          "ipa": "/weə/",
+          "zh": "哪里"
+        }
+      ]
+    },
+    {
+      "id": "ua",
+      "symbol": "/ʊə/",
+      "category": "vowel",
+      "group": "双元音",
+      "name": "集中双元音",
+      "mouthTip": "由短元音 /ʊ/ 放松滑向 /ə/；现代英音里很多词也常读作 /ɔː/。",
+      "commonMistake": "起点收唇太紧变成 /uː/，导致发音过于生硬。",
+      "examples": [
+        {
+          "word": "tour",
+          "ipa": "/tʊə/",
+          "zh": "旅行"
+        },
+        {
+          "word": "sure",
+          "ipa": "/ʃʊə/",
+          "zh": "确信的"
+        },
+        {
+          "word": "pure",
+          "ipa": "/pjʊə/",
+          "zh": "纯净的"
+        }
+      ]
+    },
+    {
+      "id": "p",
+      "symbol": "/p/",
+      "category": "consonant",
+      "group": "爆破音",
+      "name": "清辅音",
+      "mouthTip": "双唇紧闭蓄气后突然弹开送气，声带不振动。",
+      "commonMistake": "在词尾拖出多余元音（把 cup 读成“卡普”），应轻收送气。",
+      "examples": [
+        {
+          "word": "pen",
+          "ipa": "/pen/",
+          "zh": "钢笔"
+        },
+        {
+          "word": "open",
+          "ipa": "/ˈəʊpən/",
+          "zh": "打开"
+        },
+        {
+          "word": "stop",
+          "ipa": "/stɒp/",
+          "zh": "停止"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "symbol": "/b/",
+      "category": "consonant",
+      "group": "爆破音",
+      "name": "浊辅音",
+      "mouthTip": "双唇紧闭后张开爆破，声带明显振动，气流比 /p/ 弱。",
+      "commonMistake": "词尾浊音完全吞掉或加上多余的“布”元音。",
+      "examples": [
+        {
+          "word": "book",
+          "ipa": "/bʊk/",
+          "zh": "书"
+        },
+        {
+          "word": "about",
+          "ipa": "/əˈbaʊt/",
+          "zh": "关于"
+        },
+        {
+          "word": "job",
+          "ipa": "/dʒɒb/",
+          "zh": "工作"
+        }
+      ]
+    },
+    {
+      "id": "t",
+      "symbol": "/t/",
+      "category": "consonant",
+      "group": "爆破音",
+      "name": "清辅音",
+      "mouthTip": "舌尖抵住上齿龈阻断气流，迅速弹开送气，声带不振动。",
+      "commonMistake": "词尾加多余元音（cat 读成“凯特”），或完全漏掉词尾 /t/。",
+      "examples": [
+        {
+          "word": "time",
+          "ipa": "/taɪm/",
+          "zh": "时间"
+        },
+        {
+          "word": "water",
+          "ipa": "/ˈwɔːtə/",
+          "zh": "水"
+        },
+        {
+          "word": "cat",
+          "ipa": "/kæt/",
+          "zh": "猫"
+        }
+      ]
+    },
+    {
+      "id": "d",
+      "symbol": "/d/",
+      "category": "consonant",
+      "group": "爆破音",
+      "name": "浊辅音",
+      "mouthTip": "舌位同 /t/，舌尖抵上齿龈释放气流，同时声带振动。",
+      "commonMistake": "把词尾 /d/ 吞掉（如 good 读成 goo），或拖出重重的“德”。",
+      "examples": [
+        {
+          "word": "day",
+          "ipa": "/deɪ/",
+          "zh": "天"
+        },
+        {
+          "word": "study",
+          "ipa": "/ˈstʌdi/",
+          "zh": "学习"
+        },
+        {
+          "word": "good",
+          "ipa": "/ɡʊd/",
+          "zh": "好的"
+        }
+      ]
+    },
+    {
+      "id": "k",
+      "symbol": "/k/",
+      "category": "consonant",
+      "group": "爆破音",
+      "name": "清辅音",
+      "mouthTip": "舌后部抬起抵住软腭阻气，突然放开送气，声带不振动。",
+      "commonMistake": "词尾拖出多余元音（如 back 读成“拜克”）。",
+      "examples": [
+        {
+          "word": "key",
+          "ipa": "/kiː/",
+          "zh": "钥匙"
+        },
+        {
+          "word": "speak",
+          "ipa": "/spiːk/",
+          "zh": "说"
+        },
+        {
+          "word": "back",
+          "ipa": "/bæk/",
+          "zh": "后面"
+        }
+      ]
+    },
+    {
+      "id": "g",
+      "symbol": "/ɡ/",
+      "category": "consonant",
+      "group": "爆破音",
+      "name": "浊辅音",
+      "mouthTip": "舌位同 /k/，舌后部抵软腭弹开，声带振动。",
+      "commonMistake": "词尾读成清音 /k/（如 bag 与 back 不分）或加多余元音。",
+      "examples": [
+        {
+          "word": "go",
+          "ipa": "/ɡəʊ/",
+          "zh": "去"
+        },
+        {
+          "word": "begin",
+          "ipa": "/bɪˈɡɪn/",
+          "zh": "开始"
+        },
+        {
+          "word": "big",
+          "ipa": "/bɪɡ/",
+          "zh": "大的"
+        }
+      ]
+    },
+    {
+      "id": "f",
+      "symbol": "/f/",
+      "category": "consonant",
+      "group": "摩擦音",
+      "name": "清辅音",
+      "mouthTip": "上齿轻触下唇内侧，气流从唇齿缝隙摩擦而出，声带不振动。",
+      "commonMistake": "双唇摩擦代替唇齿摩擦，气流不够清晰。",
+      "examples": [
+        {
+          "word": "fish",
+          "ipa": "/fɪʃ/",
+          "zh": "鱼"
+        },
+        {
+          "word": "coffee",
+          "ipa": "/ˈkɒfi/",
+          "zh": "咖啡"
+        },
+        {
+          "word": "life",
+          "ipa": "/laɪf/",
+          "zh": "生活"
+        }
+      ]
+    },
+    {
+      "id": "v",
+      "symbol": "/v/",
+      "category": "consonant",
+      "group": "摩擦音",
+      "name": "浊辅音",
+      "mouthTip": "上齿轻咬下唇内侧，气流摩擦同时声带明显振动。",
+      "commonMistake": "最典型错音是用 /w/ 代替 /v/（把 very 读成 wery）。",
+      "examples": [
+        {
+          "word": "very",
+          "ipa": "/ˈveri/",
+          "zh": "非常"
+        },
+        {
+          "word": "have",
+          "ipa": "/hæv/",
+          "zh": "拥有"
+        },
+        {
+          "word": "five",
+          "ipa": "/faɪv/",
+          "zh": "五"
+        }
+      ]
+    },
+    {
+      "id": "s",
+      "symbol": "/s/",
+      "category": "consonant",
+      "group": "摩擦音",
+      "name": "清辅音",
+      "mouthTip": "舌尖靠近上齿龈但保持窄缝，气流轻快吹出，声带不振动。",
+      "commonMistake": "用 /s/ 代替咬舌音 /θ/（把 think 读成 sink）。",
+      "examples": [
+        {
+          "word": "sun",
+          "ipa": "/sʌn/",
+          "zh": "太阳"
+        },
+        {
+          "word": "listen",
+          "ipa": "/ˈlɪsn/",
+          "zh": "听"
+        },
+        {
+          "word": "bus",
+          "ipa": "/bʌs/",
+          "zh": "公交车"
+        }
+      ]
+    },
+    {
+      "id": "z",
+      "symbol": "/z/",
+      "category": "consonant",
+      "group": "摩擦音",
+      "name": "浊辅音",
+      "mouthTip": "舌位同 /s/，气流通过窄缝同时声带振动，像蜜蜂嗡嗡声。",
+      "commonMistake": "复数或第三人称单数词尾把 /z/ 全读成清音 /s/。",
+      "examples": [
+        {
+          "word": "zoo",
+          "ipa": "/zuː/",
+          "zh": "动物园"
+        },
+        {
+          "word": "music",
+          "ipa": "/ˈmjuːzɪk/",
+          "zh": "音乐"
+        },
+        {
+          "word": "days",
+          "ipa": "/deɪz/",
+          "zh": "天数"
+        }
+      ]
+    },
+    {
+      "id": "theta",
+      "symbol": "/θ/",
+      "category": "consonant",
+      "group": "摩擦音",
+      "name": "咬舌清辅音",
+      "mouthTip": "舌尖轻伸至上下门齿之间，轻吹气流，声带不振动。",
+      "commonMistake": "舌尖没伸出牙齿间，导致 thank 读成 sank、three 读成 sree。",
+      "examples": [
+        {
+          "word": "thank",
+          "ipa": "/θæŋk/",
+          "zh": "感谢"
+        },
+        {
+          "word": "think",
+          "ipa": "/θɪŋk/",
+          "zh": "思考"
+        },
+        {
+          "word": "both",
+          "ipa": "/bəʊθ/",
+          "zh": "两者都"
+        }
+      ]
+    },
+    {
+      "id": "eth",
+      "symbol": "/ð/",
+      "category": "consonant",
+      "group": "摩擦音",
+      "name": "咬舌浊辅音",
+      "mouthTip": "舌尖同样轻夹在上下门齿之间，送气同时声带振动。",
+      "commonMistake": "用 /z/ 或 /d/ 代替（把 this 读成 zis 或 dis）。",
+      "examples": [
+        {
+          "word": "this",
+          "ipa": "/ðɪs/",
+          "zh": "这个"
+        },
+        {
+          "word": "mother",
+          "ipa": "/ˈmʌðə/",
+          "zh": "母亲"
+        },
+        {
+          "word": "with",
+          "ipa": "/wɪð/",
+          "zh": "和……一起"
+        }
+      ]
+    },
+    {
+      "id": "sh",
+      "symbol": "/ʃ/",
+      "category": "consonant",
+      "group": "摩擦音",
+      "name": "清辅音",
+      "mouthTip": "双唇略微向前突出收圆，舌前部靠近硬腭，发出轻柔的“嘘”声。",
+      "commonMistake": "嘴唇没有前突，读得像汉语平舌“西”。",
+      "examples": [
+        {
+          "word": "she",
+          "ipa": "/ʃiː/",
+          "zh": "她"
+        },
+        {
+          "word": "english",
+          "ipa": "/ˈɪŋɡlɪʃ/",
+          "zh": "英语"
+        },
+        {
+          "word": "wash",
+          "ipa": "/wɒʃ/",
+          "zh": "洗"
+        }
+      ]
+    },
+    {
+      "id": "zh",
+      "symbol": "/ʒ/",
+      "category": "consonant",
+      "group": "摩擦音",
+      "name": "浊辅音",
+      "mouthTip": "口型与舌位同 /ʃ/，双唇微突，气流摩擦同时声带振动。",
+      "commonMistake": "发成汉语卷舌“日”，实际舌尖不卷起、双唇微圆。",
+      "examples": [
+        {
+          "word": "usually",
+          "ipa": "/ˈjuːʒuəli/",
+          "zh": "通常"
+        },
+        {
+          "word": "vision",
+          "ipa": "/ˈvɪʒn/",
+          "zh": "视野"
+        },
+        {
+          "word": "pleasure",
+          "ipa": "/ˈpleʒə/",
+          "zh": "愉快"
+        }
+      ]
+    },
+    {
+      "id": "r",
+      "symbol": "/r/",
+      "category": "consonant",
+      "group": "摩擦音",
+      "name": "卷舌浊辅音",
+      "mouthTip": "双唇略微收圆，舌尖向硬腭后方轻卷但绝不碰上颚，声带振动。",
+      "commonMistake": "舌尖卷得太死且碰到上颚，发成汉语硬邦邦的“日”。",
+      "examples": [
+        {
+          "word": "red",
+          "ipa": "/red/",
+          "zh": "红色"
+        },
+        {
+          "word": "right",
+          "ipa": "/raɪt/",
+          "zh": "正确"
+        },
+        {
+          "word": "read",
+          "ipa": "/riːd/",
+          "zh": "阅读"
+        }
+      ]
+    },
+    {
+      "id": "h",
+      "symbol": "/h/",
+      "category": "consonant",
+      "group": "摩擦音",
+      "name": "清辅音",
+      "mouthTip": "口腔自然放松，气流直接从声门轻呼而出，像冬天向手心哈气。",
+      "commonMistake": "舌根抬得太高产生粗糙喉音，像汉语重重的“喝”。",
+      "examples": [
+        {
+          "word": "hello",
+          "ipa": "/həˈləʊ/",
+          "zh": "你好"
+        },
+        {
+          "word": "happy",
+          "ipa": "/ˈhæpi/",
+          "zh": "开心的"
+        },
+        {
+          "word": "behind",
+          "ipa": "/bɪˈhaɪnd/",
+          "zh": "在……后面"
+        }
+      ]
+    },
+    {
+      "id": "ch",
+      "symbol": "/tʃ/",
+      "category": "consonant",
+      "group": "破擦音",
+      "name": "清辅音",
+      "mouthTip": "先用舌尖抵住上齿龈后部阻气，双唇略前突，迅速摩擦释放，不振动声带。",
+      "commonMistake": "嘴唇过于扁平，发成汉语“欺”而不是饱满前突的 /tʃ/。",
+      "examples": [
+        {
+          "word": "chair",
+          "ipa": "/tʃeə/",
+          "zh": "椅子"
+        },
+        {
+          "word": "teacher",
+          "ipa": "/ˈtiːtʃə/",
+          "zh": "老师"
+        },
+        {
+          "word": "watch",
+          "ipa": "/wɒtʃ/",
+          "zh": "观看"
+        }
+      ]
+    },
+    {
+      "id": "j",
+      "symbol": "/dʒ/",
+      "category": "consonant",
+      "group": "破擦音",
+      "name": "浊辅音",
+      "mouthTip": "口型与舌位同 /tʃ/，双唇略突，破擦释放同时声带振动。",
+      "commonMistake": "发成汉语“机”或清音 /tʃ/，缺少声带振动与唇部圆突。",
+      "examples": [
+        {
+          "word": "job",
+          "ipa": "/dʒɒb/",
+          "zh": "工作"
+        },
+        {
+          "word": "orange",
+          "ipa": "/ˈɒrɪndʒ/",
+          "zh": "橙子"
+        },
+        {
+          "word": "bridge",
+          "ipa": "/brɪdʒ/",
+          "zh": "桥"
+        }
+      ]
+    },
+    {
+      "id": "tr",
+      "symbol": "/tr/",
+      "category": "consonant",
+      "group": "破擦音",
+      "name": "清辅音",
+      "mouthTip": "双唇微突，舌尖上翘抵硬腭前部，猛然送气同时卷舌过渡，不振动声带。",
+      "commonMistake": "发成汉语“戳”并带出多余的元音“欧”。",
+      "examples": [
+        {
+          "word": "tree",
+          "ipa": "/triː/",
+          "zh": "树"
+        },
+        {
+          "word": "train",
+          "ipa": "/treɪn/",
+          "zh": "火车"
+        },
+        {
+          "word": "try",
+          "ipa": "/traɪ/",
+          "zh": "尝试"
+        }
+      ]
+    },
+    {
+      "id": "dr",
+      "symbol": "/dr/",
+      "category": "consonant",
+      "group": "破擦音",
+      "name": "浊辅音",
+      "mouthTip": "口型舌位同 /tr/，双唇微突，释放瞬间声带振动。",
+      "commonMistake": "发成汉语“桌”，音节拖沓不够利落。",
+      "examples": [
+        {
+          "word": "dream",
+          "ipa": "/driːm/",
+          "zh": "梦想"
+        },
+        {
+          "word": "drive",
+          "ipa": "/draɪv/",
+          "zh": "驾驶"
+        },
+        {
+          "word": "drink",
+          "ipa": "/drɪŋk/",
+          "zh": "喝"
+        }
+      ]
+    },
+    {
+      "id": "ts",
+      "symbol": "/ts/",
+      "category": "consonant",
+      "group": "破擦音",
+      "name": "清辅音",
+      "mouthTip": "舌尖抵上齿龈后瞬间松开摩擦出 /s/，清脆短促，多见于名词复数。",
+      "commonMistake": "后面带出多余元音（cats 读成“凯次”）。",
+      "examples": [
+        {
+          "word": "cats",
+          "ipa": "/kæts/",
+          "zh": "猫（复数）"
+        },
+        {
+          "word": "gets",
+          "ipa": "/ɡets/",
+          "zh": "得到（三单）"
+        },
+        {
+          "word": "students",
+          "ipa": "/ˈstjuːdnts/",
+          "zh": "学生们"
+        }
+      ]
+    },
+    {
+      "id": "dz",
+      "symbol": "/dz/",
+      "category": "consonant",
+      "group": "破擦音",
+      "name": "浊辅音",
+      "mouthTip": "舌位同 /ts/，舌尖松开摩擦出 /z/，声带振动。",
+      "commonMistake": "读成清音 /ts/ 或加出汉语“兹”的多余元音。",
+      "examples": [
+        {
+          "word": "beds",
+          "ipa": "/bedz/",
+          "zh": "床（复数）"
+        },
+        {
+          "word": "friends",
+          "ipa": "/frendz/",
+          "zh": "朋友们"
+        },
+        {
+          "word": "reads",
+          "ipa": "/riːdz/",
+          "zh": "阅读（三单）"
+        }
+      ]
+    },
+    {
+      "id": "m",
+      "symbol": "/m/",
+      "category": "consonant",
+      "group": "鼻音",
+      "name": "双唇鼻音",
+      "mouthTip": "双唇自然闭合，气流全部从鼻腔流出，声带振动。",
+      "commonMistake": "词尾 /m/ 没有闭嘴（如 time、name 读成 /n/）。",
+      "examples": [
+        {
+          "word": "me",
+          "ipa": "/miː/",
+          "zh": "我"
+        },
+        {
+          "word": "summer",
+          "ipa": "/ˈsʌmə/",
+          "zh": "夏天"
+        },
+        {
+          "word": "time",
+          "ipa": "/taɪm/",
+          "zh": "时间"
+        }
+      ]
+    },
+    {
+      "id": "n",
+      "symbol": "/n/",
+      "category": "consonant",
+      "group": "鼻音",
+      "name": "齿龈鼻音",
+      "mouthTip": "双唇微开，舌尖稳抵上齿龈，气流从鼻腔流出，声带振动。",
+      "commonMistake": "词尾与 /m/ 或 /ŋ/ 混淆（如 thin 与 thing 不分）。",
+      "examples": [
+        {
+          "word": "no",
+          "ipa": "/nəʊ/",
+          "zh": "不"
+        },
+        {
+          "word": "sunny",
+          "ipa": "/ˈsʌni/",
+          "zh": "晴朗的"
+        },
+        {
+          "word": "ten",
+          "ipa": "/ten/",
+          "zh": "十"
+        }
+      ]
+    },
+    {
+      "id": "ng",
+      "symbol": "/ŋ/",
+      "category": "consonant",
+      "group": "鼻音",
+      "name": "后鼻音",
+      "mouthTip": "嘴巴微张，舌尖放平不顶上齿龈，舌后部抬起贴软腭，气流经鼻腔出。",
+      "commonMistake": "前后鼻音不分（sing 读成 sin），或词尾多加一个生硬的 /ɡ/。",
+      "examples": [
+        {
+          "word": "sing",
+          "ipa": "/sɪŋ/",
+          "zh": "唱歌"
+        },
+        {
+          "word": "long",
+          "ipa": "/lɒŋ/",
+          "zh": "长的"
+        },
+        {
+          "word": "morning",
+          "ipa": "/ˈmɔːnɪŋ/",
+          "zh": "早晨"
+        }
+      ]
+    },
+    {
+      "id": "l",
+      "symbol": "/l/",
+      "category": "consonant",
+      "group": "舌边音",
+      "name": "清晰 / 模糊舌边音",
+      "mouthTip": "元音前发清晰 /l/（舌尖抵上齿龈，气流从舌两侧出）；词尾发模糊 /l/（舌尖仍轻顶上齿龈、舌后部微抬）。",
+      "commonMistake": "词尾 /l/ 偷懒读成汉语“欧”（如 school 读成“斯古欧”），或与 /n/、/r/ 混淆。",
+      "examples": [
+        {
+          "word": "light",
+          "ipa": "/laɪt/",
+          "zh": "光"
+        },
+        {
+          "word": "hello",
+          "ipa": "/həˈləʊ/",
+          "zh": "你好"
+        },
+        {
+          "word": "full",
+          "ipa": "/fʊl/",
+          "zh": "满的"
+        }
+      ]
+    },
+    {
+      "id": "w",
+      "symbol": "/w/",
+      "category": "consonant",
+      "group": "半元音",
+      "name": "双唇半元音",
+      "mouthTip": "双唇迅速收圆向前突如发 /uː/，随即滑向后面的元音，短促有力。",
+      "commonMistake": "双唇没收圆导致发成 /v/，或与后面的元音脱节。",
+      "examples": [
+        {
+          "word": "we",
+          "ipa": "/wiː/",
+          "zh": "我们"
+        },
+        {
+          "word": "water",
+          "ipa": "/ˈwɔːtə/",
+          "zh": "水"
+        },
+        {
+          "word": "window",
+          "ipa": "/ˈwɪndəʊ/",
+          "zh": "窗户"
+        }
+      ]
+    },
+    {
+      "id": "j-glide",
+      "symbol": "/j/",
+      "category": "consonant",
+      "group": "半元音",
+      "name": "硬腭半元音",
+      "mouthTip": "嘴唇展平，舌前部向硬腭抬起如发 /iː/，迅速滑向后面的元音。",
+      "commonMistake": "写成字母 j 就错读成 /dʒ/，注意音标 /j/ 对应字母 y 的读音。",
+      "examples": [
+        {
+          "word": "yes",
+          "ipa": "/jes/",
+          "zh": "是的"
+        },
+        {
+          "word": "year",
+          "ipa": "/jɪə/",
+          "zh": "年"
+        },
+        {
+          "word": "you",
+          "ipa": "/juː/",
+          "zh": "你"
+        }
+      ]
+    }
+  ],
+  "minimalPairs": [
+    {
+      "id": "i-long-vs-short",
+      "pairLabel": "/iː/ vs /ɪ/",
+      "leftSymbol": "/iː/",
+      "rightSymbol": "/ɪ/",
+      "leftWord": "sheep",
+      "leftIpa": "/ʃiːp/",
+      "leftZh": "绵羊",
+      "rightWord": "ship",
+      "rightIpa": "/ʃɪp/",
+      "rightZh": "轮船",
+      "tip": "不只是长短差别：/iː/ 嘴角拉平肌肉紧，/ɪ/ 嘴唇放松舌位低。"
+    },
+    {
+      "id": "e-vs-ae",
+      "pairLabel": "/e/ vs /æ/",
+      "leftSymbol": "/e/",
+      "rightSymbol": "/æ/",
+      "leftWord": "bed",
+      "leftIpa": "/bed/",
+      "leftZh": "床",
+      "rightWord": "bad",
+      "rightIpa": "/bæd/",
+      "rightZh": "坏的",
+      "tip": "/e/ 约容一指宽；/æ/ 下巴明显下沉，上下齿约容两指宽。"
+    },
+    {
+      "id": "u-long-vs-short",
+      "pairLabel": "/uː/ vs /ʊ/",
+      "leftSymbol": "/uː/",
+      "rightSymbol": "/ʊ/",
+      "leftWord": "fool",
+      "leftIpa": "/fuːl/",
+      "leftZh": "傻瓜",
+      "rightWord": "full",
+      "rightIpa": "/fʊl/",
+      "rightZh": "满的",
+      "tip": "/uː/ 双唇撮圆前突并拉长；/ʊ/ 嘴唇自然放松短促。"
+    },
+    {
+      "id": "theta-vs-s",
+      "pairLabel": "/θ/ vs /s/",
+      "leftSymbol": "/θ/",
+      "rightSymbol": "/s/",
+      "leftWord": "think",
+      "leftIpa": "/θɪŋk/",
+      "leftZh": "思考",
+      "rightWord": "sink",
+      "rightIpa": "/sɪŋk/",
+      "rightZh": "下沉",
+      "tip": "发 /θ/ 时对着镜子确认舌尖露出上下齿之间，不要缩回齿后。"
+    },
+    {
+      "id": "v-vs-w",
+      "pairLabel": "/v/ vs /w/",
+      "leftSymbol": "/v/",
+      "rightSymbol": "/w/",
+      "leftWord": "vest",
+      "leftIpa": "/vest/",
+      "leftZh": "背心",
+      "rightWord": "west",
+      "rightIpa": "/west/",
+      "rightZh": "西方",
+      "tip": "/v/ 上齿轻咬下唇振动声带；/w/ 双唇收圆不碰牙齿。"
+    },
+    {
+      "id": "l-vs-r",
+      "pairLabel": "/l/ vs /r/",
+      "leftSymbol": "/l/",
+      "rightSymbol": "/r/",
+      "leftWord": "light",
+      "leftIpa": "/laɪt/",
+      "leftZh": "光线",
+      "rightWord": "right",
+      "rightIpa": "/raɪt/",
+      "rightZh": "右边/正确",
+      "tip": "/l/ 舌尖抵住上齿龈；/r/ 舌尖轻卷悬空，绝不触碰上颚。"
+    },
+    {
+      "id": "n-vs-ng",
+      "pairLabel": "/n/ vs /ŋ/",
+      "leftSymbol": "/n/",
+      "rightSymbol": "/ŋ/",
+      "leftWord": "thin",
+      "leftIpa": "/θɪn/",
+      "leftZh": "瘦的",
+      "rightWord": "thing",
+      "rightIpa": "/θɪŋ/",
+      "rightZh": "事情",
+      "tip": "/n/ 舌尖顶住上齿龈；/ŋ/ 舌尖放平、舌后部抬贴软腭。"
+    },
+    {
+      "id": "o-long-vs-short",
+      "pairLabel": "/ɔː/ vs /ɒ/",
+      "leftSymbol": "/ɔː/",
+      "rightSymbol": "/ɒ/",
+      "leftWord": "short",
+      "leftIpa": "/ʃɔːt/",
+      "leftZh": "短的",
+      "rightWord": "shot",
+      "rightIpa": "/ʃɒt/",
+      "rightZh": "射击",
+      "tip": "/ɔː/ 双唇更圆更突且拉长；/ɒ/ 开口更大且短促收尾。"
+    }
+  ]
+}

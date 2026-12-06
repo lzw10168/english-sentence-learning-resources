@@ -1,0 +1,1613 @@
+{
+  "categories": [
+    {
+      "id": "linking",
+      "label": "辅元连读",
+      "en": "Consonant–Vowel Linking",
+      "symbol": "C‿V",
+      "summary": "前词结尾辅音直接滑入后词开头的元音，中间不断气。",
+      "tip": "不要把前一个词读完再停顿；把尾辅音借给下一个词作“声母”。"
+    },
+    {
+      "id": "elision",
+      "label": "失去爆破",
+      "en": "Stop Elision / Unreleased",
+      "symbol": "(t / d / p / k)",
+      "summary": "两个爆破音或辅音丛相连时，前一个爆破音只摆口型不送气。",
+      "tip": "听不到完整的 t/d 不是对方漏读，而是舌尖停顿半拍直接切下一个辅音。"
+    },
+    {
+      "id": "weak-forms",
+      "label": "虚词弱读",
+      "en": "Weak Forms",
+      "symbol": "/ə/",
+      "summary": "to / for / of / can / and / at 等功能词在句中缩成轻短央元音。",
+      "tip": "实词重读拉长，介词和助动词轻滑而过，靠重音节奏定位语义重心。"
+    },
+    {
+      "id": "assimilation",
+      "label": "音变同化",
+      "en": "Yod Coalescence",
+      "symbol": "t/d + y → tʃ/dʒ",
+      "summary": "t/d/s 遇到 you/your 的 /j/ 音时顺势融合成 /tʃ/、/dʒ/、/ʃ/。",
+      "tip": "听到“didja / gotcha / doncha”其实是 did you / got you / don't you。"
+    },
+    {
+      "id": "r-linking",
+      "label": "r 音连读",
+      "en": "Linking R",
+      "symbol": "r‿V",
+      "summary": "词尾的 r 或 re 在元音开头词前必须发出来并平滑搭桥。",
+      "tip": "单独读 for / far / more 时 r 较轻，一旦后面紧跟元音立刻变清晰滑音。"
+    },
+    {
+      "id": "h-dropping",
+      "label": "h 击穿弱读",
+      "en": "H-Dropping",
+      "symbol": "(h)",
+      "summary": "句中非重读代词 he / him / her / his / have 的词首 h 常脱落并与前词连读。",
+      "tip": "tell him 听起来像 tell-im，ask her 听起来像 ask-er，靠人称逻辑结合语义判断。"
+    }
+  ],
+  "items": [
+    {
+      "id": "cs-link-an-apple",
+      "category": "linking",
+      "phrase": "an apple a day",
+      "segments": [
+        {
+          "text": "an"
+        },
+        {
+          "text": "‿",
+          "kind": "link"
+        },
+        {
+          "text": "apple"
+        },
+        {
+          "text": "‿",
+          "kind": "link"
+        },
+        {
+          "text": "a",
+          "kind": "weak"
+        },
+        {
+          "text": " day"
+        }
+      ],
+      "slowGuide": "/æn ˈæpəl ə deɪ/",
+      "fastGuide": "/əˈnæpə lə deɪ/",
+      "ruleNote": "n 直接借给 apple 做声母，l 顺势连入弱读的 a。",
+      "sentenceEn": "Eating an apple a day keeps my afternoon fresh.",
+      "sentenceZh": "每天吃一个苹果让我下午保持清爽。"
+    },
+    {
+      "id": "cs-link-check-it-out",
+      "category": "linking",
+      "phrase": "check it out",
+      "segments": [
+        {
+          "text": "check"
+        },
+        {
+          "text": "‿",
+          "kind": "link"
+        },
+        {
+          "text": "it"
+        },
+        {
+          "text": "‿",
+          "kind": "link"
+        },
+        {
+          "text": "out"
+        }
+      ],
+      "slowGuide": "/tʃek ɪt aʊt/",
+      "fastGuide": "/tʃe kɪ daʊt/",
+      "ruleNote": "k 连 it 成 kit；美音中挟在元音间的 t 轻闪浊化成类似 d 的音。",
+      "sentenceEn": "Please check it out before you submit the form.",
+      "sentenceZh": "提交表格前请先核对一下。"
+    },
+    {
+      "id": "cs-link-turn-it-on",
+      "category": "linking",
+      "phrase": "turn it on",
+      "segments": [
+        {
+          "text": "turn"
+        },
+        {
+          "text": "‿",
+          "kind": "link"
+        },
+        {
+          "text": "it"
+        },
+        {
+          "text": "‿",
+          "kind": "link"
+        },
+        {
+          "text": "on"
+        }
+      ],
+      "slowGuide": "/tɜːrn ɪt ɒn/",
+      "fastGuide": "/tɜːr nɪ dɑːn/",
+      "ruleNote": "n 与 it 连读，t 在 it 与 on 之间闪音连读成连续三音节。",
+      "sentenceEn": "Could you turn it on when the room gets dark?",
+      "sentenceZh": "房间暗下来时你能把它打开吗？"
+    },
+    {
+      "id": "cs-link-pick-up",
+      "category": "linking",
+      "phrase": "pick up a parcel",
+      "segments": [
+        {
+          "text": "pick"
+        },
+        {
+          "text": "‿",
+          "kind": "link"
+        },
+        {
+          "text": "up"
+        },
+        {
+          "text": "‿",
+          "kind": "link"
+        },
+        {
+          "text": "a",
+          "kind": "weak"
+        },
+        {
+          "text": " parcel"
+        }
+      ],
+      "slowGuide": "/pɪk ʌp ə ˈpɑːrsəl/",
+      "fastGuide": "/pɪ kʌ pə ˈpɑːrsəl/",
+      "ruleNote": "前词尾 /k/ 接 /ʌ/，/p/ 接弱读 /ə/，听起来像 pi-cu-pa。",
+      "sentenceEn": "I need to pick up a parcel on my way home.",
+      "sentenceZh": "我在回家的路上得取个快递。"
+    },
+    {
+      "id": "cs-link-not-at-all",
+      "category": "linking",
+      "phrase": "not at all",
+      "segments": [
+        {
+          "text": "not"
+        },
+        {
+          "text": "‿",
+          "kind": "link"
+        },
+        {
+          "text": "at",
+          "kind": "weak"
+        },
+        {
+          "text": "‿",
+          "kind": "link"
+        },
+        {
+          "text": "all"
+        }
+      ],
+      "slowGuide": "/nɒt æt ɔːl/",
+      "fastGuide": "/nɑː də dɔːl/",
+      "ruleNote": "词组内部两处夹心 t 轻闪滑过，听起来像“no-da-doll”。",
+      "sentenceEn": "It does not bother me at all.",
+      "sentenceZh": "这完全没有打扰到我。"
+    },
+    {
+      "id": "cs-elide-good-morning",
+      "category": "elision",
+      "phrase": "good morning",
+      "segments": [
+        {
+          "text": "goo"
+        },
+        {
+          "text": "(d)",
+          "kind": "elide"
+        },
+        {
+          "text": " morning"
+        }
+      ],
+      "slowGuide": "/ɡʊd ˈmɔːrnɪŋ/",
+      "fastGuide": "/ɡʊ ˈmɔːrnɪŋ/",
+      "ruleNote": "d 遇双唇鼻音 m 时舌尖只作阻挡动作不送气，直接出 m。",
+      "sentenceEn": "She said good morning to every neighbor downstairs.",
+      "sentenceZh": "她向楼下每位邻居都说了早安。"
+    },
+    {
+      "id": "cs-elide-next-week",
+      "category": "elision",
+      "phrase": "next week",
+      "segments": [
+        {
+          "text": "nex"
+        },
+        {
+          "text": "(t)",
+          "kind": "elide"
+        },
+        {
+          "text": " week"
+        }
+      ],
+      "slowGuide": "/nekst wiːk/",
+      "fastGuide": "/neks wiːk/",
+      "ruleNote": "词尾 /st/ 夹在辅音 w 前，中间的 t 通常省略不发音以省力。",
+      "sentenceEn": "Our project demo starts next week on Tuesday.",
+      "sentenceZh": "我们的项目演示下周二开始。"
+    },
+    {
+      "id": "cs-elide-sit-down",
+      "category": "elision",
+      "phrase": "sit down",
+      "segments": [
+        {
+          "text": "si"
+        },
+        {
+          "text": "(t)",
+          "kind": "elide"
+        },
+        {
+          "text": " down"
+        }
+      ],
+      "slowGuide": "/sɪt daʊn/",
+      "fastGuide": "/sɪ daʊn/",
+      "ruleNote": "相同部位的清浊爆破音 /t/ + /d/ 相遇，合并保留后面的 /d/ 爆破。",
+      "sentenceEn": "Please sit down and take a deep breath.",
+      "sentenceZh": "请坐下来做一次深呼吸。"
+    },
+    {
+      "id": "cs-elide-last-night",
+      "category": "elision",
+      "phrase": "last night",
+      "segments": [
+        {
+          "text": "las"
+        },
+        {
+          "text": "(t)",
+          "kind": "elide"
+        },
+        {
+          "text": " night"
+        }
+      ],
+      "slowGuide": "/læst naɪt/",
+      "fastGuide": "/læs naɪt/",
+      "ruleNote": "st 后接鼻音 n，t 被鼻腔除阻吞掉，只剩清晰的 /s/ 到 /n/。",
+      "sentenceEn": "Did it rain heavily last night in town?",
+      "sentenceZh": "昨晚城里雨下得很大吗？"
+    },
+    {
+      "id": "cs-elide-used-to",
+      "category": "elision",
+      "phrase": "used to",
+      "segments": [
+        {
+          "text": "use"
+        },
+        {
+          "text": "(d)",
+          "kind": "elide"
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "to",
+          "kind": "weak"
+        }
+      ],
+      "slowGuide": "/juːzd tuː/",
+      "fastGuide": "/ˈjuːstə/",
+      "ruleNote": "used 的 d 脱落并使前面的 z 清化，与弱读 to 融成 /juːstə/。",
+      "sentenceEn": "I used to skip breakfast on busy mornings.",
+      "sentenceZh": "我以前忙起来常常不吃早饭。"
+    },
+    {
+      "id": "cs-weak-cup-of-tea",
+      "category": "weak-forms",
+      "phrase": "a cup of tea",
+      "segments": [
+        {
+          "text": "a",
+          "kind": "weak"
+        },
+        {
+          "text": " cup "
+        },
+        {
+          "text": "of",
+          "kind": "weak"
+        },
+        {
+          "text": " tea"
+        }
+      ],
+      "slowGuide": "/ə kʌp ɒv tiː/",
+      "fastGuide": "/ə kʌp ə tiː/",
+      "ruleNote": "of 在辅音前常弱读成 /əv/ 甚至极轻的 /ə/，像“cuppa tea”。",
+      "sentenceEn": "Would you like a cup of tea right now?",
+      "sentenceZh": "你现在想来一杯热茶吗？"
+    },
+    {
+      "id": "cs-weak-wait-for-me",
+      "category": "weak-forms",
+      "phrase": "wait for me",
+      "segments": [
+        {
+          "text": "wait "
+        },
+        {
+          "text": "for",
+          "kind": "weak"
+        },
+        {
+          "text": " me"
+        }
+      ],
+      "slowGuide": "/weɪt fɔːr miː/",
+      "fastGuide": "/weɪt fər miː/",
+      "ruleNote": "for 非句尾重读时不再读饱元音 /ɔː/，而是轻滑成 /fər/。",
+      "sentenceEn": "Please wait for me at the subway exit.",
+      "sentenceZh": "请在地铁出口处等我一下。"
+    },
+    {
+      "id": "cs-weak-going-to",
+      "category": "weak-forms",
+      "phrase": "going to call",
+      "segments": [
+        {
+          "text": "going "
+        },
+        {
+          "text": "to",
+          "kind": "weak"
+        },
+        {
+          "text": " call"
+        }
+      ],
+      "slowGuide": "/ˈɡoʊɪŋ tuː kɔːl/",
+      "fastGuide": "/ˈɡoʊɪŋ tə kɔːl · ɡʌnə/",
+      "ruleNote": "to 在辅音前读 /tə/，口语极快时 going to 合缩成 gonna。",
+      "sentenceEn": "I am going to call the clinic after lunch.",
+      "sentenceZh": "午饭后我打算给诊所打个电话。"
+    },
+    {
+      "id": "cs-weak-bread-and-butter",
+      "category": "weak-forms",
+      "phrase": "bread and butter",
+      "segments": [
+        {
+          "text": "bread "
+        },
+        {
+          "text": "and",
+          "kind": "weak"
+        },
+        {
+          "text": " butter"
+        }
+      ],
+      "slowGuide": "/bred ænd ˈbʌtər/",
+      "fastGuide": "/bred n ˈbʌtər/",
+      "ruleNote": "and 几乎不读 /ænd/，常压成极轻的 /ən/ 或只剩一个鼻音 /n/。",
+      "sentenceEn": "Warm bread and butter smelled wonderful this morning.",
+      "sentenceZh": "今天早上热面包配黄油闻起来真香。"
+    },
+    {
+      "id": "cs-weak-can-help",
+      "category": "weak-forms",
+      "phrase": "I can help",
+      "segments": [
+        {
+          "text": "I "
+        },
+        {
+          "text": "can",
+          "kind": "weak"
+        },
+        {
+          "text": " help"
+        }
+      ],
+      "slowGuide": "/aɪ kæn help/",
+      "fastGuide": "/aɪ kən help/",
+      "ruleNote": "肯定句情态动词 can 弱读为短促 /kən/；否定 can't 才把元音拉长重读。",
+      "sentenceEn": "I can help carry those boxes upstairs.",
+      "sentenceZh": "我可以帮忙把那些箱子搬上楼。"
+    },
+    {
+      "id": "cs-assim-did-you",
+      "category": "assimilation",
+      "phrase": "did you see",
+      "segments": [
+        {
+          "text": "did you",
+          "kind": "assimilate"
+        },
+        {
+          "text": " see"
+        }
+      ],
+      "slowGuide": "/dɪd juː siː/",
+      "fastGuide": "/ˈdɪdʒə siː/",
+      "ruleNote": "d 遇 you 词首半元音 /j/，口型顺势合写成浊破擦音 /dʒ/。",
+      "sentenceEn": "Did you see the message I left earlier?",
+      "sentenceZh": "你看到我刚才留的那条消息了吗？"
+    },
+    {
+      "id": "cs-assim-would-you",
+      "category": "assimilation",
+      "phrase": "would you mind",
+      "segments": [
+        {
+          "text": "would you",
+          "kind": "assimilate"
+        },
+        {
+          "text": " mind"
+        }
+      ],
+      "slowGuide": "/wʊd juː maɪnd/",
+      "fastGuide": "/ˈwʊdʒə maɪnd/",
+      "ruleNote": "would 末尾 /d/ + you 开头 /j/ → /wʊdʒə/，高频礼貌问句标志。",
+      "sentenceEn": "Would you mind opening the window slightly?",
+      "sentenceZh": "你介意把窗户稍微开一点吗？"
+    },
+    {
+      "id": "cs-assim-nice-to-meet-you",
+      "category": "assimilation",
+      "phrase": "meet you",
+      "segments": [
+        {
+          "text": "meet you",
+          "kind": "assimilate"
+        }
+      ],
+      "slowGuide": "/miːt juː/",
+      "fastGuide": "/ˈmiːtʃə/",
+      "ruleNote": "清辅音 /t/ 遇 /j/ 合成为清破擦音 /tʃ/（接近汉字“吃”的声母）。",
+      "sentenceEn": "It is really nice to meet you in person.",
+      "sentenceZh": "很高兴能与你线下见面。"
+    },
+    {
+      "id": "cs-assim-got-you",
+      "category": "assimilation",
+      "phrase": "got you",
+      "segments": [
+        {
+          "text": "got you",
+          "kind": "assimilate"
+        }
+      ],
+      "slowGuide": "/ɡɒt juː/",
+      "fastGuide": "/ˈɡɒtʃə/",
+      "ruleNote": "t + y 同化成 /tʃ/，常用来表示“懂了、收到、抓到你了”。",
+      "sentenceEn": "Okay, I got you — let us try plan B.",
+      "sentenceZh": "好，我明白了——我们试试 B 方案。"
+    },
+    {
+      "id": "cs-assim-miss-you",
+      "category": "assimilation",
+      "phrase": "miss you",
+      "segments": [
+        {
+          "text": "miss you",
+          "kind": "assimilate"
+        }
+      ],
+      "slowGuide": "/mɪs juː/",
+      "fastGuide": "/ˈmɪʃuː/",
+      "ruleNote": "/s/ 遇半元音 /j/ 后舌面上抬，受其影响变作 /ʃ/（音似 mishu）。",
+      "sentenceEn": "All of us will miss you during the summer trip.",
+      "sentenceZh": "暑期旅行期间我们大家都会想念你的。"
+    },
+    {
+      "id": "cs-rlink-for-ever",
+      "category": "r-linking",
+      "phrase": "for a minute",
+      "segments": [
+        {
+          "text": "fo"
+        },
+        {
+          "text": "r",
+          "kind": "link"
+        },
+        {
+          "text": "‿",
+          "kind": "link"
+        },
+        {
+          "text": "a",
+          "kind": "weak"
+        },
+        {
+          "text": " minute"
+        }
+      ],
+      "slowGuide": "/fɔːr ə ˈmɪnɪt/",
+      "fastGuide": "/fərə ˈmɪnɪt/",
+      "ruleNote": "for 尾音 r 与后面的弱读 a 直接连读成一个轻滑的 /fərə/。",
+      "sentenceEn": "Step outside for a minute to rest your eyes.",
+      "sentenceZh": "出去休息一分钟让眼睛放松一下。"
+    },
+    {
+      "id": "cs-rlink-far-away",
+      "category": "r-linking",
+      "phrase": "far away",
+      "segments": [
+        {
+          "text": "fa"
+        },
+        {
+          "text": "r",
+          "kind": "link"
+        },
+        {
+          "text": "‿",
+          "kind": "link"
+        },
+        {
+          "text": "away"
+        }
+      ],
+      "slowGuide": "/fɑːr əˈweɪ/",
+      "fastGuide": "/fɑː rəˈweɪ/",
+      "ruleNote": "r 挂到 away 词首，变成连续流畅的 fa-ra-way。",
+      "sentenceEn": "The quiet lake is not very far away.",
+      "sentenceZh": "那个安静的湖离这里不算很远。"
+    },
+    {
+      "id": "cs-rlink-here-it-is",
+      "category": "r-linking",
+      "phrase": "here it is",
+      "segments": [
+        {
+          "text": "he"
+        },
+        {
+          "text": "re",
+          "kind": "link"
+        },
+        {
+          "text": "‿",
+          "kind": "link"
+        },
+        {
+          "text": "it"
+        },
+        {
+          "text": "‿",
+          "kind": "link"
+        },
+        {
+          "text": "is"
+        }
+      ],
+      "slowGuide": "/hɪər ɪt ɪz/",
+      "fastGuide": "/hɪə rɪ dɪz/",
+      "ruleNote": "e 不发音，实际结尾音是 /r/，所以平滑连上后面的 it is。",
+      "sentenceEn": "Ah, here it is on the top bookshelf.",
+      "sentenceZh": "啊，它就在最上面的书架上。"
+    },
+    {
+      "id": "cs-rlink-more-and-more",
+      "category": "r-linking",
+      "phrase": "more and more",
+      "segments": [
+        {
+          "text": "mo"
+        },
+        {
+          "text": "re",
+          "kind": "link"
+        },
+        {
+          "text": "‿",
+          "kind": "link"
+        },
+        {
+          "text": "and",
+          "kind": "weak"
+        },
+        {
+          "text": " more"
+        }
+      ],
+      "slowGuide": "/mɔːr ænd mɔːr/",
+      "fastGuide": "/mɔː rən mɔːr/",
+      "ruleNote": "more 尾音 /r/ 连读弱化后的 and (/ən/)，听感丝滑一体。",
+      "sentenceEn": "More and more learners practice shadowing every day.",
+      "sentenceZh": "越来越多的学习者每天练习影子跟读。"
+    },
+    {
+      "id": "cs-rlink-after-all",
+      "category": "r-linking",
+      "phrase": "after all",
+      "segments": [
+        {
+          "text": "afte"
+        },
+        {
+          "text": "r",
+          "kind": "link"
+        },
+        {
+          "text": "‿",
+          "kind": "link"
+        },
+        {
+          "text": "all"
+        }
+      ],
+      "slowGuide": "/ˈæftər ɔːl/",
+      "fastGuide": "/ˈæftə rɔːl/",
+      "ruleNote": "r 借给 all 作声母，听起来像“after-rall”。",
+      "sentenceEn": "Do not worry — he tried his best after all.",
+      "sentenceZh": "别担心——毕竟他已经尽力了。"
+    },
+    {
+      "id": "cs-hdrop-tell-him",
+      "category": "h-dropping",
+      "phrase": "tell him",
+      "segments": [
+        {
+          "text": "tell"
+        },
+        {
+          "text": "‿",
+          "kind": "link"
+        },
+        {
+          "text": "(h)im",
+          "kind": "elide"
+        }
+      ],
+      "slowGuide": "/tel hɪm/",
+      "fastGuide": "/ˈtelɪm/",
+      "ruleNote": "him 处于宾格非重读位置时 h 常脱落，与 tell 合并读成 /ˈtelɪm/。",
+      "sentenceEn": "Please tell him the meeting starts at three.",
+      "sentenceZh": "请告诉他会议三点开始。"
+    },
+    {
+      "id": "cs-hdrop-ask-her",
+      "category": "h-dropping",
+      "phrase": "ask her",
+      "segments": [
+        {
+          "text": "ask"
+        },
+        {
+          "text": "‿",
+          "kind": "link"
+        },
+        {
+          "text": "(h)er",
+          "kind": "elide"
+        }
+      ],
+      "slowGuide": "/æsk hɜːr/",
+      "fastGuide": "/ˈæskər/",
+      "ruleNote": "her 击穿 h 后变成 /ər/，前词尾 k 顺势连上去，听感类似 asker。",
+      "sentenceEn": "Let us ask her about the weekend schedule.",
+      "sentenceZh": "我们去问问她周末的日程安排吧。"
+    },
+    {
+      "id": "cs-hdrop-give-her",
+      "category": "h-dropping",
+      "phrase": "give her a hand",
+      "segments": [
+        {
+          "text": "give"
+        },
+        {
+          "text": "‿",
+          "kind": "link"
+        },
+        {
+          "text": "(h)er",
+          "kind": "elide"
+        },
+        {
+          "text": "‿",
+          "kind": "link"
+        },
+        {
+          "text": "a",
+          "kind": "weak"
+        },
+        {
+          "text": " hand"
+        }
+      ],
+      "slowGuide": "/ɡɪv hɜːr ə hænd/",
+      "fastGuide": "/ˈɡɪvə rə hænd/",
+      "ruleNote": "连环击穿+r连读：give + er + r‿a，一口气滑出四音节。",
+      "sentenceEn": "Go give her a hand with those grocery bags.",
+      "sentenceZh": "去搭把手帮她拎那些杂货袋。"
+    },
+    {
+      "id": "cs-hdrop-call-his",
+      "category": "h-dropping",
+      "phrase": "call his name",
+      "segments": [
+        {
+          "text": "call"
+        },
+        {
+          "text": "‿",
+          "kind": "link"
+        },
+        {
+          "text": "(h)is",
+          "kind": "elide"
+        },
+        {
+          "text": " name"
+        }
+      ],
+      "slowGuide": "/kɔːl hɪz neɪm/",
+      "fastGuide": "/ˈkɔːlɪz neɪm/",
+      "ruleNote": "his 不表对比强调时往往不吐 /h/，由前词 l 直接带出 /ɪz/。",
+      "sentenceEn": "The host will call his name in a second.",
+      "sentenceZh": "主持人一会儿就会叫到他的名字。"
+    },
+    {
+      "id": "cs-hdrop-would-have",
+      "category": "h-dropping",
+      "phrase": "would have called",
+      "segments": [
+        {
+          "text": "would"
+        },
+        {
+          "text": "‿",
+          "kind": "link"
+        },
+        {
+          "text": "(h)ave",
+          "kind": "elide"
+        },
+        {
+          "text": " called"
+        }
+      ],
+      "slowGuide": "/wʊd hæv kɔːld/",
+      "fastGuide": "/ˈwʊdəv kɔːld/",
+      "ruleNote": "完成时助动词 have 弱化脱落 h，只剩极轻的 /əv/。",
+      "sentenceEn": "She would have called if anything went wrong.",
+      "sentenceZh": "要是出什么差错她早就打电话了。"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "csq-link-1",
+      "category": "linking",
+      "audioText": "Please check it out right now.",
+      "promptZh": "注意听句中连读与轻闪音，说话人说的是哪句？",
+      "answer": "Please check it out right now.",
+      "options": [
+        "Please check it out right now.",
+        "Please take it out right now.",
+        "Please check your doubt right now.",
+        "Please shake it down right now."
+      ],
+      "segments": [
+        {
+          "text": "Please check"
+        },
+        {
+          "text": "‿",
+          "kind": "link"
+        },
+        {
+          "text": "it"
+        },
+        {
+          "text": "‿",
+          "kind": "link"
+        },
+        {
+          "text": "out right now."
+        }
+      ],
+      "sentenceZh": "请现在核对一下。",
+      "explanation": "check 的 k 与 it 连成 kit，it 与 out 闪音连成 daʊt。"
+    },
+    {
+      "id": "csq-link-2",
+      "category": "linking",
+      "audioText": "We ran out of milk this morning.",
+      "promptZh": "留意动词和介词连读，选出原音对应的句子。",
+      "answer": "We ran out of milk this morning.",
+      "options": [
+        "We ran out of milk this morning.",
+        "We ran around milk this morning.",
+        "We write down milk this morning.",
+        "We drank all the milk this morning."
+      ],
+      "segments": [
+        {
+          "text": "We ran"
+        },
+        {
+          "text": "‿",
+          "kind": "link"
+        },
+        {
+          "text": "out"
+        },
+        {
+          "text": "‿",
+          "kind": "link"
+        },
+        {
+          "text": "of",
+          "kind": "weak"
+        },
+        {
+          "text": " milk this morning."
+        }
+      ],
+      "sentenceZh": "我们今天早上把牛奶喝光了。",
+      "explanation": "ran‿out‿of 连成 /ræˈnaʊdəv/，其中 of 弱读成短促 /əv/。"
+    },
+    {
+      "id": "csq-link-3",
+      "category": "linking",
+      "audioText": "Put it away before dinner.",
+      "promptZh": "辨别轻闪连读后的完整短语动词：",
+      "answer": "Put it away before dinner.",
+      "options": [
+        "Put it away before dinner.",
+        "Put your plate away before dinner.",
+        "Push it all away before dinner.",
+        "Pick it up before dinner."
+      ],
+      "segments": [
+        {
+          "text": "Put"
+        },
+        {
+          "text": "‿",
+          "kind": "link"
+        },
+        {
+          "text": "it"
+        },
+        {
+          "text": "‿",
+          "kind": "link"
+        },
+        {
+          "text": "away before dinner."
+        }
+      ],
+      "sentenceZh": "晚饭前把它收拾好。",
+      "explanation": "put‿it‿away 连续双闪音连读，听感像 pu-di-da-way。"
+    },
+    {
+      "id": "csq-link-4",
+      "category": "linking",
+      "audioText": "I have an idea about the trip.",
+      "promptZh": "听出冠词 an 与后面名词、介词的连读：",
+      "answer": "I have an idea about the trip.",
+      "options": [
+        "I have an idea about the trip.",
+        "I have no idea about the trip.",
+        "I found a deer on the trip.",
+        "I had another trip idea."
+      ],
+      "segments": [
+        {
+          "text": "I have"
+        },
+        {
+          "text": "‿",
+          "kind": "link"
+        },
+        {
+          "text": "an",
+          "kind": "weak"
+        },
+        {
+          "text": "‿",
+          "kind": "link"
+        },
+        {
+          "text": "idea about the trip."
+        }
+      ],
+      "sentenceZh": "关于这次旅行我有个主意。",
+      "explanation": "an 的 n 贴给 idea 开头形成 /ənaɪˈdiːə/。"
+    },
+    {
+      "id": "csq-elide-1",
+      "category": "elision",
+      "audioText": "They arrived last night.",
+      "promptZh": "注意词尾爆破音被吞音，听听具体的时间：",
+      "answer": "They arrived last night.",
+      "options": [
+        "They arrived last night.",
+        "They arrived less light.",
+        "They arrived last line.",
+        "They arrived late tonight."
+      ],
+      "segments": [
+        {
+          "text": "They arrived las"
+        },
+        {
+          "text": "(t)",
+          "kind": "elide"
+        },
+        {
+          "text": " night."
+        }
+      ],
+      "sentenceZh": "他们昨晚到达了。",
+      "explanation": "last 的 t 夹在 s 与 n 之间省略不送气，听似 las-night。"
+    },
+    {
+      "id": "csq-elide-2",
+      "category": "elision",
+      "audioText": "We have a test next week.",
+      "promptZh": "辨别失去爆破后的真实词组：",
+      "answer": "We have a test next week.",
+      "options": [
+        "We have a test next week.",
+        "We have a rest next weekend.",
+        "We have a desk this week.",
+        "We had a test last week."
+      ],
+      "segments": [
+        {
+          "text": "We have"
+        },
+        {
+          "text": "‿",
+          "kind": "link"
+        },
+        {
+          "text": "a",
+          "kind": "weak"
+        },
+        {
+          "text": " test nex"
+        },
+        {
+          "text": "(t)",
+          "kind": "elide"
+        },
+        {
+          "text": " week."
+        }
+      ],
+      "sentenceZh": "我们下周有一场测验。",
+      "explanation": "next 的 t 在 w 前只留短暂阻挡停顿，紧接 week。"
+    },
+    {
+      "id": "csq-elide-3",
+      "category": "elision",
+      "audioText": "Please keep the door closed.",
+      "promptZh": "留心句尾与前词的不完全爆破：",
+      "answer": "Please keep the door closed.",
+      "options": [
+        "Please keep the door closed.",
+        "Please keep the drawer close.",
+        "Please kick the door closed.",
+        "Please leave the door unlocked."
+      ],
+      "segments": [
+        {
+          "text": "Please kee"
+        },
+        {
+          "text": "(p)",
+          "kind": "elide"
+        },
+        {
+          "text": " the door closed."
+        }
+      ],
+      "sentenceZh": "请随手把门关着。",
+      "explanation": "keep 尾音 p 遇到 th 咬舌音时减弱爆破气势直接过渡。"
+    },
+    {
+      "id": "csq-elide-4",
+      "category": "elision",
+      "audioText": "She used to live nearby.",
+      "promptZh": "辨清失去爆破并弱读的过去习惯表达：",
+      "answer": "She used to live nearby.",
+      "options": [
+        "She used to live nearby.",
+        "She chose to live nearby.",
+        "She wants to live nearby.",
+        "She hates to live nearby."
+      ],
+      "segments": [
+        {
+          "text": "She use"
+        },
+        {
+          "text": "(d)",
+          "kind": "elide"
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "to",
+          "kind": "weak"
+        },
+        {
+          "text": " live nearby."
+        }
+      ],
+      "sentenceZh": "她以前住在附近。",
+      "explanation": "used to 常读成紧凑的 /ˈjuːstə/，其中 d 不单独送气。"
+    },
+    {
+      "id": "csq-weak-1",
+      "category": "weak-forms",
+      "audioText": "Wait for me at the corner.",
+      "promptZh": "功能词被快速带过，选出说话人说的完整句子：",
+      "answer": "Wait for me at the corner.",
+      "options": [
+        "Wait for me at the corner.",
+        "Wait four minutes at the corner.",
+        "Walk with me from the corner.",
+        "Wait for her at the café."
+      ],
+      "segments": [
+        {
+          "text": "Wait "
+        },
+        {
+          "text": "for",
+          "kind": "weak"
+        },
+        {
+          "text": " me "
+        },
+        {
+          "text": "at",
+          "kind": "weak"
+        },
+        {
+          "text": " the corner."
+        }
+      ],
+      "sentenceZh": "在拐角处等我。",
+      "explanation": "for (/fər/) 和 at (/ət/) 缩成央元音，实词 wait / corner 才清晰重读。"
+    },
+    {
+      "id": "csq-weak-2",
+      "category": "weak-forms",
+      "audioText": "He wants a cup of coffee.",
+      "promptZh": "听出弱读的 of：",
+      "answer": "He wants a cup of coffee.",
+      "options": [
+        "He wants a cup of coffee.",
+        "He wants two cups on the table.",
+        "He bought a bag of tea.",
+        "He spilled a cup on the floor."
+      ],
+      "segments": [
+        {
+          "text": "He wants"
+        },
+        {
+          "text": "‿",
+          "kind": "link"
+        },
+        {
+          "text": "a",
+          "kind": "weak"
+        },
+        {
+          "text": " cup "
+        },
+        {
+          "text": "of",
+          "kind": "weak"
+        },
+        {
+          "text": " coffee."
+        }
+      ],
+      "sentenceZh": "他想要一杯咖啡。",
+      "explanation": "a cup of 连读弱化接近 /ə ˈkʌpə/，切勿等耳听到 /ɒv/ 才认。"
+    },
+    {
+      "id": "csq-weak-3",
+      "category": "weak-forms",
+      "audioText": "We can finish it tonight.",
+      "promptZh": "听清是肯定句弱读 can 还是否定句 can't：",
+      "answer": "We can finish it tonight.",
+      "options": [
+        "We can finish it tonight.",
+        "We can't finish it tonight.",
+        "We didn't finish it tonight.",
+        "We could finish it Friday."
+      ],
+      "segments": [
+        {
+          "text": "We "
+        },
+        {
+          "text": "can",
+          "kind": "weak"
+        },
+        {
+          "text": " finish"
+        },
+        {
+          "text": "‿",
+          "kind": "link"
+        },
+        {
+          "text": "it tonight."
+        }
+      ],
+      "sentenceZh": "我们今晚可以把它做完。",
+      "explanation": "肯定句 can 弱化短促读作 /kən/，重音落在实词 finish 上。"
+    },
+    {
+      "id": "csq-weak-4",
+      "category": "weak-forms",
+      "audioText": "Take notes with a pen and paper.",
+      "promptZh": "连词 and 缩成轻短 /ən/，选出听到的句子：",
+      "answer": "Take notes with a pen and paper.",
+      "options": [
+        "Take notes with a pen and paper.",
+        "Take notes without pen or paper.",
+        "Read books with your friends later.",
+        "Take photos on a pad today."
+      ],
+      "segments": [
+        {
+          "text": "Take notes with"
+        },
+        {
+          "text": "‿",
+          "kind": "link"
+        },
+        {
+          "text": "a",
+          "kind": "weak"
+        },
+        {
+          "text": " pen "
+        },
+        {
+          "text": "and",
+          "kind": "weak"
+        },
+        {
+          "text": " paper."
+        }
+      ],
+      "sentenceZh": "用纸和笔做笔记。",
+      "explanation": "pen and paper 中间几乎听不到 /d/，常缩为 /ˈpen ən ˈpeɪpər/。"
+    },
+    {
+      "id": "csq-assim-1",
+      "category": "assimilation",
+      "audioText": "Did you bring your umbrella?",
+      "promptZh": "听出开头的 /dɪdʒə/ 同化音变：",
+      "answer": "Did you bring your umbrella?",
+      "options": [
+        "Did you bring your umbrella?",
+        "Do you need an umbrella?",
+        "Would you lend me your umbrella?",
+        "Did Joe bring his umbrella?"
+      ],
+      "segments": [
+        {
+          "text": "Did you",
+          "kind": "assimilate"
+        },
+        {
+          "text": " bring your umbrella?"
+        }
+      ],
+      "sentenceZh": "你带雨伞了吗？",
+      "explanation": "did 结尾 d 遇 you 开头 /j/ 融合为 /dʒ/，不是 Joe 也不是 Do you。"
+    },
+    {
+      "id": "csq-assim-2",
+      "category": "assimilation",
+      "audioText": "Would you help me with this?",
+      "promptZh": "区分礼貌问句里的 /wʊdʒə/ 同化：",
+      "answer": "Would you help me with this?",
+      "options": [
+        "Would you help me with this?",
+        "Could you wait here like this?",
+        "Will you tell me your list?",
+        "Should you finish the quiz?"
+      ],
+      "segments": [
+        {
+          "text": "Would you",
+          "kind": "assimilate"
+        },
+        {
+          "text": " help me with this?"
+        }
+      ],
+      "sentenceZh": "你能帮我处理这个吗？",
+      "explanation": "would + you → /wʊdʒə/，高频礼貌请求句首几乎必发生同化。"
+    },
+    {
+      "id": "csq-assim-3",
+      "category": "assimilation",
+      "audioText": "What did you decide?",
+      "promptZh": "连续两次 t/d 碰撞，听清完整疑问句：",
+      "answer": "What did you decide?",
+      "options": [
+        "What did you decide?",
+        "When did you arrive?",
+        "Why did you go inside?",
+        "Where did you hide?"
+      ],
+      "segments": [
+        {
+          "text": "What "
+        },
+        {
+          "text": "did you",
+          "kind": "assimilate"
+        },
+        {
+          "text": " decide?"
+        }
+      ],
+      "sentenceZh": "你决定了什么？",
+      "explanation": "what 的 t 弱化失爆，随后 did + you 融合为 /dɪdʒə/。"
+    },
+    {
+      "id": "csq-assim-4",
+      "category": "assimilation",
+      "audioText": "I am so glad to meet you.",
+      "promptZh": "识别句末 t + y → /tʃ/ 的同化：",
+      "answer": "I am so glad to meet you.",
+      "options": [
+        "I am so glad to meet you.",
+        "I am sorry to leave you.",
+        "I am too tired to teach you.",
+        "I forgot to reach you."
+      ],
+      "segments": [
+        {
+          "text": "I am so glad "
+        },
+        {
+          "text": "to",
+          "kind": "weak"
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "meet you",
+          "kind": "assimilate"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "sentenceZh": "很高兴见到你。",
+      "explanation": "meet you 顺势合读作 /ˈmiːtʃuː/ 或弱化为 /ˈmiːtʃə/。"
+    },
+    {
+      "id": "csq-rlink-1",
+      "category": "r-linking",
+      "audioText": "The post office is not far away.",
+      "promptZh": "注意词尾 r 与元音搭桥连读，选出听到的句子：",
+      "answer": "The post office is not far away.",
+      "options": [
+        "The post office is not far away.",
+        "The post office is open all day.",
+        "The coffee shop is across the way.",
+        "The train station is far behind."
+      ],
+      "segments": [
+        {
+          "text": "The post office"
+        },
+        {
+          "text": "‿",
+          "kind": "link"
+        },
+        {
+          "text": "is not fa"
+        },
+        {
+          "text": "r",
+          "kind": "link"
+        },
+        {
+          "text": "‿",
+          "kind": "link"
+        },
+        {
+          "text": "away."
+        }
+      ],
+      "sentenceZh": "邮局离得并不远。",
+      "explanation": "far 尾音 r 借给 away 作声母，听感连成一个词组。"
+    },
+    {
+      "id": "csq-rlink-2",
+      "category": "r-linking",
+      "audioText": "Wait here for a moment.",
+      "promptZh": "识别 for 与 a 之间的 r 音连读：",
+      "answer": "Wait here for a moment.",
+      "options": [
+        "Wait here for a moment.",
+        "Wait here until morning.",
+        "Walk over for a coffee.",
+        "Stay near the front door."
+      ],
+      "segments": [
+        {
+          "text": "Wait here fo"
+        },
+        {
+          "text": "r",
+          "kind": "link"
+        },
+        {
+          "text": "‿",
+          "kind": "link"
+        },
+        {
+          "text": "a",
+          "kind": "weak"
+        },
+        {
+          "text": " moment."
+        }
+      ],
+      "sentenceZh": "在这里等一会儿。",
+      "explanation": "for‿a 速读连成极轻的 /fərə/，极易被误听成漏掉冠词。"
+    },
+    {
+      "id": "csq-rlink-3",
+      "category": "r-linking",
+      "audioText": "Here are two tickets for the show.",
+      "promptZh": "辨别句首 here 与 are 之间的 r 音平滑连读：",
+      "answer": "Here are two tickets for the show.",
+      "options": [
+        "Here are two tickets for the show.",
+        "There were two tickets on the floor.",
+        "Here is the receipt for your coat.",
+        "We bought two tickets after noon."
+      ],
+      "segments": [
+        {
+          "text": "He"
+        },
+        {
+          "text": "re",
+          "kind": "link"
+        },
+        {
+          "text": "‿",
+          "kind": "link"
+        },
+        {
+          "text": "are",
+          "kind": "weak"
+        },
+        {
+          "text": " two tickets "
+        },
+        {
+          "text": "for",
+          "kind": "weak"
+        },
+        {
+          "text": " the show."
+        }
+      ],
+      "sentenceZh": "这是两张演出的门票。",
+      "explanation": "here 末尾 /r/ 滑入弱读的 are (/ər/)，形成流畅的 /ˈhɪərər/。"
+    },
+    {
+      "id": "csq-rlink-4",
+      "category": "r-linking",
+      "audioText": "After all, practice makes fluency.",
+      "promptZh": "句首习惯短语发生 r 音连读，听出是哪一句：",
+      "answer": "After all, practice makes fluency.",
+      "options": [
+        "After all, practice makes fluency.",
+        "Above all, patience brings peace.",
+        "Before long, students feel ready.",
+        "Overall, traffic looks steady."
+      ],
+      "segments": [
+        {
+          "text": "Afte"
+        },
+        {
+          "text": "r",
+          "kind": "link"
+        },
+        {
+          "text": "‿",
+          "kind": "link"
+        },
+        {
+          "text": "all, practice makes fluency."
+        }
+      ],
+      "sentenceZh": "毕竟，练习造就流利度。",
+      "explanation": "after 尾音 r 与 all 连成一串 /ˈæftərɔːl/。"
+    },
+    {
+      "id": "csq-hdrop-1",
+      "category": "h-dropping",
+      "audioText": "Tell him the meeting moved to four.",
+      "promptZh": "代词 h 被击穿省略，仔细听是谁通知谁：",
+      "answer": "Tell him the meeting moved to four.",
+      "options": [
+        "Tell him the meeting moved to four.",
+        "Tell them the meeting moved before.",
+        "Tell Tim the meeting is on floor four.",
+        "Tell her the meeting ends at four."
+      ],
+      "segments": [
+        {
+          "text": "Tell"
+        },
+        {
+          "text": "‿",
+          "kind": "link"
+        },
+        {
+          "text": "(h)im",
+          "kind": "elide"
+        },
+        {
+          "text": " the meeting moved "
+        },
+        {
+          "text": "to",
+          "kind": "weak"
+        },
+        {
+          "text": " four."
+        }
+      ],
+      "sentenceZh": "告诉他会议改到四点了。",
+      "explanation": "tell him 连读击穿 h 变为 /ˈtelɪm/，容易错听成人名或单音节词。"
+    },
+    {
+      "id": "csq-hdrop-2",
+      "category": "h-dropping",
+      "audioText": "Please ask her to sign here.",
+      "promptZh": "留意 ask + her 的连读组合：",
+      "answer": "Please ask her to sign here.",
+      "options": [
+        "Please ask her to sign here.",
+        "Please answer two signs here.",
+        "Please ask us to wait here.",
+        "Please tell her to come near."
+      ],
+      "segments": [
+        {
+          "text": "Please ask"
+        },
+        {
+          "text": "‿",
+          "kind": "link"
+        },
+        {
+          "text": "(h)er",
+          "kind": "elide"
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "to",
+          "kind": "weak"
+        },
+        {
+          "text": " sign here."
+        }
+      ],
+      "sentenceZh": "请请她在这里签一下名。",
+      "explanation": "ask her 击穿 h 后听起来像 /ˈæskər/，后面 to 接着弱读为 /tə/。"
+    },
+    {
+      "id": "csq-hdrop-3",
+      "category": "h-dropping",
+      "audioText": "Let me give him a call tonight.",
+      "promptZh": "注意连续四词一口气连读出的代词与冠词：",
+      "answer": "Let me give him a call tonight.",
+      "options": [
+        "Let me give him a call tonight.",
+        "Let me leave a short note tonight.",
+        "Let them give us a call tonight.",
+        "Let her bring him home tonight."
+      ],
+      "segments": [
+        {
+          "text": "Let me give"
+        },
+        {
+          "text": "‿",
+          "kind": "link"
+        },
+        {
+          "text": "(h)im",
+          "kind": "elide"
+        },
+        {
+          "text": "‿",
+          "kind": "link"
+        },
+        {
+          "text": "a",
+          "kind": "weak"
+        },
+        {
+          "text": " call tonight."
+        }
+      ],
+      "sentenceZh": "让我今晚给他打个电话。",
+      "explanation": "give + him + a 击穿后像 /ˈɡɪvɪmə/，常把新手听懵。"
+    },
+    {
+      "id": "csq-hdrop-4",
+      "category": "h-dropping",
+      "audioText": "I forgot his new phone number.",
+      "promptZh": "物主代词 his 的 h 弱读脱落，选出准确原句：",
+      "answer": "I forgot his new phone number.",
+      "options": [
+        "I forgot his new phone number.",
+        "I forgot these new room numbers.",
+        "I recorded her new phone number.",
+        "I found this old phone number."
+      ],
+      "segments": [
+        {
+          "text": "I forgot"
+        },
+        {
+          "text": "‿",
+          "kind": "link"
+        },
+        {
+          "text": "(h)is",
+          "kind": "elide"
+        },
+        {
+          "text": " new phone number."
+        }
+      ],
+      "sentenceZh": "我忘了他的新手机号。",
+      "explanation": "forgot 尾音 t 连上失去 h 的 his，变成轻快闪音连读 /fərˈɡɑːdɪz/。"
+    }
+  ]
+}

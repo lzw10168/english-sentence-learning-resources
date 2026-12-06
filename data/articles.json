@@ -1,0 +1,736 @@
+{
+  "rules": [
+    {
+      "id": "art-a-single",
+      "group": "a",
+      "title": "首次提及泛指“一个 / 某一个”",
+      "formula": "a + 辅音音素开头的单数可数名词",
+      "summary": "第一次向听者介绍某样可数事物，不指明具体哪一个。",
+      "pitfall": "单数可数名词在英语里极少“裸奔”，不确定是谁时先补 a/an。",
+      "examples": [
+        {
+          "en": "I bought a notebook near the station.",
+          "zh": "我在车站附近买了一个笔记本。",
+          "highlight": "a notebook"
+        },
+        {
+          "en": "Wait here — a colleague will bring the key.",
+          "zh": "在这里等一下，一位同事会把钥匙拿来。",
+          "highlight": "a colleague"
+        }
+      ]
+    },
+    {
+      "id": "art-a-ju-sound",
+      "group": "a",
+      "title": "u / eu / ew 读作 /juː/ 时用 a",
+      "formula": "a + university / uniform / European",
+      "summary": "字母 u 看似元音，但发音开头是半元音辅音 /j/（同 you），因此用 a。",
+      "pitfall": "别只盯着首字母 a/e/i/o/u 盲填 an；先在心里读出第一个音素。",
+      "examples": [
+        {
+          "en": "She teaches design at a university in Hangzhou.",
+          "zh": "她在杭州一所大学教设计。",
+          "highlight": "a university"
+        },
+        {
+          "en": "That dictionary became a useful tool for beginners.",
+          "zh": "那本词典成了初学者很顺手的工具。",
+          "highlight": "a useful tool"
+        }
+      ]
+    },
+    {
+      "id": "art-a-w-sound",
+      "group": "a",
+      "title": "o 发 /w/ 音（one-way / once）用 a",
+      "formula": "a + one-way / one-hour",
+      "summary": "one 读作 /wʌn/，以辅音 /w/ 起步，所以说 a one-way ticket。",
+      "pitfall": "容易受首字母 o 误导写成 an one-way，实际必须用 a。",
+      "examples": [
+        {
+          "en": "He booked a one-way ticket back to Chengdu.",
+          "zh": "他订了一张回成都的单程票。",
+          "highlight": "a one-way ticket"
+        },
+        {
+          "en": "That park sits inside a one-kilometer radius.",
+          "zh": "那个公园位于一公里半径范围内。",
+          "highlight": "a one-kilometer"
+        }
+      ]
+    },
+    {
+      "id": "art-a-modifier",
+      "group": "a",
+      "title": "被形容词插队时看“形容词首音”",
+      "formula": "a / an + 形容词 + 单数名词",
+      "summary": "冠词紧挨着谁就听谁的发音，而不看后面隔开的名词。",
+      "pitfall": "an umbrella，但前面加 new 后变成 a new umbrella。",
+      "examples": [
+        {
+          "en": "Take a spare umbrella in case it rains.",
+          "zh": "带一把备用雨伞以防下雨。",
+          "highlight": "a spare umbrella"
+        },
+        {
+          "en": "We reached an empty island before sunset.",
+          "zh": "日落前我们抵达了一座无人岛。",
+          "highlight": "an empty island"
+        }
+      ]
+    },
+    {
+      "id": "art-an-silent-h",
+      "group": "an",
+      "title": "字母 h 不发音时用 an",
+      "formula": "an + hour / honest / honor",
+      "summary": "hour (/ˈaʊər/)、honest (/ˈɒnɪst/) 等词首 h 静音，开口就是元音。",
+      "pitfall": "注意对比：an hour，但 a house / a hotel（h 要吹气发音）。",
+      "examples": [
+        {
+          "en": "I practice English speaking for an hour each morning.",
+          "zh": "我每天早上练一小时英语口语。",
+          "highlight": "an hour"
+        },
+        {
+          "en": "She gave an honest answer during the interview.",
+          "zh": "她在面试中给出了坦诚的回答。",
+          "highlight": "an honest answer"
+        }
+      ]
+    },
+    {
+      "id": "art-an-acronym",
+      "group": "an",
+      "title": "字母缩写按第一个字母读音选 a / an",
+      "formula": "an MBA / an MP3 / an SOS",
+      "summary": "F, H, L, M, N, R, S, X 这些字母单念时全以元音 /e/ /ɑː/ /æ/ 开头。",
+      "pitfall": "a VIP (/viː/)、a UFO (/juː/) 用 a；an MRI (/em/)、an X-ray (/eks/) 用 an。",
+      "examples": [
+        {
+          "en": "He finished an MBA program two years ago.",
+          "zh": "他两年前读完了工商管理硕士课程。",
+          "highlight": "an MBA"
+        },
+        {
+          "en": "The doctor ordered an X-ray right after the fall.",
+          "zh": "摔倒后医生立刻安排拍了张 X 光片。",
+          "highlight": "an X-ray"
+        }
+      ]
+    },
+    {
+      "id": "art-an-vowel",
+      "group": "an",
+      "title": "标准元音字母发元音开头的单词",
+      "formula": "an + apple / idea / umbrella / email",
+      "summary": "紧跟的词以 /æ/ /aɪ/ /ʌ/ /iː/ /e/ 等真元音开口时，用 an 连接更顺口。",
+      "pitfall": "an + vowel 在自然语流里会连读，听起来像 n 贴在后词开头。",
+      "examples": [
+        {
+          "en": "Send me an email once you finish proofreading.",
+          "zh": "校对完之后给我发一封电子邮件。",
+          "highlight": "an email"
+        },
+        {
+          "en": "Keeping an open mind helps you pick up accents.",
+          "zh": "保持开放心态能帮你更快习得语音。",
+          "highlight": "an open mind"
+        }
+      ]
+    },
+    {
+      "id": "art-the-shared",
+      "group": "the",
+      "title": "上文提过或双方心中都明确指“那个”",
+      "formula": "the + 已知 / 限定对象",
+      "summary": "不管单数、复数还是不可数，只要双方都知道在说哪一个，立刻用 the。",
+      "pitfall": "后文有定语（the book on the desk / the girl who called）通常也在锁定特指。",
+      "examples": [
+        {
+          "en": "I found a stray cat; the cat slept on my bag.",
+          "zh": "我发现一只流浪猫，那只猫睡在我包上了。",
+          "highlight": "the cat"
+        },
+        {
+          "en": "Could you close the window behind your chair?",
+          "zh": "你能把你椅子后面的那扇窗关上吗？",
+          "highlight": "the window"
+        }
+      ]
+    },
+    {
+      "id": "art-the-unique",
+      "group": "the",
+      "title": "世上独一无二或场景唯一的事物",
+      "formula": "the sun / the moon / the internet / the sky",
+      "summary": "太阳、月亮、地球、互联网，或当前房间里的地板/天花板/门。",
+      "pitfall": "space 作“太空”讲时通常不加 the（in space），除非指“那个空间”。",
+      "examples": [
+        {
+          "en": "The sun rises earlier during June mornings.",
+          "zh": "六月清晨太阳升得更早一些。",
+          "highlight": "The sun"
+        },
+        {
+          "en": "Search on the internet before guessing the spelling.",
+          "zh": "乱猜拼写前先在网上查一下。",
+          "highlight": "the internet"
+        }
+      ]
+    },
+    {
+      "id": "art-the-superlative",
+      "group": "the",
+      "title": "形容词最高级、序数词与 only / same",
+      "formula": "the best / the first / the only / the same",
+      "summary": "“最……”或“第几”“唯一”“相同”天然只指向唯一一个，必须带 the。",
+      "pitfall": "副词最高级可略去 the；前有 my/your 时也不用再叠加 the（my best friend）。",
+      "examples": [
+        {
+          "en": "Short daily drills are the quickest way to improve.",
+          "zh": "每天短时练习是最快的提升方式。",
+          "highlight": "the quickest way"
+        },
+        {
+          "en": "You made the exact same mistake as yesterday.",
+          "zh": "你犯了和昨天一模一样的错误。",
+          "highlight": "the exact same"
+        }
+      ]
+    },
+    {
+      "id": "art-the-instrument",
+      "group": "the",
+      "title": "演奏西洋乐器要带 the（球类棋类不带）",
+      "formula": "play the piano / violin / guitar",
+      "summary": "play + 乐器习惯加 the；但 play basketball / football / chess 零冠词。",
+      "pitfall": "买“一把吉他”这种具体乐器实物时，回归可数规则用 buy a guitar。",
+      "examples": [
+        {
+          "en": "My sister practices the piano for thirty minutes nightly.",
+          "zh": "我妹妹每晚练半小时钢琴。",
+          "highlight": "the piano"
+        },
+        {
+          "en": "He learned to play the guitar from free videos.",
+          "zh": "他看免费视频学会了弹吉他。",
+          "highlight": "the guitar"
+        }
+      ]
+    },
+    {
+      "id": "art-the-family-class",
+      "group": "the",
+      "title": "the + 形容词表“一类人”；the + 姓氏复数表“一家人”",
+      "formula": "the elderly / the Greens",
+      "summary": "the poor / the young / the disabled 指统称一类人（谓语用复数）。",
+      "pitfall": "不要写成 the poors 或 the youngs，形容词末尾不加 -s。",
+      "examples": [
+        {
+          "en": "Community volunteers help the elderly carry groceries.",
+          "zh": "社区志愿者帮老人们拎日用品。",
+          "highlight": "the elderly"
+        },
+        {
+          "en": "The Wangs invited us over for dumplings tonight.",
+          "zh": "王先生一家今晚请我们去吃饺子。",
+          "highlight": "The Wangs"
+        }
+      ]
+    },
+    {
+      "id": "art-zero-generic",
+      "group": "zero",
+      "title": "复数名词与不可数名词表“泛指统称”",
+      "formula": "∅ + 复数 / 不可数名词",
+      "summary": "谈论一类事物的普遍属性（猫、水、时间、信息、建议）时不加任何冠词。",
+      "pitfall": "information、advice、furniture、equipment 在英语里不可数，不能加 a/an。",
+      "examples": [
+        {
+          "en": "Fresh water matters more than fancy gear outdoors.",
+          "zh": "在户外，干净的水比花哨的装备更重要。",
+          "highlight": "Fresh water"
+        },
+        {
+          "en": "Good dictionaries explain subtle usage differences.",
+          "zh": "好词典会讲清楚细微的用法差异。",
+          "highlight": "Good dictionaries"
+        }
+      ]
+    },
+    {
+      "id": "art-zero-meals-sports",
+      "group": "zero",
+      "title": "三餐、球类运动与学科名称",
+      "formula": "have breakfast / play tennis / study physics",
+      "summary": "日常谈吃哪顿饭、打什么球、学什么科目一律零冠词。",
+      "pitfall": "若在三餐前加形容词描绘那一顿饭（a quick breakfast / the dinner she cooked），需加冠词。",
+      "examples": [
+        {
+          "en": "We usually talk through plans over lunch.",
+          "zh": "我们通常趁吃午饭时把计划顺一遍。",
+          "highlight": "over lunch"
+        },
+        {
+          "en": "They play badminton every Friday after work.",
+          "zh": "他们每周五下班后都去打羽毛球。",
+          "highlight": "play badminton"
+        }
+      ]
+    },
+    {
+      "id": "art-zero-by-transport",
+      "group": "zero",
+      "title": "by + 交通/通信工具（单数裸奔）",
+      "formula": "by bus / subway / train / email",
+      "summary": "by 后面直接接抽象出行方式，既不加 the 也不变复数。",
+      "pitfall": "换用 in / on 讲“坐在车里”时要带冠词：on the bus / in a taxi。",
+      "examples": [
+        {
+          "en": "Most commuters travel by subway during rush hour.",
+          "zh": "多数上班族早晚高峰坐地铁出行。",
+          "highlight": "by subway"
+        },
+        {
+          "en": "Please send the signed invoice by email.",
+          "zh": "请通过电子邮件发送签好字的发票。",
+          "highlight": "by email"
+        }
+      ]
+    },
+    {
+      "id": "art-zero-institution",
+      "group": "zero",
+      "title": "go to school / in hospital 等“重在功能动作”",
+      "formula": "go to bed / at school / in hospital",
+      "summary": "去医院看病、去学校读书、上床睡觉强调“目的与状态”，不加 the。",
+      "pitfall": "如果只是去医院探望朋友或去学校送文件（强调那栋建筑），改为 the hospital / the school。",
+      "examples": [
+        {
+          "en": "Kids normally go to school around eight here.",
+          "zh": "这边的孩子一般八点左右去上学。",
+          "highlight": "go to school"
+        },
+        {
+          "en": "Her grandfather stayed in hospital for three nights.",
+          "zh": "她爷爷住院观察了三个晚上。",
+          "highlight": "in hospital"
+        }
+      ]
+    }
+  ],
+  "zeroContrasts": [
+    {
+      "id": "zc-school",
+      "title": "go to school vs go to the school",
+      "summary": "不加 the 指“上学读书”；加 the 指“前往那所学校建筑（探望、开会等）”。",
+      "leftLabel": "去读书（功能）",
+      "leftEn": "My younger brother goes to school by bike.",
+      "leftZh": "我弟弟每天骑车去上学。",
+      "rightLabel": "去学校大楼（地点）",
+      "rightEn": "My mother went to the school to pick up his report.",
+      "rightZh": "我妈妈去学校拿他的成绩单了。"
+    },
+    {
+      "id": "zc-hospital",
+      "title": "in hospital vs in the hospital",
+      "summary": "不加 the 常表“生病住院中”；加 the 表“在医院里（探望、工作或建筑内）”。",
+      "leftLabel": "生病住院",
+      "leftEn": "Tom broke his ankle and is still in hospital.",
+      "leftZh": "汤姆脚踝骨折了，目前还在住院。",
+      "rightLabel": "身处医院大楼",
+      "rightEn": "His sister works as a nurse in the hospital.",
+      "rightZh": "他姐姐就在那家医院当护士。"
+    },
+    {
+      "id": "zc-play",
+      "title": "play basketball vs play the piano",
+      "summary": "球类、棋类零冠词；乐器固定加 the。",
+      "leftLabel": "球类 / 棋类",
+      "leftEn": "Boys are playing basketball on the playground.",
+      "leftZh": "男孩子们正在操场上打篮球。",
+      "rightLabel": "西洋乐器",
+      "rightEn": "She has played the piano since age six.",
+      "rightZh": "她从六岁起就开始弹钢琴了。"
+    },
+    {
+      "id": "zc-meal",
+      "title": "have breakfast vs have a big breakfast",
+      "summary": "单纯说吃早饭零冠词；当三餐被形容词修饰成特定“一顿……饭”时加 a/an。",
+      "leftLabel": "日常三餐",
+      "leftEn": "Do not skip breakfast before a morning exam.",
+      "leftZh": "上午考试前别不吃早饭。",
+      "rightLabel": "形容词修饰某顿饭",
+      "rightEn": "They had a warm breakfast before hitting the road.",
+      "rightZh": "上路前他们吃了一顿热腾腾的早饭。"
+    },
+    {
+      "id": "zc-transport",
+      "title": "by bus vs on the bus",
+      "summary": "by 后单数名词零冠词；换成 on / in 须补冠词或限定词。",
+      "leftLabel": "by + 工具（零冠词）",
+      "leftEn": "Crossing town by bus takes forty minutes.",
+      "leftZh": "坐公交穿过城区要四十分钟。",
+      "rightLabel": "on / in + 冠词 + 工具",
+      "rightEn": "I left my headphones on the bus yesterday.",
+      "rightZh": "昨天我把耳机落在公交车上了。"
+    },
+    {
+      "id": "zc-front",
+      "title": "in front of vs in the front of",
+      "summary": "in front of 指在物体外部正前方；in the front of 指在某空间内部靠前位置。",
+      "leftLabel": "外部前方",
+      "leftEn": "A tall pine tree stands in front of our house.",
+      "leftZh": "我们家房子外面正前方有棵大松树。",
+      "rightLabel": "内部前排",
+      "rightEn": "Sit in the front of the bus if you feel carsick.",
+      "rightZh": "要是晕车就坐在公交车内部前排。"
+    },
+    {
+      "id": "zc-u-sound",
+      "title": "a university vs an umbrella",
+      "summary": "同样以字母 u 开头，university 读 /juː/ 用 a，umbrella 读 /ʌ/ 用 an。",
+      "leftLabel": "/j/ 辅音开头 → a",
+      "leftEn": "He received an offer from a university abroad.",
+      "leftZh": "他收到了一所海外大学的录取通知。",
+      "rightLabel": "/ʌ/ 元音开头 → an",
+      "rightEn": "Grab an umbrella — dark clouds are gathering.",
+      "rightZh": "拿把伞吧——乌云正在聚集。"
+    },
+    {
+      "id": "zc-nature",
+      "title": "nature vs the nature of",
+      "summary": "泛指“大自然 / 社会”用零冠词；后接 of 特指“……的本质 / ……的社会”用 the。",
+      "leftLabel": "泛指大自然 / 社会",
+      "leftEn": "Spending weekends in nature helps calm busy minds.",
+      "leftZh": "周末待在大自然里能让忙碌的头脑平静下来。",
+      "rightLabel": "特指“……的本质”",
+      "rightEn": "He carefully explained the nature of the bug.",
+      "rightZh": "他仔细解释了这个故障的本质原因。"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "aq-aa-1",
+      "category": "a-an",
+      "before": "She studies robotics at ",
+      "answer": "a",
+      "after": "university in Beijing.",
+      "zh": "她在北京一所大学学习机器人技术。",
+      "decisionPath": "泛指一所（非特指）→ 单数可数 → /juː/ 辅音起步 → a",
+      "explanation": "university 发音以半元音 /j/ 开头，听音像 you，因此选 a。"
+    },
+    {
+      "id": "aq-aa-2",
+      "category": "a-an",
+      "before": "Wait just ",
+      "answer": "an",
+      "after": "hour before checking the oven.",
+      "zh": "看烤箱之前等整整一个小时。",
+      "decisionPath": "泛指一小时 → 单数可数 → h 不发音以 /aʊ/ 开头 → an",
+      "explanation": "hour 开头 h 静音，实际首音是元音 /aʊ/，所以用 an hour。"
+    },
+    {
+      "id": "aq-aa-3",
+      "category": "a-an",
+      "before": "Look, that is ",
+      "answer": "a",
+      "after": "useful shortcut for exporting charts.",
+      "zh": "看，这是导出图表的一个实用快捷方式。",
+      "decisionPath": "泛指任一个 → 单数可数 → useful 以 /j/ 开头 → a",
+      "explanation": "useful 与 university 同理，首字母 u 发 /juː/，前面用 a。"
+    },
+    {
+      "id": "aq-aa-4",
+      "category": "a-an",
+      "before": "My cousin applied for ",
+      "answer": "an",
+      "after": "MBA program this autumn.",
+      "zh": "我表哥今年秋天申请了一个 MBA 项目。",
+      "decisionPath": "泛指一个项目 → 单数可数 → 字母 M 读 /em/ 元音开头 → an",
+      "explanation": "缩略词看首字母名称音：M 念作 /em/，以元音 /e/ 开头，用 an。"
+    },
+    {
+      "id": "aq-aa-5",
+      "category": "a-an",
+      "before": "We bought ",
+      "answer": "a",
+      "after": "one-way train ticket to Suzhou.",
+      "zh": "我们买了一张去苏州的单程火车票。",
+      "decisionPath": "泛指一张票 → 单数可数 → one 读 /wʌn/ 辅音 /w/ 开头 → a",
+      "explanation": "one-way 虽以 o 拼写，但读音以辅音 /w/ 起步，必须选 a。"
+    },
+    {
+      "id": "aq-aa-6",
+      "category": "a-an",
+      "before": "Working with him is ",
+      "answer": "an",
+      "after": "honor for the whole team.",
+      "zh": "和他共事对整个团队来说是一项荣誉。",
+      "decisionPath": "一项荣誉（单数可数泛指）→ h 静音，/ɒ/ 开头 → an",
+      "explanation": "honor 开头 h 不发音，直接发元音 /ɒ/，固定说 an honor。"
+    },
+    {
+      "id": "aq-aa-7",
+      "category": "a-an",
+      "before": "Please give ",
+      "answer": "an",
+      "after": "honest summary of what happened.",
+      "zh": "请对发生的事做一个坦诚的总结。",
+      "decisionPath": "单数 summary 被 honest 修饰 → honest h 不发音 → an",
+      "explanation": "形容词紧邻冠词，honest 首字母 h 不发音，用 an honest summary。"
+    },
+    {
+      "id": "aq-aa-8",
+      "category": "a-an",
+      "before": "This museum sits in ",
+      "answer": "a",
+      "after": "European coastal city.",
+      "zh": "这座博物馆坐落在一个欧洲海滨城市。",
+      "decisionPath": "单数城市 → European 读 /ˌjʊərəˈpiːən/，/j/ 开头 → a",
+      "explanation": "European 首音仍是半元音 /j/，不是元音音素，用 a。"
+    },
+    {
+      "id": "aq-the-1",
+      "category": "the",
+      "before": "Could you pass me ",
+      "answer": "the",
+      "after": "salt on the kitchen counter?",
+      "zh": "能把厨房台面上的盐递给我吗？",
+      "decisionPath": "后面明确限定在台面上（双方共知特指）→ the",
+      "explanation": "不可数名词一般泛指不用冠词，但这里被 on the counter 明确限定了哪一份盐，必须用 the。"
+    },
+    {
+      "id": "aq-the-2",
+      "category": "the",
+      "before": "This is ",
+      "answer": "the",
+      "after": "fastest route during evening traffic.",
+      "zh": "这是晚高峰期间最快的一条路线。",
+      "decisionPath": "形容词最高级 fastest 锁定唯一 → the",
+      "explanation": "形容词最高级（fastest）前通常加定冠词 the。"
+    },
+    {
+      "id": "aq-the-3",
+      "category": "the",
+      "before": "Leo practices ",
+      "answer": "the",
+      "after": "violin for forty minutes after dinner.",
+      "zh": "利奥晚饭后拉四十分钟小提琴。",
+      "decisionPath": "play + 西洋乐器（violin）→ the",
+      "explanation": "演奏乐器类名词（piano / violin / guitar）前面固定带 the。"
+    },
+    {
+      "id": "aq-the-4",
+      "category": "the",
+      "before": "Look up — ",
+      "answer": "the",
+      "after": "moon looks bright tonight.",
+      "zh": "抬头看——今晚的月亮看起来真亮。",
+      "decisionPath": "独一无二的天体 → the",
+      "explanation": "the sun / the moon / the sky 属于人类共同环境中的唯一事物，用 the。"
+    },
+    {
+      "id": "aq-the-5",
+      "category": "the",
+      "before": "I saved a note, and ",
+      "answer": "the",
+      "after": "note already helped me today.",
+      "zh": "我存了一条笔记，那条笔记今天已经帮到我了。",
+      "decisionPath": "前文刚提过 a note，再次回指已知对象 → the",
+      "explanation": "首次提到用 a，第二次重提成为双方已知特指，切换成 the。"
+    },
+    {
+      "id": "aq-the-6",
+      "category": "the",
+      "before": "She was ",
+      "answer": "the",
+      "after": "first speaker to test the microphone.",
+      "zh": "她是第一个测试麦克风的演讲者。",
+      "decisionPath": "序数词 first 修饰唯一名次 → the",
+      "explanation": "序数词（first / second / last）前面一般加 the。"
+    },
+    {
+      "id": "aq-the-7",
+      "category": "the",
+      "before": "Young volunteers often help ",
+      "answer": "the",
+      "after": "elderly cross the wide avenue.",
+      "zh": "年轻志愿者经常扶老人过那条宽马路。",
+      "decisionPath": "the + 形容词表示一类群体 → the elderly",
+      "explanation": "the + 形容词（elderly / poor / disabled）用来统称该群体。"
+    },
+    {
+      "id": "aq-zero-1",
+      "category": "zero",
+      "before": "Could you share ",
+      "answer": "∅",
+      "after": "advice about picking headphones?",
+      "zh": "你能分享一点挑选耳机的建议吗？",
+      "decisionPath": "advice 为不可数名词且这里非特定那条建议 → 零冠词 (∅)",
+      "explanation": "advice 和 information 均属不可数名词，不能填 a/an，此处无特指也不用 the。"
+    },
+    {
+      "id": "aq-zero-2",
+      "category": "zero",
+      "before": "Our neighbors play ",
+      "answer": "∅",
+      "after": "badminton every Saturday morning.",
+      "zh": "我们的邻居每周六早上都打羽毛球。",
+      "decisionPath": "play + 球类运动 → 零冠词 (∅)",
+      "explanation": "棋牌与球类运动名称前一律不加冠词（区别于乐器）。"
+    },
+    {
+      "id": "aq-zero-3",
+      "category": "zero",
+      "before": "Most students come to campus by ",
+      "answer": "∅",
+      "after": "subway.",
+      "zh": "大多数学生坐地铁来学校。",
+      "decisionPath": "by + 单数交通工具表方式 → 零冠词 (∅)",
+      "explanation": "by bus / by train / by subway 中间不插冠词。"
+    },
+    {
+      "id": "aq-zero-4",
+      "category": "zero",
+      "before": "Never skip ",
+      "answer": "∅",
+      "after": "breakfast on busy workdays.",
+      "zh": "忙碌的工作日里千万别不吃早饭。",
+      "decisionPath": "日常三餐名称泛指 → 零冠词 (∅)",
+      "explanation": "没有形容词修饰、也非特指某一顿饭时，三餐名称用零冠词。"
+    },
+    {
+      "id": "aq-zero-5",
+      "category": "zero",
+      "before": "Genuine ",
+      "answer": "∅",
+      "after": "friends listen without rushing you.",
+      "zh": "真正的朋友会倾听而不催促你。",
+      "decisionPath": "复数可数名词泛指一类人 → 零冠词 (∅)",
+      "explanation": "名词为复数且表一般意义泛指时，直接用复数不加冠词。"
+    },
+    {
+      "id": "aq-zero-6",
+      "category": "zero",
+      "before": "Her favorite subject at college is ",
+      "answer": "∅",
+      "after": "physics.",
+      "zh": "她在大学最喜欢的科目是物理。",
+      "decisionPath": "学科名称 → 零冠词 (∅)",
+      "explanation": "math / physics / history 等学科名称前通常不加冠词。"
+    },
+    {
+      "id": "aq-zero-7",
+      "category": "zero",
+      "before": "Spending time in ",
+      "answer": "∅",
+      "after": "nature lowers screen fatigue fast.",
+      "zh": "花时间待在大自然里能很快缓解屏幕疲劳。",
+      "decisionPath": "抽象大自然统称 → 零冠词 (∅)",
+      "explanation": "nature 作“大自然”统称讲时不加 the，与 society 同理。"
+    },
+    {
+      "id": "aq-ct-1",
+      "category": "contrast",
+      "before": "His grandfather is still in ",
+      "answer": "∅",
+      "after": "hospital recovering from surgery.",
+      "zh": "他爷爷目前还在住院做术后康复。",
+      "decisionPath": "在医院作为病人接受治疗（功能）→ 零冠词 in hospital",
+      "explanation": "强调“住院治疗”用 in hospital（美式常作 in the hospital，英式考试严分功能零冠词）；下面一题对照大楼地点。"
+    },
+    {
+      "id": "aq-ct-2",
+      "category": "contrast",
+      "before": "I brought fresh fruit to ",
+      "answer": "the",
+      "after": "hospital to visit Uncle Li.",
+      "zh": "我带了新鲜水果去医院探望李叔叔。",
+      "decisionPath": "去医院这栋具体建筑探病 → 特指地点 → the",
+      "explanation": "说话人不是去住院，而是前往那座医院大楼探访，加 the。"
+    },
+    {
+      "id": "aq-ct-3",
+      "category": "contrast",
+      "before": "The chef cooked ",
+      "answer": "a",
+      "after": "delicious dinner for our reunion.",
+      "zh": "主厨为我们聚会做了一顿丰盛的晚餐。",
+      "decisionPath": "三餐前出现形容词 delicious 修饰“一顿……饭”→ a",
+      "explanation": "虽然 dinner 通常零冠词，但前面加了形容词描述“一顿美餐”时补上 a。"
+    },
+    {
+      "id": "aq-ct-4",
+      "category": "contrast",
+      "before": "Look out the window: there is ",
+      "answer": "a",
+      "after": "school bus stopping outside.",
+      "zh": "看窗外：外面正停着一辆校车。",
+      "decisionPath": "首次提起具体一只/一辆事物（非 by+工具）→ a",
+      "explanation": "这里讲具体停在外面的一辆车（存在句主语），不是出行方式 by bus。"
+    },
+    {
+      "id": "aq-ct-5",
+      "category": "contrast",
+      "before": "They stayed on ",
+      "answer": "the",
+      "after": "bus until the terminal stop.",
+      "zh": "他们在公交车上一直坐到终点站。",
+      "decisionPath": "on + 已知交通工具 → the bus",
+      "explanation": "介词改为 on 时需要限定词：on the bus；只有 by bus 才零冠词。"
+    },
+    {
+      "id": "aq-ct-6",
+      "category": "contrast",
+      "before": "Please take ",
+      "answer": "an",
+      "after": "X-ray before seeing the specialist.",
+      "zh": "去见专科医生前请先拍一张 X 光片。",
+      "decisionPath": "泛指一张 → 字母 X 读作 /eks/ 元音开头 → an",
+      "explanation": "不要看到大写字母 X 就用 a；X 的发音是 /eks/，需用 an X-ray。"
+    }
+  ],
+  "choices": [
+    {
+      "value": "a",
+      "label": "a"
+    },
+    {
+      "value": "an",
+      "label": "an"
+    },
+    {
+      "value": "the",
+      "label": "the"
+    },
+    {
+      "value": "∅",
+      "label": "不填 (∅)"
+    }
+  ],
+  "groupMeta": {
+    "a": {
+      "label": "不定冠词 a",
+      "badge": "a",
+      "summary": "泛指任一单数可数名词，且紧跟词“发音”以辅音音素开头。"
+    },
+    "an": {
+      "label": "不定冠词 an",
+      "badge": "an",
+      "summary": "泛指任一单数可数名词，且紧跟词“发音”以元音音素开头（看音不看字母）。"
+    },
+    "the": {
+      "label": "定冠词 the",
+      "badge": "the",
+      "summary": "说话双方都能确定指哪一个：再次提及、独一无二、最高级、序数词或乐器。"
+    },
+    "zero": {
+      "label": "零冠词 (不填)",
+      "badge": "∅",
+      "summary": "泛指复数/不可数、三餐球类学科、交通方式 by + 工具，以及抽象机构功能。"
+    }
+  }
+}
