@@ -1,5 +1,7 @@
 # English Sentence Learning Resources · 英语学习开源参考库
 
+English · [简体中文](./README.zh-CN.md)
+
 > Curated by **[句会了 (Juhuile)](https://www.juhuile.com/?utm_source=github)** — an independent online platform for learning English through sentence deconstruction, chunk ordering, dictation, and speaking feedback.
 
 Free, structured English-learning data for developers, teachers, and learners. No signup required to use the tools below; the datasets in [`data/`](./data) are released under CC-BY 4.0.
@@ -22,7 +24,7 @@ Free, structured English-learning data for developers, teachers, and learners. N
 
 ## Datasets
 
-All datasets are plain JSON under [`data/`](./data), extracted from the same source that powers the tools above.
+All datasets are plain JSON under [`data/`](./data), extracted from the same source that powers the tools above. See the [Dataset Reference](./data/README.md) for field definitions and ready-to-run examples.
 
 | File | Records | Contents |
 | --- | --- | --- |
